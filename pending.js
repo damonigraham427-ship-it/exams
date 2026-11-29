@@ -31,6 +31,15 @@
 // Abdominal, Lower Body, Running, plus the General catch-all) stay
 // separate exactly as grouped now. The order saves into the same
 // 'pendingEdits' layer ('order': row ids in his sequence) and syncs.
+// Old progress notes (Damoni, Nov 28, 2026, follow-up): the dated
+// progress-note text shown on progress rows is editable and erasable
+// from this page. This is the ONE write-through exception to the layer
+// rule above: saving/erasing rewrites the note ITSELF in
+// noteProgress:<file> — the exact {d, t} entry that is displayed (the
+// item's latest), in the same shape the Workout list pages write — so
+// the Workout portal sees the same updated/erased note. No other
+// workout key is ever written here, and no entry's date or item key
+// changes; only the displayed entry's text, or its removal.
 (function () {
   var box = document.getElementById('pending-box');
   if (!box) return;
@@ -150,9 +159,47 @@
     try { localStorage.setItem(EDITS_KEY, JSON.stringify(edits)); } catch (err) {}
   }
 
+  // ---------- progress-note write-through (noteProgress:<file>) ----------
+  // Targets the exact displayed entry: the LAST stored entry for the
+  // item whose date and text both match what the row shows.
+  function findNoteEntry(all, ref) {
+    var arr = (all && Array.isArray(all[ref.item])) ? all[ref.item] : null;
+    if (!arr) return -1;
+    for (var i = arr.length - 1; i >= 0; i--) {
+      if (arr[i] && arr[i].d === ref.d && arr[i].t === ref.t) return i;
+    }
+    return -1;
+  }
+  function rewriteNote(ref, newText) {
+    var key = 'noteProgress:' + ref.file;
+    var all = parse(key, {});
+    var idx = findNoteEntry(all, ref);
+    if (idx < 0) return false;
+    all[ref.item][idx] = { d: ref.d, t: newText };
+    try { localStorage.setItem(key, JSON.stringify(all)); } catch (e) { return false; }
+    return true;
+  }
+  function eraseNoteEntry(ref) {
+    var key = 'noteProgress:' + ref.file;
+    var all = parse(key, {});
+    var idx = findNoteEntry(all, ref);
+    if (idx < 0) return false;
+    all[ref.item].splice(idx, 1);
+    if (!all[ref.item].length) delete all[ref.item];
+    try { localStorage.setItem(key, JSON.stringify(all)); } catch (e) { return false; }
+    return true;
+  }
+  function rebuildRows() {
+    if (!loadedData) return;
+    baseRows = buildRows(loadedData);
+    refresh();
+  }
+
   var baseRows = null;   // rows as pulled, before the edit layer
+  var loadedData = null; // the fetched index data, kept so rows can rebuild after a note write-through
   var editingId = null;  // row id currently in edit mode, if any
   var armedRemoveId = null; // row id whose Remove button is armed (two-tap remove)
+  var armedEraseId = null;  // row id whose Erase note button is armed (two-tap erase)
 
   function applyEdits(rows) {
     var edits = loadEdits();
@@ -389,6 +436,42 @@
     bl.appendChild(addLine);
     td.appendChild(bl);
 
+    // Progress-note editor (progress rows only): edits or erases the
+    // note itself in noteProgress:<file> — same style as the layer.
+    if (r.noteRef) {
+      var nb = el('div', 'pending-note-edit');
+      nb.appendChild(el('div', 'pending-note-label', 'Progress note on this entry (saving updates the note itself):'));
+      var nText = document.createElement('textarea');
+      nText.className = 'pending-note-input';
+      nText.rows = 3;
+      nText.value = r.noteRef.t;
+      nb.appendChild(nText);
+      var nSave = el('button', null, 'Save note');
+      nSave.type = 'button';
+      nSave.addEventListener('click', function () {
+        var v = nText.value.trim();
+        if (!v) return;
+        if (rewriteNote(r.noteRef, v)) { editingId = null; rebuildRows(); }
+      });
+      nb.appendChild(nSave);
+      var nErase = el('button', null, armedEraseId === r.id ? 'Tap again to erase note' : 'Erase note');
+      nErase.type = 'button';
+      nErase.addEventListener('click', function () {
+        if (armedEraseId !== r.id) {
+          armedEraseId = r.id;
+          nErase.textContent = 'Tap again to erase note';
+          setTimeout(function () {
+            if (armedEraseId === r.id) { armedEraseId = null; nErase.textContent = 'Erase note'; }
+          }, 4000);
+          return;
+        }
+        armedEraseId = null;
+        if (eraseNoteEntry(r.noteRef)) { editingId = null; rebuildRows(); }
+      });
+      nb.appendChild(nErase);
+      td.appendChild(nb);
+    }
+
     tr.appendChild(td);
     return tr;
   }
@@ -410,6 +493,10 @@
         '.pending-add input{padding:4px 6px;margin-right:6px}' +
         '.pending-add select{padding:4px 6px;margin-right:6px}' +
         '.pending-drag{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;color:#64748b;width:1.4rem}' +
+        '.pending-note-edit{margin-top:10px;border-top:1px solid #e2e8f0;padding-top:8px}' +
+        '.pending-note-label{font-size:.9rem;color:#475569;margin-bottom:4px}' +
+        '.pending-note-input{width:90%;padding:4px 6px;display:block;margin-bottom:6px}' +
+        '.pending-note-edit button{margin-right:6px}' +
         '.pending-dragging{opacity:.4}' +
         '.pending-drop-before{box-shadow:inset 0 3px 0 #2563eb}' +
         '.pending-drop-after{box-shadow:inset 0 -3px 0 #2563eb}';
@@ -523,6 +610,54 @@
     if (e.key === EDITS_KEY) refresh();
   });
 
+  function buildRows(loaded) {
+    var rows = [];
+    (loaded || []).forEach(function (item) {
+      if (!item) return;
+      var e = item.entry;
+      if (item.notesEntry) {
+        // A named list he has never added to is pending by definition.
+        var stored = parseRaw('workoutNotes:' + e.file);
+        if (!stored || !stored.length) {
+          rows.push({ id: 'N|' + e.file, label: shortTitle(e), baseLabel: shortTitle(e), step: 'Nothing logged yet', sets: '', group: groupOf(e) });
+        }
+        // Items with progress entries show their latest one here, in
+        // the note page's own format (Damoni, Nov 26, 2026): the item
+        // name, then " · date — text", one line, latest entry only.
+        // noteRef points at the exact stored entry shown, so the row's
+        // editor can update or erase the note itself.
+        latestProgress(e.file).forEach(function (lp) {
+          rows.push({
+            id: 'P|' + e.file + '|' + lp.text,
+            label: lp.text, baseLabel: lp.text,
+            step: lp.text, sets: fmtDate(lp.d) + ' \u2014 ' + lp.t, group: groupOf(e),
+            single: lp.text + ' \u00B7 ' + fmtDate(lp.d) + ' \u2014 ' + lp.t,
+            restPart: ' \u00B7 ' + fmtDate(lp.d) + ' \u2014 ' + lp.t,
+            noteRef: { file: e.file, item: lp.text, d: lp.d, t: lp.t }
+          });
+        });
+        return;
+      }
+      if (!item.data || !Array.isArray(item.data.groups)) return;
+      item.data.groups.forEach(function (g) {
+        var label = g.name || shortTitle(e);
+        var st = shortTitle(e);
+        if (st && label.indexOf(st) < 0 && g.name) label = st + ' \u2014 ' + g.name;
+        var added = parse('ladderAdded:' + e.file, {});
+        var total = (g.steps || []).length + (added[g.name] || []).length;
+        if (!total) {
+          // Named group with no steps at all: pending, never ages out.
+          rows.push({ id: 'L|' + e.file + '|' + g.name, label: label, baseLabel: label, step: 'Nothing logged yet', sets: '', group: groupFor(e, g.name) });
+          return;
+        }
+        var step = nextStep(e, g);
+        if (!step) return;
+        rows.push({ id: 'L|' + e.file + '|' + g.name, label: label, baseLabel: label, step: step, sets: setsNote(e, g, step), group: groupFor(e, g.name) });
+      });
+    });
+    return rows;
+  }
+
   fetch('index.json', { cache: 'no-store' })
     .then(function (r) { return r.json(); })
     .then(function (idx) {
@@ -537,48 +672,8 @@
       return Promise.all(jobs);
     })
     .then(function (loaded) {
-      var rows = [];
-      (loaded || []).forEach(function (item) {
-        if (!item) return;
-        var e = item.entry;
-        if (item.notesEntry) {
-          // A named list he has never added to is pending by definition.
-          var stored = parseRaw('workoutNotes:' + e.file);
-          if (!stored || !stored.length) {
-            rows.push({ id: 'N|' + e.file, label: shortTitle(e), baseLabel: shortTitle(e), step: 'Nothing logged yet', sets: '', group: groupOf(e) });
-          }
-          // Items with progress entries show their latest one here, in
-          // the note page's own format (Damoni, Nov 26, 2026): the item
-          // name, then " · date — text", one line, latest entry only.
-          latestProgress(e.file).forEach(function (lp) {
-            rows.push({
-              id: 'P|' + e.file + '|' + lp.text,
-              label: lp.text, baseLabel: lp.text,
-              step: lp.text, sets: fmtDate(lp.d) + ' \u2014 ' + lp.t, group: groupOf(e),
-              single: lp.text + ' \u00B7 ' + fmtDate(lp.d) + ' \u2014 ' + lp.t,
-              restPart: ' \u00B7 ' + fmtDate(lp.d) + ' \u2014 ' + lp.t
-            });
-          });
-          return;
-        }
-        if (!item.data || !Array.isArray(item.data.groups)) return;
-        item.data.groups.forEach(function (g) {
-          var label = g.name || shortTitle(e);
-          var st = shortTitle(e);
-          if (st && label.indexOf(st) < 0 && g.name) label = st + ' \u2014 ' + g.name;
-          var added = parse('ladderAdded:' + e.file, {});
-          var total = (g.steps || []).length + (added[g.name] || []).length;
-          if (!total) {
-            // Named group with no steps at all: pending, never ages out.
-            rows.push({ id: 'L|' + e.file + '|' + g.name, label: label, baseLabel: label, step: 'Nothing logged yet', sets: '', group: groupFor(e, g.name) });
-            return;
-          }
-          var step = nextStep(e, g);
-          if (!step) return;
-          rows.push({ id: 'L|' + e.file + '|' + g.name, label: label, baseLabel: label, step: step, sets: setsNote(e, g, step), group: groupFor(e, g.name) });
-        });
-      });
-      baseRows = rows;
+      loadedData = loaded || [];
+      baseRows = buildRows(loadedData);
       refresh();
     })
     .catch(function () { baseRows = []; render(applyEdits([])); });
