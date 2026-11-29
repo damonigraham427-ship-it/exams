@@ -152,6 +152,7 @@
 
   var baseRows = null;   // rows as pulled, before the edit layer
   var editingId = null;  // row id currently in edit mode, if any
+  var armedRemoveId = null; // row id whose Remove button is armed (two-tap remove)
 
   function applyEdits(rows) {
     var edits = loadEdits();
@@ -318,10 +319,21 @@
     cancelBtn.addEventListener('click', function () { editingId = null; refresh(); });
     td.appendChild(cancelBtn);
 
-    var rmBtn = el('button', null, 'Remove entry');
+    // Two-tap remove (no native confirm dialog — those are unreliable in
+    // embedded/automated browsers): first tap arms the button, second
+    // tap within a few seconds removes.
+    var rmBtn = el('button', null, armedRemoveId === r.id ? 'Tap again to remove' : 'Remove entry');
     rmBtn.type = 'button';
     rmBtn.addEventListener('click', function () {
-      if (!window.confirm('Remove "' + (r.label || '') + '" from the pending list?')) return;
+      if (armedRemoveId !== r.id) {
+        armedRemoveId = r.id;
+        rmBtn.textContent = 'Tap again to remove';
+        setTimeout(function () {
+          if (armedRemoveId === r.id) { armedRemoveId = null; rmBtn.textContent = 'Remove entry'; }
+        }, 4000);
+        return;
+      }
+      armedRemoveId = null;
       var edits = loadEdits();
       if (r.custom) {
         var cid = r.id.slice(2);
