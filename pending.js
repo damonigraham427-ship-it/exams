@@ -22,8 +22,15 @@
 // sync.js), shaped {renames, removed, added, bullets} keyed by row id.
 // This layer NEVER writes the workout keys (ladderDates:, ladderAdded:,
 // workoutNotes:, noteProgress:, ladderSets:) and never changes how the
-// rows below are pulled — it only renames, hides, appends, and annotates
-// rows at render time. The Workout portal keeps its own names and data.
+// rows below are pulled — it only renames, hides, appends, annotates,
+// and reorders rows at render time. The Workout portal keeps its own
+// names and data.
+// Drag to reorder (Damoni, Nov 28, 2026): each row carries a drag
+// handle; dragging works with touch or mouse (Pointer Events) and is
+// confined to the row's own body section — the 4 sections (Upper Body,
+// Abdominal, Lower Body, Running, plus the General catch-all) stay
+// separate exactly as grouped now. The order saves into the same
+// 'pendingEdits' layer ('order': row ids in his sequence) and syncs.
 (function () {
   var box = document.getElementById('pending-box');
   if (!box) return;
@@ -135,7 +142,8 @@
       renames: (e.renames && typeof e.renames === 'object') ? e.renames : {},
       removed: (e.removed && typeof e.removed === 'object') ? e.removed : {},
       added: Array.isArray(e.added) ? e.added : [],
-      bullets: (e.bullets && typeof e.bullets === 'object') ? e.bullets : {}
+      bullets: (e.bullets && typeof e.bullets === 'object') ? e.bullets : {},
+      order: Array.isArray(e.order) ? e.order : []
     };
   }
   function saveEdits(edits) {
@@ -171,7 +179,19 @@
         bullets: (edits.bullets[id] || []).slice()
       });
     });
-    return out;
+    // His drag order: rows named in 'order' sort by it (inside their own
+    // section at render); rows not named yet keep their pulled order,
+    // after the named ones.
+    var orderIdx = {};
+    (edits.order || []).forEach(function (id, i) { if (orderIdx[id] === undefined) orderIdx[id] = i; });
+    var decorated = out.map(function (r, i) { return { r: r, i: i }; });
+    decorated.sort(function (a, b) {
+      var ai = orderIdx[a.r.id] !== undefined ? orderIdx[a.r.id] : Infinity;
+      var bi = orderIdx[b.r.id] !== undefined ? orderIdx[b.r.id] : Infinity;
+      if (ai !== bi) return ai - bi;
+      return a.i - b.i;
+    });
+    return decorated.map(function (d) { return d.r; });
   }
 
   function refresh() {
@@ -183,6 +203,75 @@
     if (cls) n.className = cls;
     if (text !== undefined) n.textContent = text;
     return n;
+  }
+
+  // ---------- drag to reorder (inside one section only) ----------
+  var dragState = null;
+  function clearDropMarks() {
+    box.querySelectorAll('.pending-drop-before,.pending-drop-after').forEach(function (n) {
+      n.classList.remove('pending-drop-before');
+      n.classList.remove('pending-drop-after');
+    });
+  }
+  function dragStart(ev) {
+    if (editingId) return;
+    var handle = ev.currentTarget;
+    var tr = handle.parentNode;
+    if (!tr || !tr.getAttribute('data-row-id')) return;
+    dragState = { id: tr.getAttribute('data-row-id'), tbody: tr.parentNode, overId: null, after: false };
+    tr.classList.add('pending-dragging');
+    try { handle.setPointerCapture(ev.pointerId); } catch (e) {}
+    ev.preventDefault();
+  }
+  function dragMove(ev) {
+    if (!dragState) return;
+    clearDropMarks();
+    dragState.overId = null;
+    var rows = dragState.tbody.querySelectorAll('tr[data-row-id]');
+    rows.forEach(function (row) {
+      if (row.getAttribute('data-row-id') === dragState.id) return;
+      var rect = row.getBoundingClientRect();
+      if (ev.clientY >= rect.top && ev.clientY <= rect.bottom) {
+        var after = ev.clientY > rect.top + rect.height / 2;
+        dragState.overId = row.getAttribute('data-row-id');
+        dragState.after = after;
+        row.classList.add(after ? 'pending-drop-after' : 'pending-drop-before');
+      }
+    });
+  }
+  function dragEnd() {
+    if (!dragState) return;
+    var ds = dragState;
+    dragState = null;
+    clearDropMarks();
+    box.querySelectorAll('.pending-dragging').forEach(function (n) { n.classList.remove('pending-dragging'); });
+    if (!ds.overId || ds.overId === ds.id) return;
+    // The section's new sequence, from its own table's row order.
+    var ids = [];
+    ds.tbody.querySelectorAll('tr[data-row-id]').forEach(function (row) { ids.push(row.getAttribute('data-row-id')); });
+    ids = ids.filter(function (x) { return x !== ds.id; });
+    var idx = ids.indexOf(ds.overId);
+    if (idx < 0) return;
+    ids.splice(ds.after ? idx + 1 : idx, 0, ds.id);
+    // Splice the section's new sequence into the saved global order at
+    // the position of the section's first row; other sections keep
+    // their rendered order untouched.
+    var inSection = {};
+    ids.forEach(function (x) { inSection[x] = 1; });
+    var merged = [], inserted = false;
+    box.querySelectorAll('tr[data-row-id]').forEach(function (row) {
+      var rid = row.getAttribute('data-row-id');
+      if (inSection[rid]) {
+        if (!inserted) { merged = merged.concat(ids); inserted = true; }
+      } else {
+        merged.push(rid);
+      }
+    });
+    if (!inserted) merged = merged.concat(ids);
+    var edits = loadEdits();
+    edits.order = merged;
+    saveEdits(edits);
+    refresh();
   }
 
   function bulletRow(r, colspan) {
@@ -307,7 +396,11 @@
         '.pending-edit button{margin-right:6px}' +
         '.pending-add{margin-top:10px}' +
         '.pending-add input{padding:4px 6px;margin-right:6px}' +
-        '.pending-add select{padding:4px 6px;margin-right:6px}';
+        '.pending-add select{padding:4px 6px;margin-right:6px}' +
+        '.pending-drag{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;color:#64748b;width:1.4rem}' +
+        '.pending-dragging{opacity:.4}' +
+        '.pending-drop-before{box-shadow:inset 0 3px 0 #2563eb}' +
+        '.pending-drop-after{box-shadow:inset 0 -3px 0 #2563eb}';
       document.head.appendChild(st);
     }
     var h = document.createElement('h2');
@@ -317,7 +410,7 @@
     var note = document.createElement('p');
     note.className = 'check-note';
     note.textContent = rows.length
-      ? 'The next step waiting on each exercise, plus any category with nothing logged yet. Finish a step at 5x5 in the Workout portal and it drops off here. Edit renames, removes, adds, and bullet notes on this page only.'
+      ? 'The next step waiting on each exercise, plus any category with nothing logged yet. Finish a step at 5x5 in the Workout portal and it drops off here. Edit renames, removes, adds, and bullet notes on this page only. Drag the handle to reorder inside a section.'
       : 'Nothing pending \u2014 every ladder step is dated.';
     box.appendChild(note);
     GROUPS.forEach(function (gname) {
@@ -332,6 +425,14 @@
       var tbody = document.createElement('tbody');
       grows.forEach(function (r) {
         var tr = document.createElement('tr');
+        tr.setAttribute('data-row-id', r.id);
+        var handle = el('td', 'pending-drag', '\u2261');
+        handle.title = 'Drag to reorder';
+        handle.addEventListener('pointerdown', dragStart);
+        handle.addEventListener('pointermove', dragMove);
+        handle.addEventListener('pointerup', dragEnd);
+        handle.addEventListener('pointercancel', dragEnd);
+        tr.appendChild(handle);
         if (r.single) {
           var std = document.createElement('td');
           std.colSpan = 3;
@@ -361,10 +462,10 @@
         tr.appendChild(ctl);
         tbody.appendChild(tr);
         if (r.bullets && r.bullets.length && editingId !== r.id) {
-          tbody.appendChild(bulletRow(r, 4));
+          tbody.appendChild(bulletRow(r, 5));
         }
         if (editingId === r.id) {
-          tbody.appendChild(editRow(r, 4));
+          tbody.appendChild(editRow(r, 5));
         }
       });
       table.appendChild(tbody);

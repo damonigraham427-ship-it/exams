@@ -139,9 +139,9 @@
     (Array.isArray(R) ? R : []).forEach(function (x) { add(x, null); });
     return out;
   }
-  function mergePendingEdits(L, R) { // pendingEdits: removals + added union; renames local-first; bullets union by text
+  function mergePendingEdits(L, R) { // pendingEdits: removals + added union; renames local-first; bullets union by text; order local-first, remote-only ids appended
     L = L || {}; R = R || {};
-    var out = { renames: {}, removed: {}, added: [], bullets: {} };
+    var out = { renames: {}, removed: {}, added: [], bullets: {}, order: [] };
     Object.keys(R.renames || {}).forEach(function (k) { out.renames[k] = R.renames[k]; });
     Object.keys(L.renames || {}).forEach(function (k) { out.renames[k] = L.renames[k]; });
     Object.keys(R.removed || {}).forEach(function (k) { out.removed[k] = true; });
@@ -161,6 +161,10 @@
         if (typeof b === 'string' && !seen[b]) { seen[b] = 1; arr.push(b); }
       });
       if (arr.length) out.bullets[k] = arr;
+    });
+    var orderSeen = {};
+    (Array.isArray(L.order) ? L.order : []).concat(Array.isArray(R.order) ? R.order : []).forEach(function (id) {
+      if (typeof id === 'string' && !orderSeen[id]) { orderSeen[id] = 1; out.order.push(id); }
     });
     return out;
   }
