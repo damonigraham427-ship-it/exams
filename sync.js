@@ -139,13 +139,15 @@
     (Array.isArray(R) ? R : []).forEach(function (x) { add(x, null); });
     return out;
   }
-  function mergePendingEdits(L, R) { // pendingEdits: removals + added union; renames local-first; bullets union by text; order local-first, remote-only ids appended
+  function mergePendingEdits(L, R) { // pendingEdits: removals + added + cleared union; renames local-first; bullets union by text; order local-first, remote-only ids appended
     L = L || {}; R = R || {};
-    var out = { renames: {}, removed: {}, added: [], bullets: {}, order: [] };
+    var out = { renames: {}, removed: {}, added: [], bullets: {}, cleared: {}, order: [] };
     Object.keys(R.renames || {}).forEach(function (k) { out.renames[k] = R.renames[k]; });
     Object.keys(L.renames || {}).forEach(function (k) { out.renames[k] = L.renames[k]; });
     Object.keys(R.removed || {}).forEach(function (k) { out.removed[k] = true; });
     Object.keys(L.removed || {}).forEach(function (k) { out.removed[k] = true; });
+    Object.keys(R.cleared || {}).forEach(function (k) { out.cleared[k] = true; });
+    Object.keys(L.cleared || {}).forEach(function (k) { out.cleared[k] = true; });
     var seenAdded = {};
     (Array.isArray(R.added) ? R.added : []).concat(Array.isArray(L.added) ? L.added : []).forEach(function (a) {
       if (a && a.id && !seenAdded[a.id]) { seenAdded[a.id] = 1; out.added.push(a); }

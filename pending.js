@@ -167,6 +167,7 @@
       removed: (e.removed && typeof e.removed === 'object') ? e.removed : {},
       added: Array.isArray(e.added) ? e.added : [],
       bullets: (e.bullets && typeof e.bullets === 'object') ? e.bullets : {},
+      cleared: (e.cleared && typeof e.cleared === 'object') ? e.cleared : {},
       order: Array.isArray(e.order) ? e.order : []
     };
   }
@@ -342,6 +343,7 @@
   var armedRemoveId = null; // row id whose Remove button is armed (two-tap remove)
   var armedEraseId = null;  // row id whose Erase note button is armed (two-tap erase)
   var armedSetsId = null;   // row id whose Erase sets button is armed (two-tap erase)
+  var armedClearId = null;  // row id whose Clear line button is armed (two-tap clear)
 
   function applyEdits(rows) {
     var edits = loadEdits();
@@ -356,6 +358,7 @@
         if (copy.single) copy.single = ren + (copy.restPart || '');
       }
       copy.bullets = (edits.bullets[r.id] || []).slice();
+      if (r.step && edits.cleared[r.id + '||' + r.step]) copy.lineCleared = true;
       out.push(copy);
     });
     edits.added.forEach(function (a) {
@@ -665,6 +668,44 @@
       td.appendChild(nb);
     }
 
+    // Clear the weight · sets line (ladder rows with a current step;
+    // Damoni, Nov 28, 2026): a front-page layer mark only —
+    // pendingEdits.cleared, keyed row id + step text. His ladderSets
+    // record, his dates, and his notes are NOT touched; the Workout
+    // pages still show everything. Union-merged in sync like entry
+    // removals, so the clear sticks and syncs; like a removal it is
+    // one-way on this page. Keyed by step text, so when the step is
+    // completed in the Workout portal and the row advances, the next
+    // step's line shows normally.
+    if (r.setsRef) {
+      var cb = el('div', 'pending-note-edit');
+      if (r.lineCleared) {
+        cb.appendChild(el('div', 'pending-note-label', 'Weight \u00B7 sets line cleared on this page. Your logged sets, dates, and notes are unchanged.'));
+      } else {
+        cb.appendChild(el('div', 'pending-note-label', 'Weight \u00B7 sets line shown on this page:'));
+        var cBtn = el('button', null, armedClearId === r.id ? 'Tap again to clear the line' : 'Clear weight \u00B7 sets line');
+        cBtn.type = 'button';
+        cBtn.addEventListener('click', function () {
+          if (armedClearId !== r.id) {
+            armedClearId = r.id;
+            cBtn.textContent = 'Tap again to clear the line';
+            setTimeout(function () {
+              if (armedClearId === r.id) { armedClearId = null; cBtn.textContent = 'Clear weight \u00B7 sets line'; }
+            }, 4000);
+            return;
+          }
+          armedClearId = null;
+          var ed = loadEdits();
+          ed.cleared[r.id + '||' + r.step] = true;
+          saveEdits(ed);
+          editingId = null;
+          refresh();
+        });
+        cb.appendChild(cBtn);
+      }
+      td.appendChild(cb);
+    }
+
     // Sets editor (ladder rows with a current step): the value lives
     // in ladderSets:<file> — saving updates the record itself.
     if (r.setsRef) {
@@ -796,11 +837,11 @@
           td.textContent = r.label;
           tr.appendChild(td);
           var td2 = document.createElement('td');
-          td2.textContent = r.step;
+          td2.textContent = r.lineCleared ? '\u2014' : r.step;
           tr.appendChild(td2);
           var td3 = document.createElement('td');
           td3.className = 'check-sub';
-          td3.textContent = r.sets || '\u2014';
+          td3.textContent = r.lineCleared ? '\u2014' : (r.sets || '\u2014');
           tr.appendChild(td3);
         }
         var ctl = document.createElement('td');
