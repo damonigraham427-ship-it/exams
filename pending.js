@@ -1,25 +1,35 @@
-// Pending workouts (Damoni, Nov 24, 2026): a display-only section on the
-// main portal page listing the workout ladder steps not yet completed —
-// for each ladder group, its current next step (the first step with no
-// date in ladderDates:<file>, using ladder.js's exact merge: seeded steps
-// then his added steps from ladderAdded:<file>). A step completes only at
+// Pending workouts (Damoni, Nov 24, 2026): a section on the main portal
+// page listing the workout ladder steps not yet completed — for each
+// ladder group, its current next step (the first step with no date in
+// ladderDates:<file>, using ladder.js's exact merge: seeded steps then
+// his added steps from ladderAdded:<file>). A step completes only at
 // 5x5, which is what records its date, so "no date" = still pending.
-// Read-only: it reads the same localStorage keys the Workout site writes
-// (shared origin + sync), so a step finished in the Workout site drops
-// off this list on the next load/sync. Named categories with no logged
-// data at all also count as pending (Damoni, Nov 24, 2026): a ladder
-// group with no steps yet, or a notes list he has never added to
-// (no workoutNotes:<file> stored), shows as "Nothing logged yet" and
-// never ages out. Reference Weight is excluded from this list entirely
+// It reads the same localStorage keys the Workout site writes (shared
+// origin + sync), so a step finished in the Workout site drops off this
+// list on the next load/sync. Named categories with no logged data at
+// all also count as pending (Damoni, Nov 24, 2026): a ladder group with
+// no steps yet, or a notes list he has never added to (no
+// workoutNotes:<file> stored), shows as "Nothing logged yet" and never
+// ages out. Reference Weight is excluded from this list entirely
 // (Damoni, Nov 25, 2026): it stays in the Workout portal as-is, it just
-// does not appear here. Editing stays in the Workout
-// site — the footer link goes to its checklist page. Renders into
-// <section id="pending-box">; needs index.json like the other pages.
+// does not appear here. Renders into <section id="pending-box">; needs
+// index.json like the other pages.
+//
+// Editable front page (Damoni, Nov 28, 2026): the list itself is now
+// editable in place — add an exercise, remove one, rename one, and add
+// bullet-point notes per entry. Edits live in ONE front-page layer,
+// localStorage key 'pendingEdits' (synced by the master copy of
+// sync.js), shaped {renames, removed, added, bullets} keyed by row id.
+// This layer NEVER writes the workout keys (ladderDates:, ladderAdded:,
+// workoutNotes:, noteProgress:, ladderSets:) and never changes how the
+// rows below are pulled — it only renames, hides, appends, and annotates
+// rows at render time. The Workout portal keeps its own names and data.
 (function () {
   var box = document.getElementById('pending-box');
   if (!box) return;
 
   var CHECKLIST_URL = 'https://damonigraham427-ship-it.github.io/workout/checklist.html';
+  var EDITS_KEY = 'pendingEdits';
 
   function parse(key, fallback) {
     try {
@@ -118,8 +128,188 @@
     return 'Sets logged: ' + v;
   }
 
+  // ---------- front-page edit layer ('pendingEdits') ----------
+  function loadEdits() {
+    var e = parse(EDITS_KEY, {});
+    return {
+      renames: (e.renames && typeof e.renames === 'object') ? e.renames : {},
+      removed: (e.removed && typeof e.removed === 'object') ? e.removed : {},
+      added: Array.isArray(e.added) ? e.added : [],
+      bullets: (e.bullets && typeof e.bullets === 'object') ? e.bullets : {}
+    };
+  }
+  function saveEdits(edits) {
+    try { localStorage.setItem(EDITS_KEY, JSON.stringify(edits)); } catch (err) {}
+  }
+
+  var baseRows = null;   // rows as pulled, before the edit layer
+  var editingId = null;  // row id currently in edit mode, if any
+
+  function applyEdits(rows) {
+    var edits = loadEdits();
+    var out = [];
+    rows.forEach(function (r) {
+      if (!r.id || edits.removed[r.id]) return;
+      var copy = {};
+      Object.keys(r).forEach(function (k) { copy[k] = r[k]; });
+      var ren = edits.renames[r.id];
+      if (ren) {
+        copy.label = ren;
+        if (copy.single) copy.single = ren + (copy.restPart || '');
+      }
+      copy.bullets = (edits.bullets[r.id] || []).slice();
+      out.push(copy);
+    });
+    edits.added.forEach(function (a) {
+      if (!a || !a.id) return;
+      var id = 'C|' + a.id;
+      if (edits.removed[id]) return;
+      out.push({
+        id: id, custom: true,
+        label: edits.renames[id] || a.label || '',
+        step: '', sets: '', group: a.group || 'General',
+        bullets: (edits.bullets[id] || []).slice()
+      });
+    });
+    return out;
+  }
+
+  function refresh() {
+    if (baseRows) render(applyEdits(baseRows));
+  }
+
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text !== undefined) n.textContent = text;
+    return n;
+  }
+
+  function bulletRow(r, colspan) {
+    var tr = document.createElement('tr');
+    var td = document.createElement('td');
+    td.colSpan = colspan;
+    td.className = 'pending-bullets';
+    var ul = el('ul', 'pending-bullet-list');
+    r.bullets.forEach(function (b) {
+      ul.appendChild(el('li', null, b));
+    });
+    td.appendChild(ul);
+    tr.appendChild(td);
+    return tr;
+  }
+
+  function editRow(r, colspan) {
+    var tr = document.createElement('tr');
+    var td = document.createElement('td');
+    td.colSpan = colspan;
+    td.className = 'pending-edit';
+
+    var nameIn = document.createElement('input');
+    nameIn.type = 'text';
+    nameIn.className = 'pending-name-input';
+    nameIn.value = r.label || '';
+    td.appendChild(nameIn);
+
+    var saveBtn = el('button', null, 'Save name');
+    saveBtn.type = 'button';
+    saveBtn.addEventListener('click', function () {
+      var v = nameIn.value.trim();
+      var edits = loadEdits();
+      if (v && v !== (r.baseLabel || '')) edits.renames[r.id] = v;
+      else delete edits.renames[r.id];
+      saveEdits(edits);
+      editingId = null;
+      refresh();
+    });
+    td.appendChild(saveBtn);
+
+    var cancelBtn = el('button', null, 'Cancel');
+    cancelBtn.type = 'button';
+    cancelBtn.addEventListener('click', function () { editingId = null; refresh(); });
+    td.appendChild(cancelBtn);
+
+    var rmBtn = el('button', null, 'Remove entry');
+    rmBtn.type = 'button';
+    rmBtn.addEventListener('click', function () {
+      if (!window.confirm('Remove "' + (r.label || '') + '" from the pending list?')) return;
+      var edits = loadEdits();
+      if (r.custom) {
+        var cid = r.id.slice(2);
+        edits.added = edits.added.filter(function (a) { return a.id !== cid; });
+        delete edits.renames[r.id];
+        delete edits.bullets[r.id];
+      } else {
+        edits.removed[r.id] = true;
+      }
+      saveEdits(edits);
+      editingId = null;
+      refresh();
+    });
+    td.appendChild(rmBtn);
+
+    // Bullet editor: current bullets with a delete each, plus an add row.
+    var bl = el('div', 'pending-bullet-edit');
+    (r.bullets || []).forEach(function (b) {
+      var line = el('div', 'pending-bullet-line');
+      line.appendChild(el('span', null, '\u2022 ' + b));
+      var del = el('button', null, 'Delete bullet');
+      del.type = 'button';
+      del.addEventListener('click', function () {
+        var edits = loadEdits();
+        var arr = (edits.bullets[r.id] || []).filter(function (x) { return x !== b; });
+        if (arr.length) edits.bullets[r.id] = arr; else delete edits.bullets[r.id];
+        saveEdits(edits);
+        refresh();
+      });
+      line.appendChild(del);
+      bl.appendChild(line);
+    });
+    var addLine = el('div', 'pending-bullet-line');
+    var bIn = document.createElement('input');
+    bIn.type = 'text';
+    bIn.className = 'pending-bullet-input';
+    bIn.placeholder = 'New bullet note\u2026';
+    addLine.appendChild(bIn);
+    var bAdd = el('button', null, 'Add bullet');
+    bAdd.type = 'button';
+    function addBullet() {
+      var v = bIn.value.trim();
+      if (!v) return;
+      var edits = loadEdits();
+      if (!Array.isArray(edits.bullets[r.id])) edits.bullets[r.id] = [];
+      edits.bullets[r.id].push(v);
+      saveEdits(edits);
+      refresh();
+    }
+    bAdd.addEventListener('click', addBullet);
+    bIn.addEventListener('keydown', function (ev) { if (ev.key === 'Enter') addBullet(); });
+    addLine.appendChild(bAdd);
+    bl.appendChild(addLine);
+    td.appendChild(bl);
+
+    tr.appendChild(td);
+    return tr;
+  }
+
   function render(rows) {
     box.textContent = '';
+    if (!document.getElementById('pending-edit-style')) {
+      var st = document.createElement('style');
+      st.id = 'pending-edit-style';
+      st.textContent =
+        '.pending-bullets{text-align:left}' +
+        '.pending-bullet-list{margin:2px 0 2px 18px;padding:0}' +
+        '.pending-edit{text-align:left}' +
+        '.pending-name-input{width:55%;padding:4px 6px;margin-right:6px}' +
+        '.pending-bullet-input{width:55%;padding:4px 6px;margin-right:6px}' +
+        '.pending-bullet-line{margin:4px 0}' +
+        '.pending-edit button{margin-right:6px}' +
+        '.pending-add{margin-top:10px}' +
+        '.pending-add input{padding:4px 6px;margin-right:6px}' +
+        '.pending-add select{padding:4px 6px;margin-right:6px}';
+      document.head.appendChild(st);
+    }
     var h = document.createElement('h2');
     h.className = 'check-cat';
     h.textContent = 'Pending workouts';
@@ -127,30 +317,27 @@
     var note = document.createElement('p');
     note.className = 'check-note';
     note.textContent = rows.length
-      ? 'The next step waiting on each exercise, plus any category with nothing logged yet. Finish a step at 5x5 in the Workout portal and it drops off here.'
+      ? 'The next step waiting on each exercise, plus any category with nothing logged yet. Finish a step at 5x5 in the Workout portal and it drops off here. Edit renames, removes, adds, and bullet notes on this page only.'
       : 'Nothing pending \u2014 every ladder step is dated.';
     box.appendChild(note);
-    if (rows.length) {
-      GROUPS.forEach(function (gname) {
-        var grows = rows.filter(function (r) { return r.group === gname; });
-        if (!grows.length) return;
-        var gh = document.createElement('h3');
-        gh.className = 'pending-group';
-        gh.textContent = gname;
-        box.appendChild(gh);
-        var table = document.createElement('table');
-        table.className = 'check-table';
-        var tbody = document.createElement('tbody');
-        grows.forEach(function (r) {
-          var tr = document.createElement('tr');
-          if (r.single) {
-            var std = document.createElement('td');
-            std.colSpan = 3;
-            std.textContent = r.single;
-            tr.appendChild(std);
-            tbody.appendChild(tr);
-            return;
-          }
+    GROUPS.forEach(function (gname) {
+      var grows = rows.filter(function (r) { return r.group === gname; });
+      if (!grows.length) return;
+      var gh = document.createElement('h3');
+      gh.className = 'pending-group';
+      gh.textContent = gname;
+      box.appendChild(gh);
+      var table = document.createElement('table');
+      table.className = 'check-table';
+      var tbody = document.createElement('tbody');
+      grows.forEach(function (r) {
+        var tr = document.createElement('tr');
+        if (r.single) {
+          var std = document.createElement('td');
+          std.colSpan = 3;
+          std.textContent = r.single;
+          tr.appendChild(std);
+        } else {
           var td = document.createElement('td');
           td.className = 'tname';
           td.textContent = r.label;
@@ -162,12 +349,55 @@
           td3.className = 'check-sub';
           td3.textContent = r.sets || '\u2014';
           tr.appendChild(td3);
-          tbody.appendChild(tr);
+        }
+        var ctl = document.createElement('td');
+        var editBtn = el('button', null, 'Edit');
+        editBtn.type = 'button';
+        editBtn.addEventListener('click', function () {
+          editingId = (editingId === r.id) ? null : r.id;
+          refresh();
         });
-        table.appendChild(tbody);
-        box.appendChild(table);
+        ctl.appendChild(editBtn);
+        tr.appendChild(ctl);
+        tbody.appendChild(tr);
+        if (r.bullets && r.bullets.length && editingId !== r.id) {
+          tbody.appendChild(bulletRow(r, 4));
+        }
+        if (editingId === r.id) {
+          tbody.appendChild(editRow(r, 4));
+        }
       });
-    }
+      table.appendChild(tbody);
+      box.appendChild(table);
+    });
+
+    // Add an exercise to the list (front-page layer only).
+    var addBox = el('div', 'pending-add');
+    var aIn = document.createElement('input');
+    aIn.type = 'text';
+    aIn.placeholder = 'New exercise name\u2026';
+    addBox.appendChild(aIn);
+    var aSel = document.createElement('select');
+    GROUPS.forEach(function (g) {
+      var o = document.createElement('option');
+      o.value = g;
+      o.textContent = g;
+      aSel.appendChild(o);
+    });
+    addBox.appendChild(aSel);
+    var aBtn = el('button', null, 'Add exercise');
+    aBtn.type = 'button';
+    aBtn.addEventListener('click', function () {
+      var v = aIn.value.trim();
+      if (!v) return;
+      var edits = loadEdits();
+      edits.added.push({ id: 'c' + Date.now(), label: v, group: aSel.value });
+      saveEdits(edits);
+      refresh();
+    });
+    addBox.appendChild(aBtn);
+    box.appendChild(addBox);
+
     var p = document.createElement('p');
     var a = document.createElement('a');
     a.href = CHECKLIST_URL;
@@ -175,6 +405,10 @@
     p.appendChild(a);
     box.appendChild(p);
   }
+
+  window.addEventListener('storage', function (e) {
+    if (e.key === EDITS_KEY) refresh();
+  });
 
   fetch('index.json', { cache: 'no-store' })
     .then(function (r) { return r.json(); })
@@ -198,13 +432,19 @@
           // A named list he has never added to is pending by definition.
           var stored = parseRaw('workoutNotes:' + e.file);
           if (!stored || !stored.length) {
-            rows.push({ label: shortTitle(e), step: 'Nothing logged yet', sets: '', group: groupOf(e) });
+            rows.push({ id: 'N|' + e.file, label: shortTitle(e), baseLabel: shortTitle(e), step: 'Nothing logged yet', sets: '', group: groupOf(e) });
           }
           // Items with progress entries show their latest one here, in
           // the note page's own format (Damoni, Nov 26, 2026): the item
           // name, then " · date — text", one line, latest entry only.
           latestProgress(e.file).forEach(function (lp) {
-            rows.push({ label: shortTitle(e), step: lp.text, sets: fmtDate(lp.d) + ' \u2014 ' + lp.t, group: groupOf(e), single: lp.text + ' \u00B7 ' + fmtDate(lp.d) + ' \u2014 ' + lp.t });
+            rows.push({
+              id: 'P|' + e.file + '|' + lp.text,
+              label: lp.text, baseLabel: lp.text,
+              step: lp.text, sets: fmtDate(lp.d) + ' \u2014 ' + lp.t, group: groupOf(e),
+              single: lp.text + ' \u00B7 ' + fmtDate(lp.d) + ' \u2014 ' + lp.t,
+              restPart: ' \u00B7 ' + fmtDate(lp.d) + ' \u2014 ' + lp.t
+            });
           });
           return;
         }
@@ -217,15 +457,16 @@
           var total = (g.steps || []).length + (added[g.name] || []).length;
           if (!total) {
             // Named group with no steps at all: pending, never ages out.
-            rows.push({ label: label, step: 'Nothing logged yet', sets: '', group: groupFor(e, g.name) });
+            rows.push({ id: 'L|' + e.file + '|' + g.name, label: label, baseLabel: label, step: 'Nothing logged yet', sets: '', group: groupFor(e, g.name) });
             return;
           }
           var step = nextStep(e, g);
           if (!step) return;
-          rows.push({ label: label, step: step, sets: setsNote(e, g, step), group: groupFor(e, g.name) });
+          rows.push({ id: 'L|' + e.file + '|' + g.name, label: label, baseLabel: label, step: step, sets: setsNote(e, g, step), group: groupFor(e, g.name) });
         });
       });
-      render(rows);
+      baseRows = rows;
+      refresh();
     })
-    .catch(function () { render([]); });
+    .catch(function () { baseRows = []; render(applyEdits([])); });
 })();

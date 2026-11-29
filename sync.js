@@ -12,7 +12,7 @@
     appId: "1:534075148283:web:8d7d1110bbd561dcc0ed5e"
   };
 
-  var EXACT_KEYS = ['examHistory', 'examProgress', 'notepadNotes', 'notepadCleared', 'qualityNotes', 'qualityCleared', 'researchNotes', 'backdoorLog', 'frontChecklist'];
+  var EXACT_KEYS = ['examHistory', 'examProgress', 'notepadNotes', 'notepadCleared', 'qualityNotes', 'qualityCleared', 'researchNotes', 'backdoorLog', 'frontChecklist', 'pendingEdits'];
   var PREFIXES = ['workoutNotes:', 'ladderDates:', 'ladderAdded:', 'ladderSets:', 'noteProgress:'];
   // Removed lists (Pump Circumference — Damoni, Nov 26, 2026): their stored
   // entries are purged on every device and deleted from the cloud copy.
@@ -139,6 +139,31 @@
     (Array.isArray(R) ? R : []).forEach(function (x) { add(x, null); });
     return out;
   }
+  function mergePendingEdits(L, R) { // pendingEdits: removals + added union; renames local-first; bullets union by text
+    L = L || {}; R = R || {};
+    var out = { renames: {}, removed: {}, added: [], bullets: {} };
+    Object.keys(R.renames || {}).forEach(function (k) { out.renames[k] = R.renames[k]; });
+    Object.keys(L.renames || {}).forEach(function (k) { out.renames[k] = L.renames[k]; });
+    Object.keys(R.removed || {}).forEach(function (k) { out.removed[k] = true; });
+    Object.keys(L.removed || {}).forEach(function (k) { out.removed[k] = true; });
+    var seenAdded = {};
+    (Array.isArray(R.added) ? R.added : []).concat(Array.isArray(L.added) ? L.added : []).forEach(function (a) {
+      if (a && a.id && !seenAdded[a.id]) { seenAdded[a.id] = 1; out.added.push(a); }
+    });
+    var bKeys = {};
+    Object.keys(R.bullets || {}).forEach(function (k) { bKeys[k] = 1; });
+    Object.keys(L.bullets || {}).forEach(function (k) { bKeys[k] = 1; });
+    Object.keys(bKeys).forEach(function (k) {
+      var seen = {}, arr = [];
+      var rb = (R.bullets && Array.isArray(R.bullets[k])) ? R.bullets[k] : [];
+      var lb = (L.bullets && Array.isArray(L.bullets[k])) ? L.bullets[k] : [];
+      rb.concat(lb).forEach(function (b) {
+        if (typeof b === 'string' && !seen[b]) { seen[b] = 1; arr.push(b); }
+      });
+      if (arr.length) out.bullets[k] = arr;
+    });
+    return out;
+  }
   function mergeState(local, remote) {
     var out = {};
     var keys = {};
@@ -153,6 +178,7 @@
       else if (k === 'notepadCleared' || k === 'qualityCleared') out[k] = mergeCleared(L, R);
       else if (k === 'backdoorLog') out[k] = mergeLog(L, R);
       else if (k === 'frontChecklist') out[k] = mergeChecklist(L, R);
+      else if (k === 'pendingEdits') out[k] = mergePendingEdits(L, R);
       else out[k] = mergeGeneric(L, R);
     });
     return out;
