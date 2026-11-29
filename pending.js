@@ -40,6 +40,21 @@
 // the Workout portal sees the same updated/erased note. No other
 // workout key is ever written here, and no entry's date or item key
 // changes; only the displayed entry's text, or its removal.
+// Every detail editable (Damoni, Nov 28, 2026, widening): the editor
+// now writes through to wherever each detail lives, always in the
+// exact shape the Workout pages themselves write, so no key or flow
+// changes form: progress-note date (with its text, noteProgress:),
+// the sets value on a ladder step (ladderSets:), the name of a step
+// HE added (ladderAdded:, with any sets/dates recorded under the old
+// step text migrated to the new one), and a progress item's name
+// (workoutNotes: + the noteProgress: key migration — the same rename
+// the Workout list page performs, including materializing the stored
+// list from the data file when he has none yet). Two details stay
+// front-page-only, because where they live cannot be rewritten by any
+// page: seeded step texts and ladder group / list names live in the
+// published workout data files, and every logged date/set key embeds
+// them — renaming those here would orphan his logged data, so the
+// name field covers them with the front-page rename instead.
 (function () {
   var box = document.getElementById('pending-box');
   if (!box) return;
@@ -170,12 +185,12 @@
     }
     return -1;
   }
-  function rewriteNote(ref, newText) {
+  function rewriteNote(ref, newText, newDate) {
     var key = 'noteProgress:' + ref.file;
     var all = parse(key, {});
     var idx = findNoteEntry(all, ref);
     if (idx < 0) return false;
-    all[ref.item][idx] = { d: ref.d, t: newText };
+    all[ref.item][idx] = { d: newDate || ref.d, t: newText };
     try { localStorage.setItem(key, JSON.stringify(all)); } catch (e) { return false; }
     return true;
   }
@@ -189,6 +204,132 @@
     try { localStorage.setItem(key, JSON.stringify(all)); } catch (e) { return false; }
     return true;
   }
+
+  // ---------- more write-throughs: sets, added steps, item names ----------
+  function todayStr() {
+    function p(x) { return (x < 10 ? '0' : '') + x; }
+    var n = new Date();
+    return n.getFullYear() + '-' + p(n.getMonth() + 1) + '-' + p(n.getDate());
+  }
+  // Sets value for one ladder step (ladderSets:<file>, key "group|step",
+  // value {v, d} — the shape the Workout pages write; a legacy plain
+  // value is read as {v}). Saving an empty value deletes the record.
+  function setsRecord(entry, group, step) {
+    var all = parse('ladderSets:' + entry.file, {});
+    var rec = all[group.name + '|' + step];
+    if (rec === undefined || rec === null) return null;
+    if (typeof rec === 'object') return { v: rec.v, d: rec.d || null };
+    return { v: rec, d: null };
+  }
+  function saveSets(ref, v) {
+    var key = 'ladderSets:' + ref.file;
+    var all = parse(key, {});
+    var k = ref.group + '|' + ref.step;
+    if (v === '' || v === null || v === undefined) {
+      delete all[k];
+    } else {
+      var prev = all[k];
+      var d = (prev && typeof prev === 'object' && prev.d) ? prev.d : todayStr();
+      all[k] = { v: v, d: d };
+    }
+    try { localStorage.setItem(key, JSON.stringify(all)); } catch (e) { return false; }
+    return true;
+  }
+  // Rename one of HIS added steps (ladderAdded:<file>); any sets/dates
+  // recorded under the old step text move to the new text.
+  function renameAddedStep(ref, newStep) {
+    var aKey = 'ladderAdded:' + ref.file;
+    var added = parse(aKey, {});
+    var arr = Array.isArray(added[ref.group]) ? added[ref.group] : [];
+    var i = arr.indexOf(ref.step);
+    if (i < 0) return false;
+    arr[i] = newStep;
+    added[ref.group] = arr;
+    try { localStorage.setItem(aKey, JSON.stringify(added)); } catch (e) { return false; }
+    ['ladderSets:', 'ladderDates:'].forEach(function (pre) {
+      var key = pre + ref.file;
+      var all = parse(key, {});
+      var oldK = ref.group + '|' + ref.step, newK = ref.group + '|' + newStep;
+      if (all[oldK] !== undefined) {
+        if (all[newK] === undefined) all[newK] = all[oldK];
+        delete all[oldK];
+        try { localStorage.setItem(key, JSON.stringify(all)); } catch (e) {}
+      }
+    });
+    return true;
+  }
+  // Move front-page layer entries (bullets etc.) when a row id changes.
+  function remapEditKeys(oldId, newId) {
+    if (oldId === newId) return;
+    var edits = loadEdits();
+    ['renames', 'removed', 'bullets'].forEach(function (part) {
+      if (edits[part] && edits[part][oldId] !== undefined) {
+        if (edits[part][newId] === undefined) edits[part][newId] = edits[part][oldId];
+        delete edits[part][oldId];
+      }
+    });
+    if (Array.isArray(edits.order)) {
+      edits.order = edits.order.map(function (x) { return x === oldId ? newId : x; });
+    }
+    saveEdits(edits);
+  }
+  // Rename a progress item where it lives: the notes list
+  // (workoutNotes:<file>) plus the progress entries' key
+  // (noteProgress:<file>) — the same rename the Workout list page
+  // performs. With no stored list yet, the stored list is materialized
+  // from the list's data file with the rename applied (stored-wins).
+  function renameProgressItem(ref, newItem, done) {
+    var file = ref.file, oldItem = ref.item;
+    function migrateProgress() {
+      var key = 'noteProgress:' + file;
+      var all = parse(key, {});
+      if (all[oldItem]) {
+        var entries = all[oldItem];
+        if (Array.isArray(all[newItem])) {
+          all[newItem] = all[newItem].concat(entries);
+          all[newItem].sort(function (a, b) { return (a.d < b.d ? -1 : a.d > b.d ? 1 : 0); });
+        } else {
+          all[newItem] = entries;
+        }
+        delete all[oldItem];
+        try { localStorage.setItem(key, JSON.stringify(all)); } catch (e) {}
+      }
+      remapEditKeys('P|' + file + '|' + oldItem, 'P|' + file + '|' + newItem);
+      done(true);
+    }
+    var stored = parseRaw('workoutNotes:' + file);
+    if (Array.isArray(stored)) {
+      var i = stored.indexOf(oldItem);
+      if (i >= 0) {
+        stored[i] = newItem;
+        try { localStorage.setItem('workoutNotes:' + file, JSON.stringify(stored)); } catch (e) {}
+      }
+      migrateProgress();
+      return;
+    }
+    if (stored && Array.isArray(stored.notes)) {
+      var j = stored.notes.indexOf(oldItem);
+      if (j >= 0) {
+        stored.notes[j] = newItem;
+        try { localStorage.setItem('workoutNotes:' + file, JSON.stringify(stored)); } catch (e) {}
+      }
+      migrateProgress();
+      return;
+    }
+    fetch(file, { cache: 'no-store' })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        var seed = Array.isArray(data) ? data : (data && Array.isArray(data.notes) ? data.notes : []);
+        var list = seed.slice();
+        var k = list.indexOf(oldItem);
+        if (k >= 0) {
+          list[k] = newItem;
+          try { localStorage.setItem('workoutNotes:' + file, JSON.stringify(list)); } catch (e) {}
+        }
+        migrateProgress();
+      })
+      .catch(function () { migrateProgress(); });
+  }
   function rebuildRows() {
     if (!loadedData) return;
     baseRows = buildRows(loadedData);
@@ -200,6 +341,7 @@
   var editingId = null;  // row id currently in edit mode, if any
   var armedRemoveId = null; // row id whose Remove button is armed (two-tap remove)
   var armedEraseId = null;  // row id whose Erase note button is armed (two-tap erase)
+  var armedSetsId = null;   // row id whose Erase sets button is armed (two-tap erase)
 
   function applyEdits(rows) {
     var edits = loadEdits();
@@ -352,6 +494,29 @@
     saveBtn.type = 'button';
     saveBtn.addEventListener('click', function () {
       var v = nameIn.value.trim();
+      if (r.noteRef) {
+        // Progress row: the name IS the item — rename it where it
+        // lives (workoutNotes: + noteProgress: key migration).
+        var oldItem = r.baseLabel || '';
+        if (!v || v === oldItem) { editingId = null; refresh(); return; }
+        renameProgressItem({ file: r.noteRef.file, item: oldItem }, v, function () {
+          editingId = null;
+          rebuildRows();
+        });
+        return;
+      }
+      if (r.custom) {
+        // His own front-page entry: the name lives in the layer's
+        // added list — update it there.
+        var editsC = loadEdits();
+        var cid = r.id.slice(2);
+        if (v) editsC.added.forEach(function (a) { if (a.id === cid) a.label = v; });
+        delete editsC.renames[r.id];
+        saveEdits(editsC);
+        editingId = null;
+        refresh();
+        return;
+      }
       var edits = loadEdits();
       if (v && v !== (r.baseLabel || '')) edits.renames[r.id] = v;
       else delete edits.renames[r.id];
@@ -395,6 +560,29 @@
       refresh();
     });
     td.appendChild(rmBtn);
+
+    // Custom rows: move between sections (the group lives in the layer).
+    if (r.custom) {
+      var mv = el('div', 'pending-bullet-line');
+      mv.appendChild(el('span', null, 'Section: '));
+      var gSel = document.createElement('select');
+      GROUPS.forEach(function (g) {
+        var o = document.createElement('option');
+        o.value = g; o.textContent = g;
+        if (g === r.group) o.selected = true;
+        gSel.appendChild(o);
+      });
+      gSel.addEventListener('change', function () {
+        var edits = loadEdits();
+        var cid = r.id.slice(2);
+        edits.added.forEach(function (a) { if (a.id === cid) a.group = gSel.value; });
+        saveEdits(edits);
+        editingId = null;
+        refresh();
+      });
+      mv.appendChild(gSel);
+      td.appendChild(mv);
+    }
 
     // Bullet editor: current bullets with a delete each, plus an add row.
     var bl = el('div', 'pending-bullet-edit');
@@ -440,18 +628,23 @@
     // note itself in noteProgress:<file> — same style as the layer.
     if (r.noteRef) {
       var nb = el('div', 'pending-note-edit');
-      nb.appendChild(el('div', 'pending-note-label', 'Progress note on this entry (saving updates the note itself):'));
+      nb.appendChild(el('div', 'pending-note-label', 'Progress note + date on this entry (saving updates the note itself):'));
       var nText = document.createElement('textarea');
       nText.className = 'pending-note-input';
       nText.rows = 3;
       nText.value = r.noteRef.t;
       nb.appendChild(nText);
+      var nDate = document.createElement('input');
+      nDate.type = 'date';
+      nDate.className = 'pending-date-input';
+      nDate.value = r.noteRef.d || '';
+      nb.appendChild(nDate);
       var nSave = el('button', null, 'Save note');
       nSave.type = 'button';
       nSave.addEventListener('click', function () {
         var v = nText.value.trim();
         if (!v) return;
-        if (rewriteNote(r.noteRef, v)) { editingId = null; rebuildRows(); }
+        if (rewriteNote(r.noteRef, v, nDate.value || r.noteRef.d)) { editingId = null; rebuildRows(); }
       });
       nb.appendChild(nSave);
       var nErase = el('button', null, armedEraseId === r.id ? 'Tap again to erase note' : 'Erase note');
@@ -470,6 +663,65 @@
       });
       nb.appendChild(nErase);
       td.appendChild(nb);
+    }
+
+    // Sets editor (ladder rows with a current step): the value lives
+    // in ladderSets:<file> — saving updates the record itself.
+    if (r.setsRef) {
+      var sb = el('div', 'pending-note-edit');
+      sb.appendChild(el('div', 'pending-note-label', 'Sets logged for this step (saving updates the record itself):'));
+      var sIn = document.createElement('input');
+      sIn.type = 'text';
+      sIn.className = 'pending-name-input';
+      sIn.placeholder = 'Sets, e.g. 2.5';
+      sIn.value = (r.setsRef.v === null || r.setsRef.v === undefined) ? '' : String(r.setsRef.v);
+      sb.appendChild(sIn);
+      var sSave = el('button', null, 'Save sets');
+      sSave.type = 'button';
+      sSave.addEventListener('click', function () {
+        if (saveSets(r.setsRef, sIn.value.trim())) { editingId = null; rebuildRows(); }
+      });
+      sb.appendChild(sSave);
+      if (r.setsRef.v !== null && r.setsRef.v !== undefined) {
+        var sErase = el('button', null, armedSetsId === r.id ? 'Tap again to erase sets' : 'Erase sets');
+        sErase.type = 'button';
+        sErase.addEventListener('click', function () {
+          if (armedSetsId !== r.id) {
+            armedSetsId = r.id;
+            sErase.textContent = 'Tap again to erase sets';
+            setTimeout(function () {
+              if (armedSetsId === r.id) { armedSetsId = null; sErase.textContent = 'Erase sets'; }
+            }, 4000);
+            return;
+          }
+          armedSetsId = null;
+          if (saveSets(r.setsRef, '')) { editingId = null; rebuildRows(); }
+        });
+        sb.appendChild(sErase);
+      }
+      td.appendChild(sb);
+
+      if (r.stepAdded) {
+        // A step HE added: its name lives in ladderAdded:<file>.
+        var tb = el('div', 'pending-note-edit');
+        tb.appendChild(el('div', 'pending-note-label', 'Step name — your added step (saving renames it in the workout data):'));
+        var tIn = document.createElement('input');
+        tIn.type = 'text';
+        tIn.className = 'pending-name-input';
+        tIn.value = r.setsRef.step;
+        tb.appendChild(tIn);
+        var tSave = el('button', null, 'Save step name');
+        tSave.type = 'button';
+        tSave.addEventListener('click', function () {
+          var nv = tIn.value.trim();
+          if (!nv || nv === r.setsRef.step) return;
+          if (renameAddedStep(r.setsRef, nv)) { editingId = null; rebuildRows(); }
+        });
+        tb.appendChild(tSave);
+        td.appendChild(tb);
+      } else {
+        td.appendChild(el('p', 'pending-note-label', 'The step text comes from the workout list file and is not renamed here.'));
+      }
     }
 
     tr.appendChild(td);
@@ -496,6 +748,7 @@
         '.pending-note-edit{margin-top:10px;border-top:1px solid #e2e8f0;padding-top:8px}' +
         '.pending-note-label{font-size:.9rem;color:#475569;margin-bottom:4px}' +
         '.pending-note-input{width:90%;padding:4px 6px;display:block;margin-bottom:6px}' +
+        '.pending-date-input{padding:4px 6px;display:block;margin-bottom:6px}' +
         '.pending-note-edit button{margin-right:6px}' +
         '.pending-dragging{opacity:.4}' +
         '.pending-drop-before{box-shadow:inset 0 3px 0 #2563eb}' +
@@ -509,7 +762,7 @@
     var note = document.createElement('p');
     note.className = 'check-note';
     note.textContent = rows.length
-      ? 'The next step waiting on each exercise, plus any category with nothing logged yet. Finish a step at 5x5 in the Workout portal and it drops off here. Edit renames, removes, adds, and bullet notes on this page only. Drag the handle to reorder inside a section.'
+      ? 'The next step waiting on each exercise, plus any category with nothing logged yet. Finish a step at 5x5 in the Workout portal and it drops off here. Tap Edit on any entry to change its details \u2014 edits save here and in the workout data they come from. Drag the handle to reorder inside a section.'
       : 'Nothing pending \u2014 every ladder step is dated.';
     box.appendChild(note);
     GROUPS.forEach(function (gname) {
@@ -652,7 +905,14 @@
         }
         var step = nextStep(e, g);
         if (!step) return;
-        rows.push({ id: 'L|' + e.file + '|' + g.name, label: label, baseLabel: label, step: step, sets: setsNote(e, g, step), group: groupFor(e, g.name) });
+        var sRec = setsRecord(e, g, step);
+        var addedList = (parse('ladderAdded:' + e.file, {})[g.name]) || [];
+        rows.push({
+          id: 'L|' + e.file + '|' + g.name, label: label, baseLabel: label, step: step,
+          sets: setsNote(e, g, step), group: groupFor(e, g.name),
+          setsRef: { file: e.file, group: g.name, step: step, v: sRec ? sRec.v : null, d: sRec ? sRec.d : null },
+          stepAdded: addedList.indexOf(step) >= 0
+        });
       });
     });
     return rows;
