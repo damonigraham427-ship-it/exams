@@ -561,13 +561,6 @@ let clItems = [];
 try { clItems = JSON.parse(localStorage.getItem(clKey) || '[]') || []; } catch (e) { clItems = []; }
 if (!Array.isArray(clItems)) clItems = [];
 function clSave() { try { localStorage.setItem(clKey, JSON.stringify(clItems)); } catch (e) { /* storage unavailable */ } }
-// Old-format weight text (Damoni, Nov 28, 2026): a number stuck straight
-// onto "lb" ("25lb", "45lb 5x5"). A line carrying it gets a button that
-// removes just that part, keeping the rest of the line.
-const clOldFmt = /\d+(?:\.\d+)?lb(?:\s+\d+x\d+)?/;
-function clStrip(text) {
-  return text.replace(clOldFmt, ' ').replace(/\s{2,}/g, ' ').replace(/^[\s\u00B7\u2014-]+|[\s\u00B7\u2014-]+$/g, '');
-}
 function clRender() {
   const list = document.getElementById('cl-list');
   if (!list) return;
@@ -584,19 +577,6 @@ function clRender() {
     sp.className = 'cl-text' + (it.done ? ' cl-done' : '');
     sp.textContent = it.text;
     li.appendChild(sp);
-    const clM = it.text.match(clOldFmt);
-    if (clM) {
-      const strip = document.createElement('button');
-      strip.type = 'button';
-      strip.className = 'note-del';
-      strip.textContent = 'Remove \u2018' + clM[0] + '\u2019';
-      strip.addEventListener('click', () => {
-        const nt = clStrip(it.text);
-        if (nt) it.text = nt; else clItems.splice(i, 1);
-        clSave(); clRender();
-      });
-      li.appendChild(strip);
-    }
     const del = document.createElement('button');
     del.type = 'button';
     del.className = 'note-del';

@@ -236,23 +236,6 @@
     try { localStorage.setItem(key, JSON.stringify(all)); } catch (e) { return false; }
     return true;
   }
-  // Old-format weight text (Damoni, Nov 28, 2026): a number stuck
-  // straight onto "lb" — "25lb", "45lb 2x2", "10lb 3x3", "45lb 5x5" —
-  // left over from the old format. The current format spaces it
-  // ("25 lb · 5x5"), which never matches. His hands only: the strip
-  // controls below remove just the fragment from whichever field
-  // holds it; nothing here touches his data on its own.
-  var OLD_FMT = /\d+(?:\.\d+)?lb(?:\s+\d+x\d+)?/;
-  function oldFragment(text) {
-    var m = String(text || '').match(OLD_FMT);
-    return m ? m[0] : null;
-  }
-  function stripFragment(text) {
-    return String(text || '').replace(OLD_FMT, ' ')
-      .replace(/\s{2,}/g, ' ')
-      .replace(/^[\s\u00B7\u2014-]+|[\s\u00B7\u2014-]+$/g, '');
-  }
-
   // Rename one of HIS added steps (ladderAdded:<file>); any sets/dates
   // recorded under the old step text move to the new text.
   function renameAddedStep(ref, newStep) {
@@ -357,11 +340,11 @@
   var baseRows = null;   // rows as pulled, before the edit layer
   var loadedData = null; // the fetched index data, kept so rows can rebuild after a note write-through
   var editingId = null;  // row id currently in edit mode, if any
+  var addOpen = false;   // the + add-a-text row is open
   var armedRemoveId = null; // row id whose Remove button is armed (two-tap remove)
   var armedEraseId = null;  // row id whose Erase note button is armed (two-tap erase)
   var armedSetsId = null;   // row id whose Erase sets button is armed (two-tap erase)
   var armedClearId = null;  // row id whose Clear line button is armed (two-tap clear)
-  var armedStripId = null;  // key whose Remove-old-format-text button is armed (two-tap strip)
 
   function applyEdits(rows) {
     var edits = loadEdits();
@@ -620,31 +603,6 @@
         refresh();
       });
       line.appendChild(del);
-      var bFrag = oldFragment(b);
-      if (bFrag) {
-        var bStrip = el('button', null, armedStripId === r.id + '|b|' + b ? 'Tap again to remove' : 'Remove \u2018' + bFrag + '\u2019');
-        bStrip.type = 'button';
-        bStrip.addEventListener('click', function () {
-          var key = r.id + '|b|' + b;
-          if (armedStripId !== key) {
-            armedStripId = key;
-            bStrip.textContent = 'Tap again to remove';
-            setTimeout(function () {
-              if (armedStripId === key) { armedStripId = null; bStrip.textContent = 'Remove \u2018' + bFrag + '\u2019'; }
-            }, 4000);
-            return;
-          }
-          armedStripId = null;
-          var edits = loadEdits();
-          var arr = (edits.bullets[r.id] || []).map(function (x) {
-            return x === b ? stripFragment(x) : x;
-          }).filter(function (x) { return x; });
-          if (arr.length) edits.bullets[r.id] = arr; else delete edits.bullets[r.id];
-          saveEdits(edits);
-          refresh();
-        });
-        line.appendChild(bStrip);
-      }
       bl.appendChild(line);
     });
     var addLine = el('div', 'pending-bullet-line');
@@ -711,61 +669,6 @@
       td.appendChild(nb);
     }
 
-    // Old-format strips (progress rows): remove just the fragment
-    // from the item's name (a real rename — progress migrates with
-    // it) or from the shown note's text (the note itself is
-    // rewritten, date kept). His logged history stays intact.
-    if (r.noteRef) {
-      var nameFrag = oldFragment(r.noteRef.item);
-      if (nameFrag) {
-        var nf = el('div', 'pending-note-edit');
-        nf.appendChild(el('div', 'pending-note-label', 'Old-format text in this entry\u2019s name: \u2018' + nameFrag + '\u2019'));
-        var nfBtn = el('button', null, armedStripId === r.id + '|name' ? 'Tap again to remove it' : 'Remove that text from the name');
-        nfBtn.type = 'button';
-        nfBtn.addEventListener('click', function () {
-          if (armedStripId !== r.id + '|name') {
-            armedStripId = r.id + '|name';
-            nfBtn.textContent = 'Tap again to remove it';
-            setTimeout(function () {
-              if (armedStripId === r.id + '|name') { armedStripId = null; nfBtn.textContent = 'Remove that text from the name'; }
-            }, 4000);
-            return;
-          }
-          armedStripId = null;
-          var newName = stripFragment(r.noteRef.item);
-          if (!newName || newName === r.noteRef.item) return;
-          renameProgressItem(r.noteRef, newName, function (ok) {
-            if (ok) { editingId = null; rebuildRows(); }
-          });
-        });
-        nf.appendChild(nfBtn);
-        td.appendChild(nf);
-      }
-      var noteFrag = oldFragment(r.noteRef.t);
-      if (noteFrag) {
-        var tf = el('div', 'pending-note-edit');
-        tf.appendChild(el('div', 'pending-note-label', 'Old-format text in this note: \u2018' + noteFrag + '\u2019'));
-        var tfBtn = el('button', null, armedStripId === r.id + '|note' ? 'Tap again to remove it' : 'Remove that text from the note');
-        tfBtn.type = 'button';
-        tfBtn.addEventListener('click', function () {
-          if (armedStripId !== r.id + '|note') {
-            armedStripId = r.id + '|note';
-            tfBtn.textContent = 'Tap again to remove it';
-            setTimeout(function () {
-              if (armedStripId === r.id + '|note') { armedStripId = null; tfBtn.textContent = 'Remove that text from the note'; }
-            }, 4000);
-            return;
-          }
-          armedStripId = null;
-          var newText = stripFragment(r.noteRef.t);
-          if (!newText || newText === r.noteRef.t) return;
-          if (rewriteNote(r.noteRef, newText, r.noteRef.d)) { editingId = null; rebuildRows(); }
-        });
-        tf.appendChild(tfBtn);
-        td.appendChild(tf);
-      }
-    }
-
     // Clear the weight · sets line (ladder rows with a current step;
     // Damoni, Nov 28, 2026): a front-page layer mark only —
     // pendingEdits.cleared, keyed row id + step text. His ladderSets
@@ -821,24 +724,6 @@
         if (saveSets(r.setsRef, sIn.value.trim())) { editingId = null; rebuildRows(); }
       });
       sb.appendChild(sSave);
-      var setsFrag = (r.setsRef.v === null || r.setsRef.v === undefined) ? null : oldFragment(r.setsRef.v);
-      if (setsFrag) {
-        var sfBtn = el('button', null, armedStripId === r.id + '|sets' ? 'Tap again to remove it' : 'Remove \u2018' + setsFrag + '\u2019 from the sets value');
-        sfBtn.type = 'button';
-        sfBtn.addEventListener('click', function () {
-          if (armedStripId !== r.id + '|sets') {
-            armedStripId = r.id + '|sets';
-            sfBtn.textContent = 'Tap again to remove it';
-            setTimeout(function () {
-              if (armedStripId === r.id + '|sets') { armedStripId = null; sfBtn.textContent = 'Remove \u2018' + setsFrag + '\u2019 from the sets value'; }
-            }, 4000);
-            return;
-          }
-          armedStripId = null;
-          if (saveSets(r.setsRef, stripFragment(r.setsRef.v))) { editingId = null; rebuildRows(); }
-        });
-        sb.appendChild(sfBtn);
-      }
       if (r.setsRef.v !== null && r.setsRef.v !== undefined) {
         var sErase = el('button', null, armedSetsId === r.id ? 'Tap again to erase sets' : 'Erase sets');
         sErase.type = 'button';
@@ -919,7 +804,7 @@
     var note = document.createElement('p');
     note.className = 'check-note';
     note.textContent = rows.length
-      ? 'The next step waiting on each exercise, plus any category with nothing logged yet. Finish a step at 5x5 in the Workout portal and it drops off here. Tap Edit on any entry to change its details \u2014 edits save here and in the workout data they come from. Drag the handle to reorder inside a section.'
+      ? 'The next step waiting on each exercise, plus any category with nothing logged yet. Finish a step at 5x5 in the Workout portal and it drops off here. Tap + to add a text. Every entry can be edited and deleted, and dragged by its handle to move it inside its section.'
       : 'Nothing pending \u2014 every ladder step is dated.';
     box.appendChild(note);
     GROUPS.forEach(function (gname) {
@@ -968,6 +853,18 @@
           refresh();
         });
         ctl.appendChild(editBtn);
+        // His own entered texts get a Bullets button (Damoni,
+        // Nov 28, 2026): it opens the entry's panel, where its
+        // bullet points are added and deleted.
+        if (r.id.indexOf('C|') === 0) {
+          var bBtn = el('button', null, 'Bullets');
+          bBtn.type = 'button';
+          bBtn.addEventListener('click', function () {
+            editingId = r.id;
+            refresh();
+          });
+          ctl.appendChild(bBtn);
+        }
         tr.appendChild(ctl);
         tbody.appendChild(tr);
         if (r.bullets && r.bullets.length && editingId !== r.id) {
@@ -981,31 +878,44 @@
       box.appendChild(table);
     });
 
-    // Add an exercise to the list (front-page layer only).
+    // Add a text (Damoni, Nov 28, 2026): a plus sign; tapping it
+    // opens one input and a section pick, and the entered text
+    // becomes an entry in that section. Nothing more.
     var addBox = el('div', 'pending-add');
-    var aIn = document.createElement('input');
-    aIn.type = 'text';
-    aIn.placeholder = 'New exercise name\u2026';
-    addBox.appendChild(aIn);
-    var aSel = document.createElement('select');
-    GROUPS.forEach(function (g) {
-      var o = document.createElement('option');
-      o.value = g;
-      o.textContent = g;
-      aSel.appendChild(o);
-    });
-    addBox.appendChild(aSel);
-    var aBtn = el('button', null, 'Add exercise');
-    aBtn.type = 'button';
-    aBtn.addEventListener('click', function () {
-      var v = aIn.value.trim();
-      if (!v) return;
-      var edits = loadEdits();
-      edits.added.push({ id: 'c' + Date.now(), label: v, group: aSel.value });
-      saveEdits(edits);
+    var plusBtn = el('button', null, '+ Add a text');
+    plusBtn.type = 'button';
+    plusBtn.addEventListener('click', function () {
+      addOpen = !addOpen;
       refresh();
     });
-    addBox.appendChild(aBtn);
+    addBox.appendChild(plusBtn);
+    if (addOpen) {
+      var aIn = document.createElement('input');
+      aIn.type = 'text';
+      aIn.placeholder = 'Enter a text\u2026';
+      addBox.appendChild(aIn);
+      var aSel = document.createElement('select');
+      GROUPS.forEach(function (g) {
+        var o = document.createElement('option');
+        o.value = g;
+        o.textContent = g;
+        aSel.appendChild(o);
+      });
+      addBox.appendChild(aSel);
+      var aBtn = el('button', null, 'Add');
+      aBtn.type = 'button';
+      function doAdd() {
+        var v = aIn.value.trim();
+        if (!v) return;
+        var edits = loadEdits();
+        edits.added.push({ id: 'c' + Date.now(), label: v, group: aSel.value });
+        saveEdits(edits);
+        refresh();
+      }
+      aBtn.addEventListener('click', doAdd);
+      aIn.addEventListener('keydown', function (ev) { if (ev.key === 'Enter') doAdd(); });
+      addBox.appendChild(aBtn);
+    }
     box.appendChild(addBox);
 
     var p = document.createElement('p');
