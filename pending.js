@@ -236,6 +236,23 @@
     try { localStorage.setItem(key, JSON.stringify(all)); } catch (e) { return false; }
     return true;
   }
+  // Old-format weight text (Damoni, Nov 28, 2026): a number stuck
+  // straight onto "lb" — "25lb", "45lb 2x2", "10lb 3x3", "45lb 5x5" —
+  // left over from the old format. The current format spaces it
+  // ("25 lb · 5x5"), which never matches. His hands only: the strip
+  // controls below remove just the fragment from whichever field
+  // holds it; nothing here touches his data on its own.
+  var OLD_FMT = /\d+(?:\.\d+)?lb(?:\s+\d+x\d+)?/;
+  function oldFragment(text) {
+    var m = String(text || '').match(OLD_FMT);
+    return m ? m[0] : null;
+  }
+  function stripFragment(text) {
+    return String(text || '').replace(OLD_FMT, ' ')
+      .replace(/\s{2,}/g, ' ')
+      .replace(/^[\s\u00B7\u2014-]+|[\s\u00B7\u2014-]+$/g, '');
+  }
+
   // Rename one of HIS added steps (ladderAdded:<file>); any sets/dates
   // recorded under the old step text move to the new text.
   function renameAddedStep(ref, newStep) {
@@ -344,6 +361,7 @@
   var armedEraseId = null;  // row id whose Erase note button is armed (two-tap erase)
   var armedSetsId = null;   // row id whose Erase sets button is armed (two-tap erase)
   var armedClearId = null;  // row id whose Clear line button is armed (two-tap clear)
+  var armedStripId = null;  // key whose Remove-old-format-text button is armed (two-tap strip)
 
   function applyEdits(rows) {
     var edits = loadEdits();
@@ -602,6 +620,31 @@
         refresh();
       });
       line.appendChild(del);
+      var bFrag = oldFragment(b);
+      if (bFrag) {
+        var bStrip = el('button', null, armedStripId === r.id + '|b|' + b ? 'Tap again to remove' : 'Remove \u2018' + bFrag + '\u2019');
+        bStrip.type = 'button';
+        bStrip.addEventListener('click', function () {
+          var key = r.id + '|b|' + b;
+          if (armedStripId !== key) {
+            armedStripId = key;
+            bStrip.textContent = 'Tap again to remove';
+            setTimeout(function () {
+              if (armedStripId === key) { armedStripId = null; bStrip.textContent = 'Remove \u2018' + bFrag + '\u2019'; }
+            }, 4000);
+            return;
+          }
+          armedStripId = null;
+          var edits = loadEdits();
+          var arr = (edits.bullets[r.id] || []).map(function (x) {
+            return x === b ? stripFragment(x) : x;
+          }).filter(function (x) { return x; });
+          if (arr.length) edits.bullets[r.id] = arr; else delete edits.bullets[r.id];
+          saveEdits(edits);
+          refresh();
+        });
+        line.appendChild(bStrip);
+      }
       bl.appendChild(line);
     });
     var addLine = el('div', 'pending-bullet-line');
@@ -668,6 +711,61 @@
       td.appendChild(nb);
     }
 
+    // Old-format strips (progress rows): remove just the fragment
+    // from the item's name (a real rename — progress migrates with
+    // it) or from the shown note's text (the note itself is
+    // rewritten, date kept). His logged history stays intact.
+    if (r.noteRef) {
+      var nameFrag = oldFragment(r.noteRef.item);
+      if (nameFrag) {
+        var nf = el('div', 'pending-note-edit');
+        nf.appendChild(el('div', 'pending-note-label', 'Old-format text in this entry\u2019s name: \u2018' + nameFrag + '\u2019'));
+        var nfBtn = el('button', null, armedStripId === r.id + '|name' ? 'Tap again to remove it' : 'Remove that text from the name');
+        nfBtn.type = 'button';
+        nfBtn.addEventListener('click', function () {
+          if (armedStripId !== r.id + '|name') {
+            armedStripId = r.id + '|name';
+            nfBtn.textContent = 'Tap again to remove it';
+            setTimeout(function () {
+              if (armedStripId === r.id + '|name') { armedStripId = null; nfBtn.textContent = 'Remove that text from the name'; }
+            }, 4000);
+            return;
+          }
+          armedStripId = null;
+          var newName = stripFragment(r.noteRef.item);
+          if (!newName || newName === r.noteRef.item) return;
+          renameProgressItem(r.noteRef, newName, function (ok) {
+            if (ok) { editingId = null; rebuildRows(); }
+          });
+        });
+        nf.appendChild(nfBtn);
+        td.appendChild(nf);
+      }
+      var noteFrag = oldFragment(r.noteRef.t);
+      if (noteFrag) {
+        var tf = el('div', 'pending-note-edit');
+        tf.appendChild(el('div', 'pending-note-label', 'Old-format text in this note: \u2018' + noteFrag + '\u2019'));
+        var tfBtn = el('button', null, armedStripId === r.id + '|note' ? 'Tap again to remove it' : 'Remove that text from the note');
+        tfBtn.type = 'button';
+        tfBtn.addEventListener('click', function () {
+          if (armedStripId !== r.id + '|note') {
+            armedStripId = r.id + '|note';
+            tfBtn.textContent = 'Tap again to remove it';
+            setTimeout(function () {
+              if (armedStripId === r.id + '|note') { armedStripId = null; tfBtn.textContent = 'Remove that text from the note'; }
+            }, 4000);
+            return;
+          }
+          armedStripId = null;
+          var newText = stripFragment(r.noteRef.t);
+          if (!newText || newText === r.noteRef.t) return;
+          if (rewriteNote(r.noteRef, newText, r.noteRef.d)) { editingId = null; rebuildRows(); }
+        });
+        tf.appendChild(tfBtn);
+        td.appendChild(tf);
+      }
+    }
+
     // Clear the weight · sets line (ladder rows with a current step;
     // Damoni, Nov 28, 2026): a front-page layer mark only —
     // pendingEdits.cleared, keyed row id + step text. His ladderSets
@@ -723,6 +821,24 @@
         if (saveSets(r.setsRef, sIn.value.trim())) { editingId = null; rebuildRows(); }
       });
       sb.appendChild(sSave);
+      var setsFrag = (r.setsRef.v === null || r.setsRef.v === undefined) ? null : oldFragment(r.setsRef.v);
+      if (setsFrag) {
+        var sfBtn = el('button', null, armedStripId === r.id + '|sets' ? 'Tap again to remove it' : 'Remove \u2018' + setsFrag + '\u2019 from the sets value');
+        sfBtn.type = 'button';
+        sfBtn.addEventListener('click', function () {
+          if (armedStripId !== r.id + '|sets') {
+            armedStripId = r.id + '|sets';
+            sfBtn.textContent = 'Tap again to remove it';
+            setTimeout(function () {
+              if (armedStripId === r.id + '|sets') { armedStripId = null; sfBtn.textContent = 'Remove \u2018' + setsFrag + '\u2019 from the sets value'; }
+            }, 4000);
+            return;
+          }
+          armedStripId = null;
+          if (saveSets(r.setsRef, stripFragment(r.setsRef.v))) { editingId = null; rebuildRows(); }
+        });
+        sb.appendChild(sfBtn);
+      }
       if (r.setsRef.v !== null && r.setsRef.v !== undefined) {
         var sErase = el('button', null, armedSetsId === r.id ? 'Tap again to erase sets' : 'Erase sets');
         sErase.type = 'button';
