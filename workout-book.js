@@ -14,11 +14,18 @@
 // "No category" are always there). Deleting a category does NOT
 // delete its pages — they fall back to No category.
 // State: localStorage 'workoutBook' = {pages: [{id, title, bullets,
-// notes, comments, cat, ts}], cats: [{id, name, ts}], removed:
+// notes, comments, cat, scroll, ts}], cats: [{id, name, ts}], removed:
 // {pageId: ts}, removedCats: {catId: ts}} — synced by the master
 // sync.js ('workoutBook' EXACT_KEY, mergeWorkoutBook: union by id,
 // newest ts wins, tombstones win over older versions). Starts
 // empty; Edison enters none of his data.
+// Scrolls (Damoni, Nov 30, 2026, after the book was live): the book
+// is organized into three scrolls — "Upper body" (the original
+// scroll; every page from before scrolls existed belongs to it),
+// "Lower body" and "Running" (both start empty). A page's scroll is
+// fixed at creation by which scroll is open; the pager and the
+// category bar work inside the open scroll. Pages with no scroll
+// field read as Upper body, so nothing he already wrote moves.
 (function () {
   var box = document.getElementById('workout-book-box');
   if (!box) return;
@@ -51,7 +58,10 @@
     '.wb-controls{display:flex;gap:8px;justify-content:center;margin:10px 0 2px}' +
     '.wb-del.armed{background:#dc2626;color:#fff;border-color:#dc2626}' +
     '.wb-catline{font-size:14px;color:#475569;margin:0 0 10px}' +
-    '.wb-catline select{font-size:14px;padding:3px 5px;margin-left:6px}';
+    '.wb-catline select{font-size:14px;padding:3px 5px;margin-left:6px}' +
+    '.wb-scrolls{display:flex;gap:6px;justify-content:center;margin:10px 0 2px}' +
+    '.wb-scrolls button{font-size:15px;padding:5px 14px;cursor:pointer}' +
+    '.wb-scrolls button.on{background:#0f766e;color:#fff;border-color:#0f766e}';
   document.head.appendChild(st);
 
   function load() {
@@ -66,10 +76,15 @@
   function save(s) { localStorage.setItem(KEY, JSON.stringify(s)); }
 
   var state = load();
-  var view = { cat: 'all', pageId: null };
+  var SCROLLS = [['upper', 'Upper body'], ['lower', 'Lower body'], ['running', 'Running']];
+  function pageScroll(p) {
+    for (var i = 0; i < SCROLLS.length; i++) if (p.scroll === SCROLLS[i][0]) return p.scroll;
+    return 'upper';
+  }
+  var view = { cat: 'all', pageId: null, scroll: 'upper' };
   try {
     var v = JSON.parse(localStorage.getItem(VIEW_KEY) || 'null');
-    if (v && typeof v === 'object') view = { cat: v.cat || 'all', pageId: v.pageId || null };
+    if (v && typeof v === 'object') view = { cat: v.cat || 'all', pageId: v.pageId || null, scroll: pageScroll({ scroll: v.scroll }) };
   } catch (e) {}
   var editing = null; // 'title' | 'notes' | 'comments' | 'cat-new' | 'cat-rename'
   var delArmed = false;
@@ -88,10 +103,14 @@
     return null;
   }
   function pageCat(p) { return (p.cat && catName(p.cat)) ? p.cat : null; }
+  function scrollPages() {
+    return state.pages.filter(function (p) { return pageScroll(p) === view.scroll; });
+  }
   function viewPages() {
-    if (view.cat === 'all') return state.pages.slice();
-    if (view.cat === 'none') return state.pages.filter(function (p) { return !pageCat(p); });
-    return state.pages.filter(function (p) { return pageCat(p) === view.cat; });
+    var sp = scrollPages();
+    if (view.cat === 'all') return sp;
+    if (view.cat === 'none') return sp.filter(function (p) { return !pageCat(p); });
+    return sp.filter(function (p) { return pageCat(p) === view.cat; });
   }
   function touch(page) { page.ts = Date.now(); }
 
@@ -123,7 +142,7 @@
 
     var controls = el('div', 'wb-controls');
     controls.appendChild(btn('+ Add a page', function () {
-      var np = { id: 'wb' + Date.now() + '-' + Math.random().toString(36).slice(2, 7), title: '', bullets: [], notes: '', comments: '', cat: (view.cat !== 'all' && view.cat !== 'none') ? view.cat : null, ts: Date.now() };
+      var np = { id: 'wb' + Date.now() + '-' + Math.random().toString(36).slice(2, 7), title: '', bullets: [], notes: '', comments: '', cat: (view.cat !== 'all' && view.cat !== 'none') ? view.cat : null, scroll: view.scroll, ts: Date.now() };
       state.pages.push(np);
       save(state);
       view.pageId = np.id;
@@ -132,6 +151,22 @@
       render();
     }));
     box.appendChild(controls);
+
+    // Scroll bar: the three scrolls, in his order
+    var sbar = el('div', 'wb-scrolls');
+    SCROLLS.forEach(function (sc) {
+      var b = btn(sc[1], function () {
+        if (view.scroll === sc[0]) return;
+        view.scroll = sc[0];
+        view.pageId = null;
+        editing = null; delArmed = false; catDelArmed = false;
+        saveView();
+        render();
+      });
+      if (view.scroll === sc[0]) b.className = 'on';
+      sbar.appendChild(b);
+    });
+    box.appendChild(sbar);
 
     // Category bar: selector + his category controls
     var bar = el('div', 'wb-catbar');
@@ -217,7 +252,7 @@
     box.appendChild(pager);
 
     if (!p) {
-      box.appendChild(el('p', 'wb-muted', state.pages.length ? 'No pages in this category yet. Add a page to put one here.' : 'No pages yet. Add a page to start the book.'));
+      box.appendChild(el('p', 'wb-muted', scrollPages().length ? 'No pages in this category yet. Add a page to put one here.' : 'No pages in this scroll yet. Add a page to put one here.'));
       return;
     }
 
