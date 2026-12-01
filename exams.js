@@ -14,6 +14,8 @@ function setView() {
   if (clBox) clBox.hidden = view !== 'categories';
   const pdBox = document.getElementById('pending-box');
   if (pdBox) pdBox.hidden = view !== 'categories';
+  const wbBox = document.getElementById('workout-book-box');
+  if (wbBox) wbBox.hidden = view !== 'categories';
   const ptBox = document.getElementById('portal-box');
   if (ptBox) ptBox.hidden = view !== 'categories';
   const invBox = document.getElementById('inventory-box');

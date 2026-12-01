@@ -12,7 +12,7 @@
     appId: "1:534075148283:web:8d7d1110bbd561dcc0ed5e"
   };
 
-  var EXACT_KEYS = ['examHistory', 'examProgress', 'notepadNotes', 'notepadCleared', 'qualityNotes', 'qualityCleared', 'researchNotes', 'backdoorLog', 'frontChecklist', 'pendingEdits', 'portalPages'];
+  var EXACT_KEYS = ['examHistory', 'examProgress', 'notepadNotes', 'notepadCleared', 'qualityNotes', 'qualityCleared', 'researchNotes', 'backdoorLog', 'frontChecklist', 'pendingEdits', 'portalPages', 'workoutBook'];
   var PREFIXES = ['workoutNotes:', 'ladderDates:', 'ladderAdded:', 'ladderSets:', 'noteProgress:'];
   // Removed lists (Pump Circumference — Damoni, Nov 26, 2026): their stored
   // entries are purged on every device and deleted from the cloud copy.
@@ -150,6 +150,33 @@
     });
     return out;
   }
+  function mergeWorkoutBook(L, R) { // workoutBook: pages union by id, newest page ts wins; deletion tombstones win over older page versions; local page order first, remote-only pages appended (master front page only)
+    L = (L && typeof L === 'object') ? L : {};
+    R = (R && typeof R === 'object') ? R : {};
+    var removed = {};
+    [R.removed || {}, L.removed || {}].forEach(function (m) {
+      Object.keys(m).forEach(function (id) {
+        if (typeof m[id] === 'number' && (typeof removed[id] !== 'number' || m[id] > removed[id])) removed[id] = m[id];
+      });
+    });
+    var byId = {};
+    [R.pages || [], L.pages || []].forEach(function (arr) {
+      (Array.isArray(arr) ? arr : []).forEach(function (p) {
+        if (p && p.id && (!byId[p.id] || (p.ts || 0) >= (byId[p.id].ts || 0))) byId[p.id] = p;
+      });
+    });
+    var alive = {};
+    Object.keys(byId).forEach(function (id) {
+      var p = byId[id];
+      if (!(typeof removed[id] === 'number' && removed[id] >= (p.ts || 0))) alive[id] = p;
+    });
+    var pages = [];
+    var seen = {};
+    (Array.isArray(L.pages) ? L.pages : []).concat(Array.isArray(R.pages) ? R.pages : []).forEach(function (p) {
+      if (p && p.id && alive[p.id] && !seen[p.id]) { seen[p.id] = 1; pages.push(alive[p.id]); }
+    });
+    return { pages: pages, removed: removed };
+  }
   function mergePendingEdits(L, R) { // pendingEdits: removals + added + cleared union; renames local-first; bullets union by text; order local-first, remote-only ids appended
     L = L || {}; R = R || {};
     var out = { renames: {}, removed: {}, added: [], bullets: {}, cleared: {}, order: [] };
@@ -197,6 +224,7 @@
       else if (k === 'frontChecklist') out[k] = mergeChecklist(L, R);
       else if (k === 'pendingEdits') out[k] = mergePendingEdits(L, R);
       else if (k === 'portalPages') out[k] = mergePortalPages(L, R);
+      else if (k === 'workoutBook') out[k] = mergeWorkoutBook(L, R);
       else out[k] = mergeGeneric(L, R);
     });
     return out;
