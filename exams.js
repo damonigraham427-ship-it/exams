@@ -100,11 +100,11 @@ function renderCategories() {
     const c = e.category || 'General';
     if (!cats.includes(c)) cats.push(c);
   });
-  // Front-page order is fixed by Damoni (Nov 22, 2026): NREMT, Workout
-  // Elements, Vocabulary. Unknown subjects follow in list order.
+  // Front-page order is fixed by Damoni (Nov 22, 2026): NREMT, Vocabulary.
+  // Unknown subjects follow in list order.
   // 60 Minutes and Fraction Bases moved under the Math portal
   // (Damoni, Nov 26, 2026) — no top-level doors for them anymore.
-  const ORDER = ['NREMT', 'Workout Elements', 'Vocabulary', 'Signal'];
+  const ORDER = ['NREMT', 'Vocabulary', 'Signal'];
   cats.sort((x, y) => {
     const ix = ORDER.indexOf(x), iy = ORDER.indexOf(y);
     return (ix < 0 ? 99 : ix) - (iy < 0 ? 99 : iy);
@@ -126,14 +126,10 @@ function renderCategories() {
       return;
     }
     if (c === 'Workout Elements') {
-      // One front-page entry for this section: its circle (Damoni's order,
-      // Nov 22, 2026 — same pattern as the 60 Minutes tier circle). The
-      // circle reads his saved dates/entries; editing stays on the list pages.
-      wrap.appendChild(navCard(c, 'its own site \u00B7 body circles \u00B7 plus a running & treadmill section', PALETTE[i % PALETTE.length], () => {
-        // Workout Elements spawned to its own site (Damoni, Nov 24, 2026);
-        // this card is the way into it.
-        location.href = 'https://damonigraham427-ship-it.github.io/workout/';
-      }));
+      // Workout portal DELETED (Damoni, Nov 30, 2026): no door here. Its
+      // entries stay in this index because the front page's Pending
+      // workouts section reads them (with the synced ladder/notes
+      // records) — the portal is gone, his workout data is not.
       return;
     }
     if (c === 'NREMT') {
@@ -308,10 +304,6 @@ function renderCategories() {
     selCategory = qCat;
     const chs = new Set(allExams.filter(e => (e.category || 'General') === qCat)
       .map(e => e.chapter === undefined ? 'Other' : String(e.chapter)));
-    if (qCat === 'Workout Elements' && qCh !== null) {
-      const woBodyDl = { 'Upper Body': 'upper', 'Abdomen': 'abdomen', 'Lower Body': 'lower', 'Running': 'running' }[qCh];
-      if (woBodyDl) { location.replace('https://damonigraham427-ship-it.github.io/workout/workout-topics.html?body=' + woBodyDl); return; }
-    }
     if (qCh !== null && chs.has(qCh)) {
       selChapter = qCh;
       cards.forEach(card => {
@@ -343,18 +335,6 @@ function renderChapters() {
         location.href = 'topics.html?ch=' + encodeURIComponent(ch);
       }));
       return;
-    }
-    if (selCategory === 'Workout Elements') {
-      // Section landings are the PIE, never the exam-card list (Damoni,
-      // Nov 26, 2026). Absolute URL: the pie lives on the workout site, so
-      // this is correct from the master portal too.
-      const woBody = { 'Upper Body': 'upper', 'Abdomen': 'abdomen', 'Lower Body': 'lower', 'Running': 'running' }[ch];
-      if (woBody) {
-        wrap.appendChild(navCard(label, 'circle \u00B7 one slice per list', PALETTE[i % PALETTE.length], () => {
-          location.href = 'https://damonigraham427-ship-it.github.io/workout/workout-topics.html?body=' + woBody;
-        }));
-        return;
-      }
     }
     wrap.appendChild(navCard(label, n + (n === 1 ? ' exam' : ' exams'), PALETTE[i % PALETTE.length], () => {
       selChapter = ch;
