@@ -59,6 +59,7 @@ function renderCatLinks() {
 function navCard(label, sub, color, onclick) {
   const b = document.createElement('button');
   b.className = 'nav-card';
+  b.dataset.door = label;
   b.style.borderTopColor = color;
   b.textContent = label;
   const s = document.createElement('small');
@@ -295,6 +296,9 @@ function renderCategories() {
   wrap.appendChild(navCard('OpenTubeX', 'its own site \u00B7 private YouTube client', '#dc2626', () => {
     location.href = 'https://damonigraham427-ship-it.github.io/opentubex/';
   }));
+  // Two-page portal layout (Damoni, Nov 30, 2026): portal-pages.js sorts
+  // the doors into page 1 / page 2 per his saved arrangement.
+  if (window.portalPagesApply) window.portalPagesApply();
   // Deep link (Nov 23, 2026): exams.html?cat=<category>&ch=<chapter> opens
   // that subject's exam list directly — the exam runner's back button
   // points here for subjects without their own page.

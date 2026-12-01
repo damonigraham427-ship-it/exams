@@ -12,7 +12,7 @@
     appId: "1:534075148283:web:8d7d1110bbd561dcc0ed5e"
   };
 
-  var EXACT_KEYS = ['examHistory', 'examProgress', 'notepadNotes', 'notepadCleared', 'qualityNotes', 'qualityCleared', 'researchNotes', 'backdoorLog', 'frontChecklist', 'pendingEdits'];
+  var EXACT_KEYS = ['examHistory', 'examProgress', 'notepadNotes', 'notepadCleared', 'qualityNotes', 'qualityCleared', 'researchNotes', 'backdoorLog', 'frontChecklist', 'pendingEdits', 'portalPages'];
   var PREFIXES = ['workoutNotes:', 'ladderDates:', 'ladderAdded:', 'ladderSets:', 'noteProgress:'];
   // Removed lists (Pump Circumference — Damoni, Nov 26, 2026): their stored
   // entries are purged on every device and deleted from the cloud copy.
@@ -139,6 +139,17 @@
     (Array.isArray(R) ? R : []).forEach(function (x) { add(x, null); });
     return out;
   }
+  function mergePortalPages(L, R) { // portalPages: per-door newest ts wins (master front page only)
+    L = (L && typeof L === 'object') ? L : {};
+    R = (R && typeof R === 'object') ? R : {};
+    var out = {};
+    Object.keys(R).forEach(function (k) { out[k] = R[k]; });
+    Object.keys(L).forEach(function (k) {
+      var l = L[k], r = out[k];
+      if (!r || (l && typeof l.ts === 'number' && (typeof r.ts !== 'number' || l.ts >= r.ts))) out[k] = l;
+    });
+    return out;
+  }
   function mergePendingEdits(L, R) { // pendingEdits: removals + added + cleared union; renames local-first; bullets union by text; order local-first, remote-only ids appended
     L = L || {}; R = R || {};
     var out = { renames: {}, removed: {}, added: [], bullets: {}, cleared: {}, order: [] };
@@ -185,6 +196,7 @@
       else if (k === 'backdoorLog') out[k] = mergeLog(L, R);
       else if (k === 'frontChecklist') out[k] = mergeChecklist(L, R);
       else if (k === 'pendingEdits') out[k] = mergePendingEdits(L, R);
+      else if (k === 'portalPages') out[k] = mergePortalPages(L, R);
       else out[k] = mergeGeneric(L, R);
     });
     return out;
