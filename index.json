@@ -4385,7 +4385,7 @@
   {
    "file": "anatomy-ch01.json",
    "title": "Chapter 1 — An Introduction to the Human Body",
-   "note": "34 questions",
+   "note": "No questions yet",
    "category": "Anatomy",
    "chapter": "1",
    "pie": true,
@@ -4394,7 +4394,7 @@
   {
    "file": "anatomy-ch02.json",
    "title": "Chapter 2 — The Chemical Level of Organization",
-   "note": "40 questions",
+   "note": "No questions yet",
    "category": "Anatomy",
    "chapter": "2",
    "pie": true,
@@ -4403,7 +4403,7 @@
   {
    "file": "anatomy-ch03.json",
    "title": "Chapter 3 — The Cellular Level of Organization",
-   "note": "37 questions",
+   "note": "No questions yet",
    "category": "Anatomy",
    "chapter": "3",
    "pie": true,
@@ -4412,7 +4412,7 @@
   {
    "file": "anatomy-ch04.json",
    "title": "Chapter 4 — The Tissue Level of Organization",
-   "note": "35 questions",
+   "note": "No questions yet",
    "category": "Anatomy",
    "chapter": "4",
    "pie": true,
@@ -4421,7 +4421,7 @@
   {
    "file": "anatomy-ch05.json",
    "title": "Chapter 5 — The Integumentary System",
-   "note": "20 questions",
+   "note": "28 questions",
    "category": "Anatomy",
    "chapter": "5",
    "pie": true,
@@ -4430,7 +4430,7 @@
   {
    "file": "anatomy-ch06.json",
    "title": "Chapter 6 — Bone and Skeletal Tissue",
-   "note": "39 questions",
+   "note": "50 questions",
    "category": "Anatomy",
    "chapter": "6",
    "pie": true,
@@ -4439,7 +4439,7 @@
   {
    "file": "anatomy-ch07.json",
    "title": "Chapter 7 — The Axial Skeleton",
-   "note": "20 questions",
+   "note": "36 questions",
    "category": "Anatomy",
    "chapter": "7",
    "pie": true,
@@ -4448,7 +4448,7 @@
   {
    "file": "anatomy-ch08.json",
    "title": "Chapter 8 — The Appendicular Skeleton",
-   "note": "23 questions",
+   "note": "31 questions",
    "category": "Anatomy",
    "chapter": "8",
    "pie": true,
@@ -4457,7 +4457,7 @@
   {
    "file": "anatomy-ch09.json",
    "title": "Chapter 9 — Joints",
-   "note": "33 questions",
+   "note": "46 questions",
    "category": "Anatomy",
    "chapter": "9",
    "pie": true,
@@ -4466,7 +4466,7 @@
   {
    "file": "anatomy-ch10.json",
    "title": "Chapter 10 — Muscle Tissue",
-   "note": "26 questions",
+   "note": "46 questions",
    "category": "Anatomy",
    "chapter": "10",
    "pie": true,
@@ -4475,7 +4475,7 @@
   {
    "file": "anatomy-ch11.json",
    "title": "Chapter 11 — The Muscular System",
-   "note": "27 questions",
+   "note": "39 questions",
    "category": "Anatomy",
    "chapter": "11",
    "pie": true,
@@ -4484,7 +4484,7 @@
   {
    "file": "anatomy-ch12.json",
    "title": "Chapter 12 — Introduction to the Nervous System",
-   "note": "25 questions",
+   "note": "34 questions",
    "category": "Anatomy",
    "chapter": "12",
    "pie": true,
@@ -4493,7 +4493,7 @@
   {
    "file": "anatomy-ch13.json",
    "title": "Chapter 13 — The Anatomy of the Nervous System",
-   "note": "20 questions",
+   "note": "27 questions",
    "category": "Anatomy",
    "chapter": "13",
    "pie": true,
@@ -4502,7 +4502,7 @@
   {
    "file": "anatomy-ch14.json",
    "title": "Chapter 14 — The Somatic Nervous System",
-   "note": "15 questions",
+   "note": "21 questions",
    "category": "Anatomy",
    "chapter": "14",
    "pie": true,
@@ -4511,7 +4511,7 @@
   {
    "file": "anatomy-ch15.json",
    "title": "Chapter 15 — The Autonomic Nervous System",
-   "note": "20 questions",
+   "note": "28 questions",
    "category": "Anatomy",
    "chapter": "15",
    "pie": true,
@@ -4520,7 +4520,7 @@
   {
    "file": "anatomy-ch16.json",
    "title": "Chapter 16 — The Neurological Exam",
-   "note": "25 questions",
+   "note": "34 questions",
    "category": "Anatomy",
    "chapter": "16",
    "pie": true,
