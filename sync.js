@@ -150,15 +150,20 @@
     });
     return out;
   }
-  function mergeWorkoutBook(L, R) { // workoutBook: pages union by id, newest page ts wins; deletion tombstones win over older page versions; local page order first, remote-only pages appended (master front page only)
+  function mergeWorkoutBook(L, R) { // workoutBook: pages + cats union by id, newest ts wins; deletion tombstones (removed / removedCats) win over older versions; local page order first, remote-only pages appended (master front page only)
     L = (L && typeof L === 'object') ? L : {};
     R = (R && typeof R === 'object') ? R : {};
-    var removed = {};
-    [R.removed || {}, L.removed || {}].forEach(function (m) {
-      Object.keys(m).forEach(function (id) {
-        if (typeof m[id] === 'number' && (typeof removed[id] !== 'number' || m[id] > removed[id])) removed[id] = m[id];
+    function mergeTombstones(a, b) {
+      var out = {};
+      [b || {}, a || {}].forEach(function (m) {
+        Object.keys(m).forEach(function (id) {
+          if (typeof m[id] === 'number' && (typeof out[id] !== 'number' || m[id] > out[id])) out[id] = m[id];
+        });
       });
-    });
+      return out;
+    }
+    var removed = mergeTombstones(L.removed, R.removed);
+    var removedCats = mergeTombstones(L.removedCats, R.removedCats);
     var byId = {};
     [R.pages || [], L.pages || []].forEach(function (arr) {
       (Array.isArray(arr) ? arr : []).forEach(function (p) {
@@ -175,7 +180,21 @@
     (Array.isArray(L.pages) ? L.pages : []).concat(Array.isArray(R.pages) ? R.pages : []).forEach(function (p) {
       if (p && p.id && alive[p.id] && !seen[p.id]) { seen[p.id] = 1; pages.push(alive[p.id]); }
     });
-    return { pages: pages, removed: removed };
+    var catById = {};
+    [R.cats || [], L.cats || []].forEach(function (arr) {
+      (Array.isArray(arr) ? arr : []).forEach(function (c) {
+        if (c && c.id && (!catById[c.id] || (c.ts || 0) >= (catById[c.id].ts || 0))) catById[c.id] = c;
+      });
+    });
+    var cats = [];
+    var catSeen = {};
+    (Array.isArray(L.cats) ? L.cats : []).concat(Array.isArray(R.cats) ? R.cats : []).forEach(function (c) {
+      if (c && c.id && catById[c.id] && !catSeen[c.id]) {
+        var win = catById[c.id];
+        if (!(typeof removedCats[c.id] === 'number' && removedCats[c.id] >= (win.ts || 0))) { catSeen[c.id] = 1; cats.push(win); }
+      }
+    });
+    return { pages: pages, cats: cats, removed: removed, removedCats: removedCats };
   }
   function mergePendingEdits(L, R) { // pendingEdits: removals + added + cleared union; renames local-first; bullets union by text; order local-first, remote-only ids appended
     L = L || {}; R = R || {};

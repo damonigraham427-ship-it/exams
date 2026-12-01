@@ -7,19 +7,29 @@
 //   1. a main title + bullet points,
 //   2. workout progress notes (free-form, no imposed structure),
 //   3. personal comments.
+// Categories (Damoni, Nov 30, 2026, same build): he creates and
+// names categories, renames or deletes them; each page belongs to a
+// category he assigns; the category selector chooses which
+// category's pages the arrows page through ("All pages" and
+// "No category" are always there). Deleting a category does NOT
+// delete its pages — they fall back to No category.
 // State: localStorage 'workoutBook' = {pages: [{id, title, bullets,
-// notes, comments, ts}], removed: {id: ts}} — synced by the master
-// sync.js ('workoutBook' EXACT_KEY, mergeWorkoutBook: pages union by
-// id, newest page ts wins, deletion tombstones win over older page
-// versions). Starts empty; Edison enters none of his data.
+// notes, comments, cat, ts}], cats: [{id, name, ts}], removed:
+// {pageId: ts}, removedCats: {catId: ts}} — synced by the master
+// sync.js ('workoutBook' EXACT_KEY, mergeWorkoutBook: union by id,
+// newest ts wins, tombstones win over older versions). Starts
+// empty; Edison enters none of his data.
 (function () {
   var box = document.getElementById('workout-book-box');
   if (!box) return;
   var KEY = 'workoutBook';
-  var PAGE_KEY = 'workoutBookPage';
+  var VIEW_KEY = 'workoutBookView';
 
   var st = document.createElement('style');
   st.textContent =
+    '.wb-catbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;margin:8px 0 2px}' +
+    '.wb-catbar select{font-size:15px;padding:4px 6px}' +
+    '.wb-catbar button{cursor:pointer}' +
     '.wb-pager{display:flex;align-items:center;gap:10px;justify-content:center;margin:10px 0}' +
     '.wb-pager button{font-size:15px;padding:4px 14px;cursor:pointer}' +
     '.wb-pager button:disabled{opacity:.4;cursor:default}' +
@@ -39,36 +49,51 @@
     '.wb-row button{cursor:pointer}' +
     '.wb-edit{font-size:13px;cursor:pointer;margin-top:6px}' +
     '.wb-controls{display:flex;gap:8px;justify-content:center;margin:10px 0 2px}' +
-    '.wb-del.armed{background:#dc2626;color:#fff;border-color:#dc2626}';
+    '.wb-del.armed{background:#dc2626;color:#fff;border-color:#dc2626}' +
+    '.wb-catline{font-size:14px;color:#475569;margin:0 0 10px}' +
+    '.wb-catline select{font-size:14px;padding:3px 5px;margin-left:6px}';
   document.head.appendChild(st);
 
   function load() {
     var s = null;
     try { s = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { s = null; }
-    if (!s || !Array.isArray(s.pages)) s = { pages: [], removed: {} };
+    if (!s || !Array.isArray(s.pages)) s = { pages: [] };
+    if (!Array.isArray(s.cats)) s.cats = [];
     if (!s.removed) s.removed = {};
+    if (!s.removedCats) s.removedCats = {};
     return s;
   }
   function save(s) { localStorage.setItem(KEY, JSON.stringify(s)); }
-  function esc(s) {
-    return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
-      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
-    });
-  }
 
   var state = load();
-  var idx = 0;
-  try { idx = parseInt(localStorage.getItem(PAGE_KEY) || '0', 10) || 0; } catch (e) { idx = 0; }
-  if (idx < 0 || idx >= state.pages.length) idx = 0;
-  var editing = null; // 'title' | 'notes' | 'comments'
+  var view = { cat: 'all', pageId: null };
+  try {
+    var v = JSON.parse(localStorage.getItem(VIEW_KEY) || 'null');
+    if (v && typeof v === 'object') view = { cat: v.cat || 'all', pageId: v.pageId || null };
+  } catch (e) {}
+  var editing = null; // 'title' | 'notes' | 'comments' | 'cat-new' | 'cat-rename'
   var delArmed = false;
+  var catDelArmed = false;
 
-  function setIdx(n) {
-    idx = n;
-    try { localStorage.setItem(PAGE_KEY, String(n)); } catch (e) {}
+  function saveView() { try { localStorage.setItem(VIEW_KEY, JSON.stringify(view)); } catch (e) {} }
+  function liveCats() {
+    return state.cats.filter(function (c) {
+      var rt = state.removedCats[c.id];
+      return !(typeof rt === 'number' && rt >= (c.ts || 0));
+    });
+  }
+  function catName(id) {
+    var cs = liveCats();
+    for (var i = 0; i < cs.length; i++) if (cs[i].id === id) return cs[i].name;
+    return null;
+  }
+  function pageCat(p) { return (p.cat && catName(p.cat)) ? p.cat : null; }
+  function viewPages() {
+    if (view.cat === 'all') return state.pages.slice();
+    if (view.cat === 'none') return state.pages.filter(function (p) { return !pageCat(p); });
+    return state.pages.filter(function (p) { return pageCat(p) === view.cat; });
   }
   function touch(page) { page.ts = Date.now(); }
-  function cur() { return state.pages[idx] || null; }
 
   function el(tag, cls, text) {
     var e = document.createElement(tag);
@@ -85,38 +110,138 @@
 
   function render() {
     state = load();
-    if (idx >= state.pages.length) idx = Math.max(0, state.pages.length - 1);
+    // the chosen category may have been deleted elsewhere
+    if (view.cat !== 'all' && view.cat !== 'none' && !catName(view.cat)) { view.cat = 'all'; saveView(); }
+    var pages = viewPages();
+    var pos = -1;
+    for (var i = 0; i < pages.length; i++) if (pages[i].id === view.pageId) { pos = i; break; }
+    if (pos < 0) pos = pages.length ? 0 : -1;
+    var p = pos >= 0 ? pages[pos] : null;
+
     box.innerHTML = '';
     box.appendChild(el('h2', 'cl-title', 'Workout Log Book'));
-    var pages = state.pages;
+
     var controls = el('div', 'wb-controls');
     controls.appendChild(btn('+ Add a page', function () {
-      var p = { id: 'wb' + Date.now(), title: '', bullets: [], notes: '', comments: '', ts: Date.now() };
-      state.pages.push(p);
+      var np = { id: 'wb' + Date.now() + '-' + Math.random().toString(36).slice(2, 7), title: '', bullets: [], notes: '', comments: '', cat: (view.cat !== 'all' && view.cat !== 'none') ? view.cat : null, ts: Date.now() };
+      state.pages.push(np);
       save(state);
+      view.pageId = np.id;
+      saveView();
       editing = 'title';
-      setIdx(state.pages.length - 1);
       render();
     }));
     box.appendChild(controls);
 
+    // Category bar: selector + his category controls
+    var bar = el('div', 'wb-catbar');
+    bar.appendChild(el('span', null, 'Category:'));
+    var sel = document.createElement('select');
+    var opts = [['all', 'All pages'], ['none', 'No category']];
+    liveCats().forEach(function (c) { opts.push([c.id, c.name]); });
+    opts.forEach(function (o) {
+      var op = document.createElement('option');
+      op.value = o[0]; op.textContent = o[1];
+      if (view.cat === o[0]) op.selected = true;
+      sel.appendChild(op);
+    });
+    sel.addEventListener('change', function () {
+      view.cat = sel.value;
+      view.pageId = null;
+      editing = null; catDelArmed = false;
+      saveView();
+      render();
+    });
+    bar.appendChild(sel);
+    var isRealCat = view.cat !== 'all' && view.cat !== 'none';
+    if (editing === 'cat-new') {
+      var nrow = el('span', 'wb-row');
+      var ninp = document.createElement('input');
+      ninp.type = 'text'; ninp.placeholder = 'Category name';
+      nrow.appendChild(ninp);
+      nrow.appendChild(btn('Add', function () {
+        var name = ninp.value.trim();
+        if (!name) { editing = null; render(); return; }
+        var c = { id: 'wc' + Date.now() + '-' + Math.random().toString(36).slice(2, 7), name: name, ts: Date.now() };
+        state.cats.push(c);
+        save(state);
+        view.cat = c.id; view.pageId = null;
+        saveView();
+        editing = null;
+        render();
+      }));
+      nrow.appendChild(btn('Cancel', function () { editing = null; render(); }));
+      bar.appendChild(nrow);
+    } else if (editing === 'cat-rename' && isRealCat) {
+      var rrow = el('span', 'wb-row');
+      var rinp = document.createElement('input');
+      rinp.type = 'text'; rinp.value = catName(view.cat) || '';
+      rrow.appendChild(rinp);
+      rrow.appendChild(btn('Save', function () {
+        var name = rinp.value.trim();
+        if (name) {
+          state.cats.forEach(function (c) { if (c.id === view.cat) { c.name = name; c.ts = Date.now(); } });
+          save(state);
+        }
+        editing = null;
+        render();
+      }));
+      rrow.appendChild(btn('Cancel', function () { editing = null; render(); }));
+      bar.appendChild(rrow);
+    } else {
+      bar.appendChild(btn('+ Category', function () { editing = 'cat-new'; render(); }));
+      if (isRealCat) {
+        bar.appendChild(btn('Rename', function () { editing = 'cat-rename'; render(); }));
+        bar.appendChild(btn(catDelArmed ? 'Tap again to delete category' : 'Delete category', function () {
+          if (!catDelArmed) { catDelArmed = true; render(); return; }
+          state.removedCats[view.cat] = Date.now();
+          state.cats = state.cats.filter(function (c) { return c.id !== view.cat; });
+          save(state);
+          catDelArmed = false;
+          view.cat = 'all'; view.pageId = null;
+          saveView();
+          render();
+        }, 'wb-del' + (catDelArmed ? ' armed' : '')));
+      }
+    }
+    box.appendChild(bar);
+
     var pager = el('div', 'wb-pager');
-    var back = btn('\u25C0', function () { if (idx > 0) { editing = null; delArmed = false; setIdx(idx - 1); render(); } });
-    var fwd = btn('\u25B6', function () { if (idx < pages.length - 1) { editing = null; delArmed = false; setIdx(idx + 1); render(); } });
-    back.disabled = !(idx > 0);
-    fwd.disabled = !(idx < pages.length - 1);
+    var back = btn('\u25C0', function () { if (pos > 0) { editing = null; delArmed = false; view.pageId = pages[pos - 1].id; saveView(); render(); } });
+    var fwd = btn('\u25B6', function () { if (pos < pages.length - 1) { editing = null; delArmed = false; view.pageId = pages[pos + 1].id; saveView(); render(); } });
+    back.disabled = !(pos > 0);
+    fwd.disabled = !(pos < pages.length - 1);
     pager.appendChild(back);
-    pager.appendChild(el('span', 'wb-readout', pages.length ? ('Page ' + (idx + 1) + ' of ' + pages.length) : 'No pages yet'));
+    pager.appendChild(el('span', 'wb-readout', pages.length ? ('Page ' + (pos + 1) + ' of ' + pages.length) : 'No pages here'));
     pager.appendChild(fwd);
     box.appendChild(pager);
 
-    var p = cur();
     if (!p) {
-      box.appendChild(el('p', 'wb-muted', 'No pages yet. Add a page to start the book.'));
+      box.appendChild(el('p', 'wb-muted', state.pages.length ? 'No pages in this category yet. Add a page to put one here.' : 'No pages yet. Add a page to start the book.'));
       return;
     }
 
     var page = el('div', 'wb-page');
+
+    // This page's category assignment
+    var cl = el('p', 'wb-catline', 'Category:');
+    var csel = document.createElement('select');
+    var copts = [[ '', 'No category' ]];
+    liveCats().forEach(function (c) { copts.push([c.id, c.name]); });
+    copts.forEach(function (o) {
+      var op = document.createElement('option');
+      op.value = o[0]; op.textContent = o[1];
+      if ((pageCat(p) || '') === o[0]) op.selected = true;
+      csel.appendChild(op);
+    });
+    csel.addEventListener('change', function () {
+      p.cat = csel.value || null;
+      touch(p);
+      save(state);
+      render();
+    });
+    cl.appendChild(csel);
+    page.appendChild(cl);
 
     // Section 1: title + bullets
     var s1 = el('div', 'wb-sec');
@@ -191,7 +316,8 @@
       state.pages = state.pages.filter(function (x) { return x.id !== p.id; });
       save(state);
       delArmed = false; editing = null;
-      if (idx >= state.pages.length) setIdx(Math.max(0, state.pages.length - 1));
+      view.pageId = null;
+      saveView();
       render();
     }, 'wb-del' + (delArmed ? ' armed' : ''));
     var dc = el('div', 'wb-controls');
