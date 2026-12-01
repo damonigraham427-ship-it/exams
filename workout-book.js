@@ -26,6 +26,12 @@
 // fixed at creation by which scroll is open; the pager and the
 // category bar work inside the open scroll. Pages with no scroll
 // field read as Upper body, so nothing he already wrote moves.
+// Categories are per-scroll (Damoni, Dec 1, 2026): each scroll shows
+// ONLY its own categories in the selector and on its pages. His
+// existing categories belong to Upper body (a category with no
+// scroll field reads as Upper body); Lower body and Running start
+// with none, and a category created while a scroll is open belongs
+// to that scroll.
 (function () {
   var box = document.getElementById('workout-book-box');
   if (!box) return;
@@ -91,10 +97,14 @@
   var catDelArmed = false;
 
   function saveView() { try { localStorage.setItem(VIEW_KEY, JSON.stringify(view)); } catch (e) {} }
+  function catScroll(c) {
+    for (var i = 0; i < SCROLLS.length; i++) if (c.scroll === SCROLLS[i][0]) return c.scroll;
+    return 'upper';
+  }
   function liveCats() {
     return state.cats.filter(function (c) {
       var rt = state.removedCats[c.id];
-      return !(typeof rt === 'number' && rt >= (c.ts || 0));
+      return !(typeof rt === 'number' && rt >= (c.ts || 0)) && catScroll(c) === view.scroll;
     });
   }
   function catName(id) {
@@ -158,6 +168,7 @@
       var b = btn(sc[1], function () {
         if (view.scroll === sc[0]) return;
         view.scroll = sc[0];
+        view.cat = 'all';
         view.pageId = null;
         editing = null; delArmed = false; catDelArmed = false;
         saveView();
@@ -197,7 +208,7 @@
       nrow.appendChild(btn('Add', function () {
         var name = ninp.value.trim();
         if (!name) { editing = null; render(); return; }
-        var c = { id: 'wc' + Date.now() + '-' + Math.random().toString(36).slice(2, 7), name: name, ts: Date.now() };
+        var c = { id: 'wc' + Date.now() + '-' + Math.random().toString(36).slice(2, 7), name: name, scroll: view.scroll, ts: Date.now() };
         state.cats.push(c);
         save(state);
         view.cat = c.id; view.pageId = null;
