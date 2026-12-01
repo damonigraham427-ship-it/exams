@@ -1,0 +1,550 @@
+{
+  "questions": [
+    {
+      "question": "Which function of the skeletal system would be especially important if you were in a car accident?",
+      "choices": [
+        "storage of minerals",
+        "protection of internal organs",
+        "facilitation of movement",
+        "fat storage"
+      ],
+      "answer": 1,
+      "explanation": "The chapter review lists protection of internal organs among the major functions of the bones, which is what matters most in a car accident.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "The Functions of the Skeletal System",
+      "topic_n": 1
+    },
+    {
+      "question": "Bone tissue can be described as ________.",
+      "choices": [
+        "dead calcified tissue",
+        "cartilage",
+        "the skeletal system",
+        "dense, hard connective tissue"
+      ],
+      "answer": 3,
+      "explanation": "Bone is a dense, hard connective tissue, not dead tissue, cartilage, or the whole skeletal system.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "The Functions of the Skeletal System",
+      "topic_n": 1
+    },
+    {
+      "question": "Without red marrow, bones would not be able to ________.",
+      "choices": [
+        "store phosphate",
+        "store calcium",
+        "make blood cells",
+        "move like levers"
+      ],
+      "answer": 2,
+      "explanation": "The chapter review names hematopoiesis, the production of blood cells by red marrow, as one of the major functions of the bones.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "The Functions of the Skeletal System",
+      "topic_n": 1
+    },
+    {
+      "question": "Yellow marrow has been identified as ________.",
+      "choices": [
+        "an area of fat storage",
+        "a point of attachment for muscles",
+        "the hard portion of bone",
+        "the cause of kyphosis"
+      ],
+      "answer": 0,
+      "explanation": "The chapter review describes the medullary cavity as filled with yellow marrow and lists fat storage among the functions of the skeletal system.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "The Functions of the Skeletal System",
+      "topic_n": 1
+    },
+    {
+      "question": "Which of the following can be found in areas of movement?",
+      "choices": [
+        "hematopoiesis",
+        "cartilage",
+        "yellow marrow",
+        "red marrow"
+      ],
+      "answer": 1,
+      "explanation": "Cartilage is the skeletal tissue found at joints, the areas of movement, rather than either type of marrow.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "The Functions of the Skeletal System",
+      "topic_n": 1
+    },
+    {
+      "question": "The skeletal system is made of ________.",
+      "choices": [
+        "muscles and tendons",
+        "bones and cartilage",
+        "vitreous humor",
+        "minerals and fat"
+      ],
+      "answer": 1,
+      "explanation": "The skeletal system is composed of bones and cartilage, as this section describes.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "The Functions of the Skeletal System",
+      "topic_n": 1
+    },
+    {
+      "question": "Most of the bones of the arms and hands are long bones; however, the bones in the wrist are categorized as ________.",
+      "choices": [
+        "flat bones",
+        "short bones",
+        "sesamoid bones",
+        "irregular bones"
+      ],
+      "answer": 1,
+      "explanation": "The chapter review classifies the carpals of the wrist as short bones, which are approximately equal in length, width, and thickness.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Bone Classification",
+      "topic_n": 2
+    },
+    {
+      "question": "Sesamoid bones are found embedded in ________.",
+      "choices": [
+        "joints",
+        "muscles",
+        "ligaments",
+        "tendons"
+      ],
+      "answer": 3,
+      "explanation": "The chapter review notes that sesamoid bones, such as the patellae, are small and round and are located in tendons.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Bone Classification",
+      "topic_n": 2
+    },
+    {
+      "question": "Bones that surround the spinal cord are classified as ________ bones.",
+      "choices": [
+        "irregular",
+        "sesamoid",
+        "flat",
+        "short"
+      ],
+      "answer": 0,
+      "explanation": "The chapter review describes irregular bones as having no characteristic shape, a category that includes the vertebrae surrounding the spinal cord.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Bone Classification",
+      "topic_n": 2
+    },
+    {
+      "question": "Which category of bone is among the most numerous in the skeleton?",
+      "choices": [
+        "long bone",
+        "sesamoid bone",
+        "short bone",
+        "flat bone"
+      ],
+      "answer": 0,
+      "explanation": "Long bones, including the femur and the many bones of the limbs, are among the most numerous bones in the skeleton.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Bone Classification",
+      "topic_n": 2
+    },
+    {
+      "question": "Long bones enable body movement by acting as a ________.",
+      "choices": [
+        "counterweight",
+        "resistive force",
+        "lever",
+        "fulcrum"
+      ],
+      "answer": 2,
+      "explanation": "Long bones enable body movement by acting as levers that muscles pull against.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Bone Classification",
+      "topic_n": 2
+    },
+    {
+      "question": "Which of the following occurs in the spongy bone of the epiphysis?",
+      "choices": [
+        "bone growth",
+        "bone remodeling",
+        "hematopoiesis",
+        "shock absorption"
+      ],
+      "answer": 2,
+      "explanation": "The chapter review states that the epiphyses are filled with spongy bone and red marrow, where hematopoiesis (blood cell production) occurs.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Bone Structure",
+      "topic_n": 3
+    },
+    {
+      "question": "The diaphysis contains ________.",
+      "choices": [
+        "the metaphysis",
+        "fat stores",
+        "spongy bone",
+        "compact bone"
+      ],
+      "answer": 1,
+      "explanation": "The chapter review states that a hollow medullary cavity filled with yellow marrow, the bone's fat stores, runs the length of the diaphysis.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Bone Structure",
+      "topic_n": 3
+    },
+    {
+      "question": "The fibrous membrane covering the outer surface of the bone is the ________.",
+      "choices": [
+        "periosteum",
+        "epiphysis",
+        "endosteum",
+        "diaphysis"
+      ],
+      "answer": 0,
+      "explanation": "The chapter review states that the outer surface of bone is covered with a fibrous membrane called the periosteum.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Bone Structure",
+      "topic_n": 3
+    },
+    {
+      "question": "Which of the following cells are capable of undergoing mitosis?",
+      "choices": [
+        "osteoblasts",
+        "osteoclasts",
+        "osteocytes",
+        "osteogenic cells"
+      ],
+      "answer": 3,
+      "explanation": "The chapter review explains that osteogenic cells develop into osteoblasts, making osteogenic cells the dividing stem cells of bone.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Bone Structure",
+      "topic_n": 3
+    },
+    {
+      "question": "Which cells do not originate from osteogenic cells?",
+      "choices": [
+        "osteoblasts",
+        "osteoclasts",
+        "osteocytes",
+        "osteoprogenitor cells"
+      ],
+      "answer": 1,
+      "explanation": "The chapter review traces osteoblasts and osteocytes back to osteogenic cells, while osteoclasts arise from a different cell line.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Bone Structure",
+      "topic_n": 3
+    },
+    {
+      "question": "Which of the following are found in compact bone and cancellous bone?",
+      "choices": [
+        "Haversian systems",
+        "Haversian canals",
+        "lamellae",
+        "lacunae"
+      ],
+      "answer": 2,
+      "explanation": "Lamellae, the layers of bone matrix, are found in both compact bone and cancellous (spongy) bone.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Bone Structure",
+      "topic_n": 3
+    },
+    {
+      "question": "Which of the following are only found in cancellous bone?",
+      "choices": [
+        "canaliculi",
+        "Volkmann’s canals",
+        "trabeculae",
+        "calcium salts"
+      ],
+      "answer": 2,
+      "explanation": "The chapter review states that spongy (cancellous) bone is made up of trabeculae, which are found only in cancellous bone.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Bone Structure",
+      "topic_n": 3
+    },
+    {
+      "question": "The area of a bone where the nutrient foramen passes forms what kind of bone marking?",
+      "choices": [
+        "a hole",
+        "a facet",
+        "a canal",
+        "a fissure"
+      ],
+      "answer": 0,
+      "explanation": "The chapter review classifies holes as openings in bones and notes that blood vessels and nerves enter bone through the nutrient foramina, so a foramen is a hole.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Bone Structure",
+      "topic_n": 3
+    },
+    {
+      "question": "Why is cartilage slow to heal?",
+      "choices": [
+        "because it eventually develops into bone",
+        "because it is semi-solid and flexible",
+        "because it does not have a blood supply",
+        "because endochondral ossification replaces all cartilage with bone"
+      ],
+      "answer": 2,
+      "explanation": "Cartilage is slow to heal because it does not have a blood supply of its own to deliver repair materials.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Bone Formation and Development",
+      "topic_n": 4
+    },
+    {
+      "question": "Why are osteocytes spread out in bone tissue?",
+      "choices": [
+        "They develop from mesenchymal cells.",
+        "They are surrounded by osteoid.",
+        "They travel through the capillaries.",
+        "Formation of osteoid spreads out the osteoblasts that formed the ossification centers."
+      ],
+      "answer": 3,
+      "explanation": "As the osteoblasts that formed the ossification centers secrete osteoid around themselves, they become spread out as osteocytes within the bone tissue.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Bone Formation and Development",
+      "topic_n": 4
+    },
+    {
+      "question": "In endochondral ossification, what happens to the chondrocytes?",
+      "choices": [
+        "They develop into osteocytes.",
+        "They die in the calcified matrix that surrounds them and form the medullary cavity.",
+        "They grow and form the periosteum.",
+        "They group together to form the primary ossification center."
+      ],
+      "answer": 1,
+      "explanation": "In endochondral ossification, the chondrocytes die in the calcified matrix that surrounds them, leaving the space that forms the medullary cavity.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Bone Formation and Development",
+      "topic_n": 4
+    },
+    {
+      "question": "Which of the following bones is (are) formed by intramembranous ossification?",
+      "choices": [
+        "the metatarsals",
+        "the femur",
+        "the ribs",
+        "the flat bones of the cranium"
+      ],
+      "answer": 3,
+      "explanation": "The chapter review states that in intramembranous ossification bone develops directly from sheets of mesenchymal connective tissue, the process that forms the flat bones of the cranium.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Bone Formation and Development",
+      "topic_n": 4
+    },
+    {
+      "question": "Bones grow in length due to activity in the ________.",
+      "choices": [
+        "epiphyseal plate",
+        "perichondrium",
+        "periosteum",
+        "medullary cavity"
+      ],
+      "answer": 0,
+      "explanation": "The chapter review states that activity in the epiphyseal plate enables bones to grow in length.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Bone Formation and Development",
+      "topic_n": 4
+    },
+    {
+      "question": "Bones grow in diameter due to bone formation ________.",
+      "choices": [
+        "in the medullary cavity",
+        "beneath the periosteum",
+        "in the epiphyseal plate",
+        "within the metaphysis"
+      ],
+      "answer": 1,
+      "explanation": "The chapter review states that modeling allows bones to grow in diameter, through bone formation beneath the periosteum.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Bone Formation and Development",
+      "topic_n": 4
+    },
+    {
+      "question": "Which of the following represents the correct sequence of zones in the epiphyseal plate?",
+      "choices": [
+        "proliferation, reserved, maturation, calcification",
+        "maturation, proliferation, reserved, calcification",
+        "calcification, maturation, proliferation, reserved",
+        "calcification, reserved, proliferation, maturation"
+      ],
+      "answer": 2,
+      "explanation": "The zones run reserve, proliferation, maturation, and calcification from the epiphyseal side, so listed from the diaphyseal side the sequence is calcification, maturation, proliferation, reserved.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Bone Formation and Development",
+      "topic_n": 4
+    },
+    {
+      "question": "A fracture can be both ________.",
+      "choices": [
+        "open and closed",
+        "open and transverse",
+        "transverse and greenstick",
+        "greenstick and comminuted"
+      ],
+      "answer": 1,
+      "explanation": "The chapter review classifies fractures by their complexity, location, and other features, so a single fracture can be both open and transverse.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Fractures: Bone Repair",
+      "topic_n": 5
+    },
+    {
+      "question": "How can a fractured diaphysis release fat globules into the bloodstream?",
+      "choices": [
+        "The bone pierces fat stores in the skin.",
+        "The yellow marrow in the diaphysis is exposed and damaged.",
+        "The injury triggers the body to release fat from healthy bones.",
+        "The red marrow in the fractured bone releases fat to heal the fracture."
+      ],
+      "answer": 1,
+      "explanation": "The diaphysis contains the medullary cavity filled with yellow marrow, so when it fractures, that fatty marrow is exposed and damaged and can release fat globules.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Fractures: Bone Repair",
+      "topic_n": 5
+    },
+    {
+      "question": "In a compound fracture, ________.",
+      "choices": [
+        "the break occurs at an angle to the bone",
+        "the broken bone does not tear the skin",
+        "one fragment of broken bone is compressed into the other",
+        "broken bone pierces the skin"
+      ],
+      "answer": 3,
+      "explanation": "The chapter review lists open (or compound) fractures among the common fracture types, in which the broken bone pierces the skin.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Fractures: Bone Repair",
+      "topic_n": 5
+    },
+    {
+      "question": "The internal and external calli are replaced by ________.",
+      "choices": [
+        "hyaline cartilage",
+        "trabecular bone",
+        "osteogenic cells",
+        "osteoclasts"
+      ],
+      "answer": 1,
+      "explanation": "The chapter review states that osteoblasts create new bone that replaces the cartilage in the calli, and that new bone is trabecular bone.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Fractures: Bone Repair",
+      "topic_n": 5
+    },
+    {
+      "question": "The first type of bone to form during fracture repair is ________ bone.",
+      "choices": [
+        "compact",
+        "lamellar",
+        "spongy",
+        "dense"
+      ],
+      "answer": 2,
+      "explanation": "During fracture repair, the first type of bone to form as the calli are replaced is spongy bone.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Fractures: Bone Repair",
+      "topic_n": 5
+    },
+    {
+      "question": "Wolff’s law, which describes the effect of mechanical forces in bone modeling/remodeling, would predict that ________",
+      "choices": [
+        "a right-handed pitcher will have thicker bones in his right arm compared to his left.",
+        "a right-handed cyclist will have thicker bones in her right leg compared to her left.",
+        "a broken bone will heal thicker than it was before the fracture.",
+        "a bed-ridden patient will have thicker bones than an athlete."
+      ],
+      "answer": 0,
+      "explanation": "The chapter review states that mechanical stress stimulates the deposition of mineral salts and collagen fibers, so a pitcher's heavily used throwing arm develops thicker bones.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Fractures: Bone Repair",
+      "topic_n": 5
+    },
+    {
+      "question": "Calcium cannot be absorbed from the small intestine if ________ is lacking.",
+      "choices": [
+        "vitamin D",
+        "vitamin K",
+        "calcitonin",
+        "fluoride"
+      ],
+      "answer": 0,
+      "explanation": "The chapter review states that calcium, the predominant mineral in bone, cannot be absorbed from the small intestine if vitamin D is lacking.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Exercise, Nutrition, Hormones, and Bone Tissue",
+      "topic_n": 6
+    },
+    {
+      "question": "Which one of the following foods is best for bone health?",
+      "choices": [
+        "carrots",
+        "liver",
+        "leafy green vegetables",
+        "oranges"
+      ],
+      "answer": 2,
+      "explanation": "Leafy green vegetables supply calcium and vitamin K, which the chapter review notes supports bone mineralization.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Exercise, Nutrition, Hormones, and Bone Tissue",
+      "topic_n": 6
+    },
+    {
+      "question": "Which of the following hormones are responsible for the adolescent growth spurt?",
+      "choices": [
+        "estrogen and testosterone",
+        "calcitonin and calcitriol",
+        "growth hormone and parathyroid hormone",
+        "thyroxine and progesterone"
+      ],
+      "answer": 0,
+      "explanation": "The chapter review states that the sex hormones estrogen and testosterone are responsible for the adolescent growth spurt.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Exercise, Nutrition, Hormones, and Bone Tissue",
+      "topic_n": 6
+    },
+    {
+      "question": "With respect to their direct effects on osseous tissue, which pair of hormones has actions that oppose each other?",
+      "choices": [
+        "estrogen and testosterone",
+        "calcitonin and calcitriol",
+        "estrogen and progesterone",
+        "calcitonin and parathyroid hormone"
+      ],
+      "answer": 3,
+      "explanation": "The chapter review states that calcitonin inhibits osteoclast activity and stimulates calcium uptake by bones, while parathyroid hormone stimulates resorption of bone by osteoclasts, so their direct effects oppose each other.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Exercise, Nutrition, Hormones, and Bone Tissue",
+      "topic_n": 6
+    },
+    {
+      "question": "When calcium levels are too high or too low, which body system is primarily affected?",
+      "choices": [
+        "skeletal system",
+        "endocrine system",
+        "digestive system",
+        "nervous system"
+      ],
+      "answer": 3,
+      "explanation": "The chapter review notes that abnormal blood calcium can cause problems with nerve functioning, so the nervous system is primarily affected when calcium levels are too high or too low.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Calcium Homeostasis: Interactions of the Skeletal System and Other Organ Systems",
+      "topic_n": 7
+    },
+    {
+      "question": "All of the following play a role in calcium homeostasis except",
+      "choices": [
+        "thyroxine",
+        "calcitonin",
+        "parathyroid hormone",
+        "vitamin D"
+      ],
+      "answer": 0,
+      "explanation": "The chapter review states that calcium homeostasis is controlled by PTH, vitamin D, and calcitonin, so thyroxine is the one that does not play a role.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Calcium Homeostasis: Interactions of the Skeletal System and Other Organ Systems",
+      "topic_n": 7
+    },
+    {
+      "question": "Which of the following is most likely to be released when blood calcium levels are elevated?",
+      "choices": [
+        "thyroxine",
+        "calcitonin",
+        "parathyroid hormone",
+        "vitamin D"
+      ],
+      "answer": 1,
+      "explanation": "The chapter review explains that calcitonin inhibits osteoclast activity and stimulates calcium uptake by bones, so it is released when blood calcium levels are elevated.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 6 — Review Questions",
+      "topic": "Calcium Homeostasis: Interactions of the Skeletal System and Other Organ Systems",
+      "topic_n": 7
+    }
+  ]
+}

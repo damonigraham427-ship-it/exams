@@ -1,0 +1,368 @@
+{
+ "questions": [
+  {
+   "question": "Muscle that has a striped appearance is described as being ________.",
+   "choices": [
+    "elastic",
+    "nonstriated",
+    "excitable",
+    "striated"
+   ],
+   "answer": 3,
+   "explanation": "The chapter review notes that the striations of skeletal and cardiac muscle are created by the organization of actin and myosin, so striped muscle is called striated.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Review Questions",
+   "topic": "Overview of Muscle Tissues",
+   "topic_n": 1
+  },
+  {
+   "question": "Which element is important in directly triggering contraction?",
+   "choices": [
+    "sodium (Na+)",
+    "calcium (Ca++)",
+    "potassium (K+)",
+    "chloride (Cl-)"
+   ],
+   "answer": 1,
+   "explanation": "The review states that an action potential triggers calcium release from the SR and Ca++ entering the sarcoplasm activates the troponin-tropomyosin complex, directly triggering contraction.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Review Questions",
+   "topic": "Muscle Fiber Contraction and Relaxation",
+   "topic_n": 3
+  },
+  {
+   "question": "Which of the following properties is not common to all three muscle tissues?",
+   "choices": [
+    "excitability",
+    "the need for ATP",
+    "at rest, uses shielding proteins to cover actin-binding sites",
+    "elasticity"
+   ],
+   "answer": 2,
+   "explanation": "The review describes the shielding role of troponin and tropomyosin in the contraction mechanism of skeletal (and cardiac) muscle, while smooth muscle instead uses calmodulin and myosin kinase, so shielding proteins are not common to all three tissues.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Review Questions",
+   "topic": "Overview of Muscle Tissues",
+   "topic_n": 1
+  },
+  {
+   "question": "The correct order for the smallest to the largest unit of organization in muscle tissue is ________.",
+   "choices": [
+    "fascicle, filament, muscle fiber, myofibril",
+    "filament, myofibril, muscle fiber, fascicle",
+    "muscle fiber, fascicle, filament, myofibril",
+    "myofibril, muscle fiber, filament, fascicle"
+   ],
+   "answer": 1,
+   "explanation": "The review describes muscle fibers as composed of myofibrils (which are made of filaments) and fibers organized into groups called fascicles, giving the order filament, myofibril, muscle fiber, fascicle.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Review Questions",
+   "topic": "Skeletal Muscle",
+   "topic_n": 2
+  },
+  {
+   "question": "Depolarization of the sarcolemma means ________.",
+   "choices": [
+    "the inside of the membrane has become less negative as sodium ions accumulate",
+    "the outside of the membrane has become less negative as sodium ions accumulate",
+    "the inside of the membrane has become more negative as sodium ions accumulate",
+    "the sarcolemma has completely lost any electrical charge"
+   ],
+   "answer": 0,
+   "explanation": "The review states that ACh binding at the neuromuscular junction triggers depolarization of the sarcolemma, which is the inside of the membrane becoming less negative as sodium ions enter.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Review Questions",
+   "topic": "Muscle Fiber Contraction and Relaxation",
+   "topic_n": 3
+  },
+  {
+   "question": "In relaxed muscle, the myosin-binding site on actin is blocked by ________.",
+   "choices": [
+    "titin",
+    "troponin",
+    "myoglobin",
+    "tropomyosin"
+   ],
+   "answer": 3,
+   "explanation": "The review states that tropomyosin shifts away from the actin-binding sites only after Ca++ activates the troponin-tropomyosin complex, so in relaxed muscle tropomyosin blocks the sites.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Review Questions",
+   "topic": "Muscle Fiber Contraction and Relaxation",
+   "topic_n": 3
+  },
+  {
+   "question": "According to the sliding filament model, binding sites on actin open when ________.",
+   "choices": [
+    "creatine phosphate levels rise",
+    "ATP levels rise",
+    "acetylcholine levels rise",
+    "calcium ion levels rise"
+   ],
+   "answer": 3,
+   "explanation": "The review states that the actin sites are exposed after Ca++ enters the sarcoplasm and activates the troponin-tropomyosin complex, so the sites open when calcium ion levels rise.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Review Questions",
+   "topic": "Muscle Fiber Contraction and Relaxation",
+   "topic_n": 3
+  },
+  {
+   "question": "The cell membrane of a muscle fiber is called ________.",
+   "choices": [
+    "myofibril",
+    "sarcolemma",
+    "sarcoplasm",
+    "myofilament"
+   ],
+   "answer": 1,
+   "explanation": "The review states directly that the membrane of the skeletal muscle cell is the sarcolemma and its cytoplasm is the sarcoplasm.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Review Questions",
+   "topic": "Skeletal Muscle",
+   "topic_n": 2
+  },
+  {
+   "question": "Muscle relaxation occurs when ________.",
+   "choices": [
+    "calcium ions are actively transported out of the sarcoplasmic reticulum",
+    "calcium ions diffuse out of the sarcoplasmic reticulum",
+    "calcium ions are actively transported into the sarcoplasmic reticulum",
+    "calcium ions diffuse into the sarcoplasmic reticulum"
+   ],
+   "answer": 2,
+   "explanation": "The review describes contraction as following calcium release from the SR into the sarcoplasm, so relaxation occurs when calcium ions are actively pumped back into the sarcoplasmic reticulum.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Review Questions",
+   "topic": "Muscle Fiber Contraction and Relaxation",
+   "topic_n": 3
+  },
+  {
+   "question": "During muscle contraction, the cross-bridge detaches when ________.",
+   "choices": [
+    "the myosin head binds to an ADP molecule",
+    "the myosin head binds to an ATP molecule",
+    "calcium ions bind to troponin",
+    "calcium ions bind to actin"
+   ],
+   "answer": 1,
+   "explanation": "The review states that the power strokes of cross-bridging are powered by ATP, and a myosin head detaches from actin when it binds a new ATP molecule.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Review Questions",
+   "topic": "Muscle Fiber Contraction and Relaxation",
+   "topic_n": 3
+  },
+  {
+   "question": "Thin and thick filaments are organized into functional units called ________.",
+   "choices": [
+    "myofibrils",
+    "myofilaments",
+    "T-tubules",
+    "sarcomeres"
+   ],
+   "answer": 3,
+   "explanation": "The review states that a sarcomere is the smallest contractile portion of a muscle, the functional unit formed by the thick and thin filaments.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Review Questions",
+   "topic": "Muscle Fiber Contraction and Relaxation",
+   "topic_n": 3
+  },
+  {
+   "question": "During which phase of a twitch in a muscle fiber is tension the greatest?",
+   "choices": [
+    "resting phase",
+    "repolarization phase",
+    "contraction phase",
+    "relaxation phase"
+   ],
+   "answer": 2,
+   "explanation": "The review states that a muscle twitch has a latent period, a contraction phase, and a relaxation phase, and tension builds to its greatest during the contraction phase.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Review Questions",
+   "topic": "Nervous System Control of Muscle Tension",
+   "topic_n": 4
+  },
+  {
+   "question": "Muscle fatigue is caused by ________.",
+   "choices": [
+    "buildup of ATP and lactic acid levels",
+    "exhaustion of energy reserves and buildup of lactic acid levels",
+    "buildup of ATP and pyruvic acid levels",
+    "exhaustion of energy reserves and buildup of pyruvic acid levels"
+   ],
+   "answer": 1,
+   "explanation": "The review ties fatigue to the limits of the ATP-regenerating mechanisms, including anaerobic glycolysis, which produces lactic acid, so fatigue follows exhaustion of energy reserves and buildup of lactic acid.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Review Questions",
+   "topic": "Types of Muscle Fibers",
+   "topic_n": 5
+  },
+  {
+   "question": "A sprinter would experience muscle fatigue sooner than a marathon runner due to ________.",
+   "choices": [
+    "anaerobic metabolism in the muscles of the sprinter",
+    "anaerobic metabolism in the muscles of the marathon runner",
+    "aerobic metabolism in the muscles of the sprinter",
+    "glycolysis in the muscles of the marathon runner"
+   ],
+   "answer": 0,
+   "explanation": "The review states that fast glycolytic fibers use anaerobic metabolism to produce powerful contractions but fatigue quickly, which is why a sprinter relying on anaerobic metabolism fatigues sooner.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Review Questions",
+   "topic": "Types of Muscle Fibers",
+   "topic_n": 5
+  },
+  {
+   "question": "What aspect of creatine phosphate allows it to supply energy to muscles?",
+   "choices": [
+    "ATPase activity",
+    "phosphate bonds",
+    "carbon bonds",
+    "hydrogen bonds"
+   ],
+   "answer": 1,
+   "explanation": "The review states that creatine phosphate provides about the first 15 seconds of ATP at the beginning of contraction, which it does by donating its phosphate group to ADP.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Review Questions",
+   "topic": "Types of Muscle Fibers",
+   "topic_n": 5
+  },
+  {
+   "question": "Drug X blocks ATP regeneration from ADP and phosphate. How will muscle cells respond to this drug?",
+   "choices": [
+    "by absorbing ATP from the bloodstream",
+    "by using ADP as an energy source",
+    "by using glycogen as an energy source",
+    "none of the above"
+   ],
+   "answer": 3,
+   "explanation": "The review lists creatine phosphate, anaerobic glycolysis, and aerobic metabolism as the mechanisms for ATP regeneration, and all of them work by regenerating ATP from ADP and phosphate, so blocking that regeneration leaves none of the listed responses available.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Review Questions",
+   "topic": "Types of Muscle Fibers",
+   "topic_n": 5
+  },
+  {
+   "question": "The muscles of a professional sprinter are most likely to have ________.",
+   "choices": [
+    "80 percent fast-twitch muscle fibers and 20 percent slow-twitch muscle fibers",
+    "20 percent fast-twitch muscle fibers and 80 percent slow-twitch muscle fibers",
+    "50 percent fast-twitch muscle fibers and 50 percent slow-twitch muscle fibers",
+    "40 percent fast-twitch muscle fibers and 60 percent slow-twitch muscle fibers"
+   ],
+   "answer": 0,
+   "explanation": "The review states that power-producing muscles have a higher number of fast glycolytic fibers than of slow fibers, so a professional sprinter's muscles are mostly fast-twitch fibers.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Review Questions",
+   "topic": "Exercise and Muscle Performance",
+   "topic_n": 6
+  },
+  {
+   "question": "The muscles of a professional marathon runner are most likely to have ________.",
+   "choices": [
+    "80 percent fast-twitch muscle fibers and 20 percent slow-twitch muscle fibers",
+    "20 percent fast-twitch muscle fibers and 80 percent slow-twitch muscle fibers",
+    "50 percent fast-twitch muscle fibers and 50 percent slow-twitch muscle fibers",
+    "40 percent fast-twitch muscle fibers and 60 percent slow-twitch muscle fibers"
+   ],
+   "answer": 1,
+   "explanation": "The review states that endurance athletes have a high level of slow oxidative fibers relative to the other fiber types, so a marathon runner's muscles are mostly slow-twitch fibers.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Review Questions",
+   "topic": "Exercise and Muscle Performance",
+   "topic_n": 6
+  },
+  {
+   "question": "Which of the following statements is true?",
+   "choices": [
+    "Fast fibers have a small diameter.",
+    "Fast fibers contain loosely packed myofibrils.",
+    "Fast fibers have large glycogen reserves.",
+    "Fast fibers have many mitochondria."
+   ],
+   "answer": 2,
+   "explanation": "The review describes fast glycolytic fibers as relying on anaerobic glycolysis, which requires large glycogen reserves, while many mitochondria characterize slow oxidative fibers instead.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Review Questions",
+   "topic": "Types of Muscle Fibers",
+   "topic_n": 5
+  },
+  {
+   "question": "Which of the following statements is false?",
+   "choices": [
+    "Slow fibers have a small network of capillaries.",
+    "Slow fibers contain the pigment myoglobin.",
+    "Slow fibers contain a large number of mitochondria.",
+    "Slow fibers contract for extended periods."
+   ],
+   "answer": 0,
+   "explanation": "The review states that endurance exercise increases capillary networks in slow oxidative fibers and that they use aerobic metabolism over long periods, so slow fibers have an extensive, not small, capillary network.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Review Questions",
+   "topic": "Types of Muscle Fibers",
+   "topic_n": 5
+  },
+  {
+   "question": "Cardiac muscles differ from skeletal muscles in that they ________.",
+   "choices": [
+    "are striated",
+    "utilize aerobic metabolism",
+    "contain myofibrils",
+    "contain intercalated discs"
+   ],
+   "answer": 3,
+   "explanation": "The review states that cardiac muscle fibers are joined to one another by intercalated discs containing gap junctions and desmosomes, a feature skeletal muscle fibers do not have.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Review Questions",
+   "topic": "Cardiac Muscle Tissue",
+   "topic_n": 7
+  },
+  {
+   "question": "If cardiac muscle cells were prevented from undergoing aerobic metabolism, they ultimately would ________.",
+   "choices": [
+    "undergo glycolysis",
+    "synthesize ATP",
+    "stop contracting",
+    "start contracting"
+   ],
+   "answer": 2,
+   "explanation": "The review describes cardiac contraction as triggered fiber by fiber as a functional syncytium dependent on ATP from aerobic metabolism, so without aerobic metabolism the cells would ultimately stop contracting.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Review Questions",
+   "topic": "Cardiac Muscle Tissue",
+   "topic_n": 7
+  },
+  {
+   "question": "Smooth muscles differ from skeletal and cardiac muscles in that they ________.",
+   "choices": [
+    "lack myofibrils",
+    "are under voluntary control",
+    "lack myosin",
+    "lack actin"
+   ],
+   "answer": 0,
+   "explanation": "The review states that smooth muscle sarcoplasm is filled with actin and myosin anchored to dense bodies rather than organized into myofibrils and sarcomeres, so smooth muscle lacks myofibrils.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Review Questions",
+   "topic": "Smooth Muscle",
+   "topic_n": 8
+  },
+  {
+   "question": "Which of the following statements describes smooth muscle cells?",
+   "choices": [
+    "They are resistant to fatigue.",
+    "They have a rapid onset of contractions.",
+    "They cannot exhibit tetanus.",
+    "They primarily use anaerobic metabolism."
+   ],
+   "answer": 0,
+   "explanation": "The review states that smooth muscle latch-bridges cycle slowly without the need for ATP, letting these muscles maintain low-level contractions for long periods, so smooth muscle cells are resistant to fatigue.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Review Questions",
+   "topic": "Smooth Muscle",
+   "topic_n": 8
+  },
+  {
+   "question": "From which embryonic cell type does muscle tissue develop?",
+   "choices": [
+    "ganglion cells",
+    "myotube cells",
+    "myoblast cells",
+    "satellite cells"
+   ],
+   "answer": 2,
+   "explanation": "The review states that somites give rise to myoblasts, which fuse to form a myotube, so muscle tissue develops from myoblast cells.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Review Questions",
+   "topic": "Development and Regeneration of Muscle Tissue",
+   "topic_n": 9
+  },
+  {
+   "question": "Which cell type helps to repair injured muscle fibers?",
+   "choices": [
+    "ganglion cells",
+    "myotube cells",
+    "myoblast cells",
+    "satellite cells"
+   ],
+   "answer": 3,
+   "explanation": "The review states directly that satellite cells help to repair skeletal muscle cells.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Review Questions",
+   "topic": "Development and Regeneration of Muscle Tissue",
+   "topic_n": 9
+  }
+ ]
+}

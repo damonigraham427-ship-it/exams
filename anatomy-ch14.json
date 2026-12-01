@@ -1,0 +1,214 @@
+{
+  "questions": [
+    {
+      "question": "What type of receptor cell is responsible for transducing pain stimuli?",
+      "choices": [
+        "mechanoreceptor",
+        "nociceptor",
+        "osmoreceptor",
+        "photoreceptor"
+      ],
+      "answer": 1,
+      "explanation": "The chapter review classifies nociceptors as the receptors responsible for pain reception, so they transduce pain stimuli.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 14 — Review Questions",
+      "topic": "Sensory Perception",
+      "topic_n": 1
+    },
+    {
+      "question": "Which of these cranial nerves is part of the gustatory system?",
+      "choices": [
+        "olfactory",
+        "trochlear",
+        "trigeminal",
+        "facial"
+      ],
+      "answer": 3,
+      "explanation": "The facial nerve is a mixed cranial nerve that carries gustatory (taste) information from the tongue to the brain.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 14 — Review Questions",
+      "topic": "Sensory Perception",
+      "topic_n": 1
+    },
+    {
+      "question": "Which submodality of taste is sensitive to the pH of saliva?",
+      "choices": [
+        "umami",
+        "sour",
+        "bitter",
+        "sweet"
+      ],
+      "answer": 1,
+      "explanation": "Sour taste is the submodality that responds to acids, so it is the one sensitive to the pH of saliva.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 14 — Review Questions",
+      "topic": "Sensory Perception",
+      "topic_n": 1
+    },
+    {
+      "question": "Axons from which neuron in the retina make up the optic nerve?",
+      "choices": [
+        "amacrine cells",
+        "photoreceptors",
+        "bipolar cells",
+        "retinal ganglion cells"
+      ],
+      "answer": 3,
+      "explanation": "The optic nerve is a strictly sensory cranial nerve, and its fibers are the axons of the retinal ganglion cells.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 14 — Review Questions",
+      "topic": "Sensory Perception",
+      "topic_n": 1
+    },
+    {
+      "question": "What type of receptor cell is involved in the sensations of sound and balance?",
+      "choices": [
+        "photoreceptor",
+        "chemoreceptor",
+        "mechanoreceptor",
+        "nociceptor"
+      ],
+      "answer": 2,
+      "explanation": "The chapter review states that mechanoreceptors respond to mechanical stimuli and are the basis of audition and equilibrium in the inner ear.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 14 — Review Questions",
+      "topic": "Sensory Perception",
+      "topic_n": 1
+    },
+    {
+      "question": "Which of these sensory modalities does not pass through the ventral posterior thalamus?",
+      "choices": [
+        "gustatory",
+        "proprioception",
+        "audition",
+        "nociception"
+      ],
+      "answer": 2,
+      "explanation": "Audition is relayed through brain stem auditory nuclei to the medial geniculate nucleus rather than through the ventral posterior thalamus, unlike gustation, proprioception, and nociception.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 14 — Review Questions",
+      "topic": "Central Processing",
+      "topic_n": 2
+    },
+    {
+      "question": "Which nucleus in the medulla is connected to the inferior colliculus?",
+      "choices": [
+        "solitary nucleus",
+        "vestibular nucleus",
+        "chief sensory nucleus",
+        "cochlear nucleus"
+      ],
+      "answer": 3,
+      "explanation": "The auditory pathway passes through multiple brain stem nuclei, and the cochlear nucleus in the medulla is the one connected to the inferior colliculus.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 14 — Review Questions",
+      "topic": "Central Processing",
+      "topic_n": 2
+    },
+    {
+      "question": "Visual stimuli in the upper-left visual field will be processed in what region of the primary visual cortex?",
+      "choices": [
+        "inferior right",
+        "inferior left",
+        "superior right",
+        "superior left"
+      ],
+      "answer": 0,
+      "explanation": "The visual pathway projects one half of the visual field to the opposite side of the brain, and the upper visual field maps below the calcarine sulcus, so the upper-left field is processed in the inferior right visual cortex.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 14 — Review Questions",
+      "topic": "Central Processing",
+      "topic_n": 2
+    },
+    {
+      "question": "Which location on the body has the largest region of somatosensory cortex representing it, according to the sensory homunculus?",
+      "choices": [
+        "lips",
+        "thigh",
+        "elbow",
+        "neck"
+      ],
+      "answer": 0,
+      "explanation": "In the sensory homunculus, the lips are represented by the largest region of somatosensory cortex, reflecting their dense sensory innervation.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 14 — Review Questions",
+      "topic": "Central Processing",
+      "topic_n": 2
+    },
+    {
+      "question": "Which of the following is a direct target of the vestibular ganglion?",
+      "choices": [
+        "superior colliculus",
+        "cerebellum",
+        "thalamus",
+        "optic chiasm"
+      ],
+      "answer": 1,
+      "explanation": "The vestibular system enters the brain stem and influences the cerebellum, and primary vestibular ganglion fibers project directly to the cerebellum.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 14 — Review Questions",
+      "topic": "Central Processing",
+      "topic_n": 2
+    },
+    {
+      "question": "Which region of the frontal lobe is responsible for initiating movement by directly connecting to cranial and spinal motor neurons?",
+      "choices": [
+        "prefrontal cortex",
+        "supplemental motor area",
+        "premotor cortex",
+        "primary motor cortex"
+      ],
+      "answer": 3,
+      "explanation": "The chapter review states that the primary motor cortex initiates movements, with large Betz cells projecting through the corticobulbar and corticospinal tracts to lower motor neurons.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 14 — Review Questions",
+      "topic": "Motor Responses",
+      "topic_n": 3
+    },
+    {
+      "question": "Which extrapyramidal tract incorporates equilibrium sensations with motor commands to aid in posture and movement?",
+      "choices": [
+        "tectospinal tract",
+        "vestibulospinal tract",
+        "reticulospinal tract",
+        "corticospinal tract"
+      ],
+      "answer": 1,
+      "explanation": "The vestibulospinal tract arises from the vestibular nuclei as part of the extrapyramidal system, which maintains balance and posture using equilibrium sensations.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 14 — Review Questions",
+      "topic": "Motor Responses",
+      "topic_n": 3
+    },
+    {
+      "question": "Which region of gray matter in the spinal cord contains motor neurons that innervate skeletal muscles?",
+      "choices": [
+        "ventral horn",
+        "dorsal horn",
+        "lateral horn",
+        "lateral column"
+      ],
+      "answer": 0,
+      "explanation": "The chapter review states that all motor pathways synapse with motor neurons in the ventral horn of the spinal cord, the cells that connect to skeletal muscle.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 14 — Review Questions",
+      "topic": "Motor Responses",
+      "topic_n": 3
+    },
+    {
+      "question": "What type of reflex can protect the foot when a painful stimulus is sensed?",
+      "choices": [
+        "stretch reflex",
+        "gag reflex",
+        "withdrawal reflex",
+        "corneal reflex"
+      ],
+      "answer": 2,
+      "explanation": "The chapter review describes the withdrawal reflex as the simple circuit that pulls a limb away from a painful stimulus, protecting the foot.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 14 — Review Questions",
+      "topic": "Motor Responses",
+      "topic_n": 3
+    },
+    {
+      "question": "What is the name for the topographical representation of the sensory input to the somatosensory cortex?",
+      "choices": [
+        "homunculus",
+        "homo sapiens",
+        "postcentral gyrus",
+        "primary cortex"
+      ],
+      "answer": 0,
+      "explanation": "The topographical map of sensory input represented on the somatosensory cortex is called the homunculus.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 14 — Review Questions",
+      "topic": "Central Processing",
+      "topic_n": 2
+    }
+  ]
+}

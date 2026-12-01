@@ -1,0 +1,522 @@
+{
+  "questions": [
+    {
+      "question": "Because they are embedded within the membrane, ion channels are examples of ________.",
+      "choices": [
+        "receptor proteins",
+        "integral proteins",
+        "peripheral proteins",
+        "glycoproteins"
+      ],
+      "answer": 1,
+      "explanation": "The chapter review notes that membrane proteins are scattered throughout the bilayer, both inserted within it and attached to it peripherally, so channels embedded within the membrane are integral proteins.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Review Questions",
+      "topic": "The Cell Membrane",
+      "topic_n": 1
+    },
+    {
+      "question": "The diffusion of substances within a solution tends to move those substances ________ their ________ gradient.",
+      "choices": [
+        "up; electrical",
+        "up; electrochemical",
+        "down; pressure",
+        "down; concentration"
+      ],
+      "answer": 3,
+      "explanation": "During passive transport, materials move by simple diffusion or facilitated diffusion through the membrane, down their concentration gradient.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Review Questions",
+      "topic": "The Cell Membrane",
+      "topic_n": 1
+    },
+    {
+      "question": "Ion pumps and phagocytosis are both examples of ________.",
+      "choices": [
+        "endocytosis",
+        "passive transport",
+        "active transport",
+        "facilitated diffusion"
+      ],
+      "answer": 2,
+      "explanation": "During active transport, energy is expended to assist material movement across the membrane, which may take place with the help of protein pumps or through the use of vesicles.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Review Questions",
+      "topic": "The Cell Membrane",
+      "topic_n": 1
+    },
+    {
+      "question": "Choose the answer that best completes the following analogy: Diffusion is to ________ as endocytosis is to ________.",
+      "choices": [
+        "filtration; phagocytosis",
+        "osmosis; pinocytosis",
+        "solutes; fluid",
+        "gradient; chemical energy"
+      ],
+      "answer": 1,
+      "explanation": "Osmosis is the diffusion process by which water passes through the membrane, just as pinocytosis is one specific form of endocytosis, so each pair matches a general process to one of its specific forms.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Review Questions",
+      "topic": "The Cell Membrane",
+      "topic_n": 1
+    },
+    {
+      "question": "Choose the term that best completes the following analogy: Cytoplasm is to cytosol as a swimming pool containing chlorine and flotation toys is to ________.",
+      "choices": [
+        "the walls of the pool",
+        "the pool water containing chlorine",
+        "the flotation toys",
+        "the water"
+      ],
+      "answer": 1,
+      "explanation": "The cytosol and organelles together compose the cell's cytoplasm, so cytosol corresponds to the pool water containing chlorine, with the organelles corresponding to the flotation toys.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Review Questions",
+      "topic": "The Cytoplasm and Cellular Organelles",
+      "topic_n": 2
+    },
+    {
+      "question": "The rough ER has its name due to what associated structures?",
+      "choices": [
+        "Golgi apparatus",
+        "ribosomes",
+        "lysosomes",
+        "proteins"
+      ],
+      "answer": 1,
+      "explanation": "The rough ER is mainly responsible for protein synthesis using its associated ribosomes, and those ribosomes are what give it its rough appearance.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Review Questions",
+      "topic": "The Cytoplasm and Cellular Organelles",
+      "topic_n": 2
+    },
+    {
+      "question": "Which of the following is a function of the rough ER?",
+      "choices": [
+        "production of proteins",
+        "detoxification of certain substances",
+        "synthesis of steroid hormones",
+        "regulation of intracellular calcium concentration"
+      ],
+      "answer": 0,
+      "explanation": "The chapter review states that the rough ER is mainly responsible for protein synthesis using its associated ribosomes.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Review Questions",
+      "topic": "The Cytoplasm and Cellular Organelles",
+      "topic_n": 2
+    },
+    {
+      "question": "Which of the following is a feature common to all three components of the cytoskeleton?",
+      "choices": [
+        "They all serve to scaffold the organelles within the cell.",
+        "They are all characterized by roughly the same diameter.",
+        "They are all polymers of protein subunits.",
+        "They all help the cell resist compression and tension."
+      ],
+      "answer": 2,
+      "explanation": "The cytoskeleton is a miniaturized skeleton of protein filaments—microfilaments, intermediate filaments, and microtubules—so all three components are polymers of protein subunits.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Review Questions",
+      "topic": "The Cytoplasm and Cellular Organelles",
+      "topic_n": 2
+    },
+    {
+      "question": "Which of the following organelles produces large quantities of ATP when both glucose and oxygen are available to the cell?",
+      "choices": [
+        "mitochondria",
+        "peroxisomes",
+        "lysosomes",
+        "ER"
+      ],
+      "answer": 0,
+      "explanation": "Biochemical reactions within mitochondria transform energy-carrying molecules into the usable form of cellular energy known as ATP.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Review Questions",
+      "topic": "The Cytoplasm and Cellular Organelles",
+      "topic_n": 2
+    },
+    {
+      "question": "The nucleus and mitochondria share which of the following features?",
+      "choices": [
+        "protein-lined membrane pores",
+        "a double cell membrane",
+        "the synthesis of ribosomes",
+        "the production of cellular energy"
+      ],
+      "answer": 1,
+      "explanation": "The nucleus is encased within a membrane of two interconnected lipid bilayers, and mitochondria likewise are enclosed by a double membrane.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Review Questions",
+      "topic": "The Nucleus and DNA Replication",
+      "topic_n": 3
+    },
+    {
+      "question": "Which of the following structures could be found within the nucleolus?",
+      "choices": [
+        "chromatin",
+        "histones",
+        "ribosomes",
+        "nucleosomes"
+      ],
+      "answer": 2,
+      "explanation": "The nucleus contains one or more nucleoli, which serve as sites for ribosome synthesis, so ribosomes are found within the nucleolus.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Review Questions",
+      "topic": "The Nucleus and DNA Replication",
+      "topic_n": 3
+    },
+    {
+      "question": "Which of the following sequences on a DNA molecule would be complementary to GCTTATAT?",
+      "choices": [
+        "TAGGCGCG",
+        "ATCCGCGC",
+        "CGAATATA",
+        "TGCCTCTC"
+      ],
+      "answer": 2,
+      "explanation": "During replication, enzymes build complementary strands along each parent strand, pairing G with C and T with A, so GCTTATAT pairs with CGAATATA.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Review Questions",
+      "topic": "The Nucleus and DNA Replication",
+      "topic_n": 3
+    },
+    {
+      "question": "Place the following structures in order from least to most complex organization: chromatin, nucleosome, DNA, chromosome",
+      "choices": [
+        "DNA, nucleosome, chromatin, chromosome",
+        "nucleosome, DNA, chromosome, chromatin",
+        "DNA, chromatin, nucleosome, chromosome",
+        "nucleosome, chromatin, DNA, chromosome"
+      ],
+      "answer": 0,
+      "explanation": "DNA is wound up and associated with histone proteins into nucleosomes and chromatin, and the chromatin coils tightly and condenses to form chromosomes, giving the order DNA, nucleosome, chromatin, chromosome.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Review Questions",
+      "topic": "The Nucleus and DNA Replication",
+      "topic_n": 3
+    },
+    {
+      "question": "Which of the following is part of the elongation step of DNA synthesis?",
+      "choices": [
+        "pulling apart the two DNA strands",
+        "attaching complementary nucleotides to the template strand",
+        "untwisting the DNA helix",
+        "none of the above"
+      ],
+      "answer": 1,
+      "explanation": "The original DNA strands serve as templates from which the nucleotide sequence of the new strands is determined and synthesized, so attaching complementary nucleotides to the template strand is the elongation step.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Review Questions",
+      "topic": "The Nucleus and DNA Replication",
+      "topic_n": 3
+    },
+    {
+      "question": "Which of the following is not a difference between DNA and RNA?",
+      "choices": [
+        "DNA contains thymine whereas RNA contains uracil",
+        "DNA contains deoxyribose and RNA contains ribose",
+        "DNA contains alternating sugar-phosphate molecules whereas RNA does not contain sugars",
+        "RNA is single stranded and DNA is double stranded"
+      ],
+      "answer": 2,
+      "explanation": "RNA contains the sugar ribose, so the claim that RNA does not contain sugars is false and therefore is not a difference between DNA and RNA.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Review Questions",
+      "topic": "Protein Synthesis",
+      "topic_n": 4
+    },
+    {
+      "question": "Transcription and translation take place in the ________ and ________, respectively.",
+      "choices": [
+        "nucleus; cytoplasm",
+        "nucleolus; nucleus",
+        "nucleolus; cytoplasm",
+        "cytoplasm; nucleus"
+      ],
+      "answer": 0,
+      "explanation": "In transcription, a molecule of messenger RNA complementary to a specific gene is synthesized in the nucleus, and in translation the mRNA attaches to a ribosome in the cytoplasm.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Review Questions",
+      "topic": "Protein Synthesis",
+      "topic_n": 4
+    },
+    {
+      "question": "How many “letters” of an RNA molecule, in sequence, does it take to provide the code for a single amino acid?",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "In translation, tRNA molecules shuttle the appropriate amino acids to the ribosome one-by-one, coded by sequential triplet codons on the mRNA, so it takes three letters to code for a single amino acid.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Review Questions",
+      "topic": "Protein Synthesis",
+      "topic_n": 4
+    },
+    {
+      "question": "Which of the following is not entirely or mostly made out of RNA?",
+      "choices": [
+        "the carriers that shuttle amino acids to a growing polypeptide strand",
+        "the ribosome",
+        "the messenger molecule that provides the code for protein synthesis",
+        "the intron"
+      ],
+      "answer": 3,
+      "explanation": "The carriers (tRNA), the ribosome, and the messenger molecule are all made of RNA, while the intron is a segment of the gene itself rather than an RNA molecule.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Review Questions",
+      "topic": "Protein Synthesis",
+      "topic_n": 4
+    },
+    {
+      "question": "Which of the following phases is characterized by preparation for DNA synthesis?",
+      "choices": [
+        "G0",
+        "G1",
+        "G2",
+        "S"
+      ],
+      "answer": 1,
+      "explanation": "Interphase includes two gap phases (G1 and G2), as well as an S phase during which DNA is replicated, so G1 is the phase of preparation for DNA synthesis.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Review Questions",
+      "topic": "Cell Growth and Division",
+      "topic_n": 5
+    },
+    {
+      "question": "A mutation in the gene for a cyclin protein might result in which of the following?",
+      "choices": [
+        "a cell with additional genetic material than normal",
+        "cancer",
+        "a cell with less genetic material than normal",
+        "any of the above"
+      ],
+      "answer": 3,
+      "explanation": "The cell cycle is under precise regulation by chemical messengers that provide stop and go signals, and failures of these signals can result in cells that continue to divide uncontrollably, which can lead to cancer, so a cyclin mutation could produce any of the listed outcomes.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Review Questions",
+      "topic": "Cell Growth and Division",
+      "topic_n": 5
+    },
+    {
+      "question": "What is a primary function of tumor suppressor genes?",
+      "choices": [
+        "stop all cells from dividing",
+        "stop certain cells from dividing",
+        "help oncogenes produce oncoproteins",
+        "allow the cell to skip certain phases of the cell cycle"
+      ],
+      "answer": 1,
+      "explanation": "Tumor suppressor genes provide stop signals for movement from one phase of the cell cycle to the next in certain cells, rather than halting division in all cells.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Review Questions",
+      "topic": "Cell Growth and Division",
+      "topic_n": 5
+    },
+    {
+      "question": "Arrange the following terms in order of increasing specialization: oligopotency, pleuripotency, unipotency, multipotency.",
+      "choices": [
+        "multipotency, pleuripotency, oligopotency, unipotency",
+        "pleuripotency, oligopotency, multipotency unipotency",
+        "oligopotency, pleuripotency, unipotency, multipotency",
+        "pleuripotency, multipotency, oligopotency, unipotency"
+      ],
+      "answer": 3,
+      "explanation": "Stem cells are divided into several categories according to their potential to differentiate, running from pluripotent cells with the broadest potential through multipotency and oligopotency to unipotency, the most specialized.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Review Questions",
+      "topic": "Cellular Differentiation",
+      "topic_n": 6
+    },
+    {
+      "question": "Which type of stem cell gives rise to red and white blood cells?",
+      "choices": [
+        "endothelial",
+        "epithelial",
+        "hematopoietic",
+        "mesenchymal"
+      ],
+      "answer": 2,
+      "explanation": "Hematopoietic stem cells are the stem cells that give rise to red and white blood cells.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Review Questions",
+      "topic": "Cellular Differentiation",
+      "topic_n": 6
+    },
+    {
+      "question": "What multipotent stem cells from children sometimes banked by parents?",
+      "choices": [
+        "fetal stem cells",
+        "embryonic stem cells",
+        "cells from the umbilical cord and from baby teeth",
+        "hematopoietic stem cells from red and white blood cells"
+      ],
+      "answer": 2,
+      "explanation": "The multipotent stem cells from children that parents sometimes bank are cells from the umbilical cord and from baby teeth.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Review Questions",
+      "topic": "Cellular Differentiation",
+      "topic_n": 6
+    },
+    {
+      "question": "What materials can easily diffuse through the lipid bilayer, and why?",
+      "choices": [
+        "Only large, polar materials, because they are attracted to the hydrophobic interior of the bilayer",
+        "Only relatively small, nonpolar materials, because large particles cannot fit between the tightly packed phospholipids and polar molecules are repelled by the hydrophobic interior of the bilayer",
+        "Any material dissolved in water, because the bilayer is freely permeable to all water-soluble substances",
+        "Only ions and charged particles, because they slip between the phospholipids down their electrical gradient"
+      ],
+      "answer": 1,
+      "explanation": "Only relatively small and nonpolar materials can easily diffuse through the lipid bilayer, since large particles cannot fit between the packed phospholipids and polar molecules are repelled by the hydrophobic interior.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Critical Thinking Questions (converted)",
+      "topic": "The Cell Membrane",
+      "topic_n": 1
+    },
+    {
+      "question": "Why is receptor-mediated endocytosis said to be more selective than phagocytosis or pinocytosis?",
+      "choices": [
+        "It uses more ATP than phagocytosis or pinocytosis, so the cell only spends that energy when the material is important",
+        "It is the only form of endocytosis that encloses material in a vesicle",
+        "It relies on receptor proteins that bind specific target molecules, so only particular substances are brought in, whereas phagocytosis engulfs large particles and pinocytosis takes in fluid with whatever solutes it contains",
+        "It brings in much larger volumes of material than phagocytosis, leaving fewer substances outside the cell"
+      ],
+      "answer": 2,
+      "explanation": "Receptor-mediated endocytosis is selective because receptor proteins bind specific target molecules, unlike phagocytosis and pinocytosis, which take in particles or fluid nonselectively.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Critical Thinking Questions (converted)",
+      "topic": "The Cell Membrane",
+      "topic_n": 1
+    },
+    {
+      "question": "What do osmosis, diffusion, filtration, and the movement of ions away from like charge all have in common? In what way do they differ?",
+      "choices": [
+        "All four involve substances moving down a gradient; they differ in the kind of gradient — concentration gradients for osmosis and diffusion, a pressure gradient for filtration, and an electrical gradient for ions moving away from like charge",
+        "All four require the cell to expend ATP; they differ in which membrane proteins carry them out",
+        "All four move substances up a gradient against resistance; they differ in the direction of movement",
+        "All four transport water across a membrane; they differ in how fast the water moves"
+      ],
+      "answer": 0,
+      "explanation": "Osmosis, diffusion, filtration, and ion movement away from like charge all involve movement down a gradient, differing in whether the gradient is one of concentration, pressure, or electrical charge.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Critical Thinking Questions (converted)",
+      "topic": "The Cell Membrane",
+      "topic_n": 1
+    },
+    {
+      "question": "Explain why the structure of the ER, mitochondria, and Golgi apparatus assist their respective functions.",
+      "choices": [
+        "All three are surrounded by a double membrane, and that is what allows each of them to produce ATP",
+        "Each one contains its own DNA, so it can manufacture whatever proteins its function requires",
+        "Each is filled with enzymes that digest unwanted materials, so their internal structure supports digestion",
+        "The ER's extensive folded membranes provide a large surface area for synthesis, the mitochondrion's folded inner membrane (cristae) increases surface area for ATP production, and the Golgi apparatus's flattened membrane stacks let it receive, modify, and package products into vesicles"
+      ],
+      "answer": 3,
+      "explanation": "Each organelle's structure fits its function: the ER's folded membranes give surface area for synthesis, the mitochondrion's cristae expand the surface for ATP production, and the Golgi apparatus's flattened stacks process and package materials.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Critical Thinking Questions (converted)",
+      "topic": "The Cytoplasm and Cellular Organelles",
+      "topic_n": 2
+    },
+    {
+      "question": "Compare and contrast lysosomes with peroxisomes: name at least two similarities and one difference.",
+      "choices": [
+        "Both produce ATP for the cell, but peroxisomes store the ATP while lysosomes release it",
+        "Both are membrane-bound organelles filled with enzymes, but peroxisomes detoxify substances by transferring hydrogen atoms (producing H2O2), whereas lysosomes use their enzymes to break down and digest unwanted materials",
+        "Both are sites of protein synthesis, but peroxisomes make proteins for export while lysosomes make proteins for the cytosol",
+        "Both are enclosed by a double membrane, but lysosomes contain DNA and peroxisomes do not"
+      ],
+      "answer": 1,
+      "explanation": "Lysosomes and peroxisomes are both membrane-bound, enzyme-filled organelles, but peroxisomes detoxify substances by transferring hydrogen atoms while lysosomes digest unwanted materials.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Critical Thinking Questions (converted)",
+      "topic": "The Cytoplasm and Cellular Organelles",
+      "topic_n": 2
+    },
+    {
+      "question": "Explain in your own words why DNA replication is said to be “semiconservative”?",
+      "choices": [
+        "Because only about half of a DNA molecule is copied during each round of replication",
+        "Because the two parent strands rejoin after replication, conserving the original molecule whole in one daughter cell",
+        "Because each new DNA molecule conserves one strand from the original molecule paired with one newly synthesized strand, so half of each daughter molecule is old and half is new",
+        "Because replication proceeds in only one direction along the DNA molecule"
+      ],
+      "answer": 2,
+      "explanation": "Replication is semiconservative because each daughter DNA molecule keeps one original parent strand and one newly synthesized strand.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Critical Thinking Questions (converted)",
+      "topic": "The Nucleus and DNA Replication",
+      "topic_n": 3
+    },
+    {
+      "question": "Why is it important that DNA replication take place before cell division? What would happen if cell division of a body cell took place without DNA replication, or when DNA replication was incomplete?",
+      "choices": [
+        "Replication before division ensures each offspring cell receives a full genome; without it, or with incomplete replication, offspring cells would be missing genes necessary for their function and health",
+        "Replication produces the ATP needed to power division, so without it division would stall for lack of energy",
+        "Replication removes all mutations before division, so without it every daughter cell would become cancerous",
+        "Replication doubles the cell's organelles before division, so without it daughter cells would lack mitochondria and ribosomes"
+      ],
+      "answer": 0,
+      "explanation": "DNA replication must precede cell division so that each offspring cell receives a full genome; division without complete replication would leave offspring cells missing essential genes.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Critical Thinking Questions (converted)",
+      "topic": "The Nucleus and DNA Replication",
+      "topic_n": 3
+    },
+    {
+      "question": "Briefly explain the similarities between transcription and DNA replication.",
+      "choices": [
+        "Both produce a double-stranded DNA molecule identical to the original molecule",
+        "Both take place at the ribosome in the cytoplasm and result in a polypeptide",
+        "Both require the entire genome to be copied before the process can begin",
+        "Both take place in the nucleus, use a DNA strand as a template, and build a new nucleic acid strand by pairing complementary bases under the guidance of polymerase enzymes"
+      ],
+      "answer": 3,
+      "explanation": "Transcription resembles DNA replication because both occur in the nucleus, read a DNA template, and assemble a new nucleic acid strand by complementary base pairing using polymerase enzymes.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Critical Thinking Questions (converted)",
+      "topic": "Protein Synthesis",
+      "topic_n": 4
+    },
+    {
+      "question": "Contrast transcription and translation. Name at least three differences between the two processes.",
+      "choices": [
+        "Transcription occurs in the cytoplasm and produces DNA, while translation occurs in the nucleus and produces RNA",
+        "Transcription uses ribosomes to assemble amino acids, while translation uses polymerase enzymes to assemble nucleotides",
+        "Transcription is a copy process that builds an RNA message from a DNA template in the nucleus using polymerase enzymes, while translation is an interpretation process that converts the RNA message into an amino acid chain in the cytoplasm using different kinds of RNA",
+        "Transcription copies the entire genome, while translation copies only a single gene"
+      ],
+      "answer": 2,
+      "explanation": "Transcription copies a DNA gene into an RNA message in the nucleus, whereas translation interprets that message into an amino acid chain in the cytoplasm, differing in location, machinery, and product.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Critical Thinking Questions (converted)",
+      "topic": "Protein Synthesis",
+      "topic_n": 4
+    },
+    {
+      "question": "What would happen if anaphase proceeded even though the sister chromatids were not properly attached to their respective microtubules and lined up at the metaphase plate?",
+      "choices": [
+        "Division would pause until every chromatid attached correctly, and then continue normally",
+        "Chromatids could be pulled to the wrong pole or left behind, so the daughter cells would receive unequal chromosome sets — some with extra chromosomes and others missing chromosomes",
+        "The sister chromatids would fuse back together and the cell would return to interphase",
+        "Both daughter cells would still receive complete, identical chromosome sets, but division would take longer"
+      ],
+      "answer": 1,
+      "explanation": "If anaphase proceeded without proper attachment and alignment, chromatids would be distributed unevenly, leaving daughter cells with extra or missing chromosomes.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Critical Thinking Questions (converted)",
+      "topic": "Cell Growth and Division",
+      "topic_n": 5
+    },
+    {
+      "question": "What are cyclins and cyclin-dependent kinases, and how do they interact?",
+      "choices": [
+        "Cyclins are enzymes whose job is to destroy cyclin-dependent kinases once a checkpoint has been passed",
+        "Cyclin-dependent kinases manufacture cyclins, which then stop the cell cycle in every cell of the body",
+        "Cyclins and cyclin-dependent kinases are both types of tumor suppressor genes that halt cell division",
+        "Cyclins are one of the primary classes of cell cycle control molecules, and cyclin-dependent kinases are molecules that work together with cyclins to determine whether the cell progresses past cell cycle checkpoints"
+      ],
+      "answer": 3,
+      "explanation": "Cyclins are a primary class of cell cycle control molecules, and cyclin-dependent kinases work together with them to determine progression past cell cycle checkpoints.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Critical Thinking Questions (converted)",
+      "topic": "Cell Growth and Division",
+      "topic_n": 5
+    },
+    {
+      "question": "Explain how a transcription factor ultimately determines whether or not a protein will be present in a given cell?",
+      "choices": [
+        "By binding to a gene's regulatory region and switching its transcription on or off, a transcription factor decides whether that gene's mRNA is made; without the mRNA there is nothing to translate, so the protein is absent, and when transcription is switched on the protein is produced",
+        "A transcription factor assembles amino acids at the ribosome, directly building whichever proteins the cell contains",
+        "A transcription factor destroys proteins the cell does not need after they have been made",
+        "A transcription factor carries finished proteins from the nucleus to their site of action in the cell"
+      ],
+      "answer": 0,
+      "explanation": "A transcription factor determines whether a protein is present by controlling whether the gene is transcribed into mRNA, since without mRNA the protein cannot be translated.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Critical Thinking Questions (converted)",
+      "topic": "Cellular Differentiation",
+      "topic_n": 6
+    },
+    {
+      "question": "Discuss two reasons why the therapeutic use of embryonic stem cells can present a problem.",
+      "choices": [
+        "Embryonic stem cells can differentiate into only one cell type, and they divide too slowly to replace damaged tissue",
+        "Embryonic stem cells contain no DNA, so tissues grown from them cannot function normally",
+        "Obtaining embryonic stem cells destroys human embryos, which raises an ethical problem, and their DNA differs from the patient's, which can cause immune problems or rejection of the tissue",
+        "Embryonic stem cells are available only from umbilical cord blood, which most parents did not bank"
+      ],
+      "answer": 2,
+      "explanation": "Therapeutic use of embryonic stem cells is problematic because obtaining them destroys human embryos and because their DNA differs from the patient's, risking immune problems or tissue rejection.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 3 — Critical Thinking Questions (converted)",
+      "topic": "Cellular Differentiation",
+      "topic_n": 6
+    }
+  ]
+}

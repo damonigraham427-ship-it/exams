@@ -1,0 +1,326 @@
+{
+  "questions": [
+    {
+      "question": "Which part of the clavicle articulates with the manubrium?",
+      "choices": [
+        "shaft",
+        "sternal end",
+        "acromial end",
+        "coracoid process"
+      ],
+      "answer": 1,
+      "explanation": "The clavicle's sternal end articulates with the manubrium of the sternum at the sternoclavicular joint.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Review Questions",
+      "topic": "The Pectoral Girdle",
+      "topic_n": 1
+    },
+    {
+      "question": "A shoulder separation results from injury to the ________.",
+      "choices": [
+        "glenohumeral joint",
+        "costoclavicular joint",
+        "acromioclavicular joint",
+        "sternoclavicular joint"
+      ],
+      "answer": 2,
+      "explanation": "A shoulder separation is an injury to the acromioclavicular joint, where the acromial end of the clavicle articulates with the acromion of the scapula.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Review Questions",
+      "topic": "The Pectoral Girdle",
+      "topic_n": 1
+    },
+    {
+      "question": "Which feature lies between the spine and superior border of the scapula?",
+      "choices": [
+        "suprascapular notch",
+        "glenoid cavity",
+        "superior angle",
+        "supraspinous fossa"
+      ],
+      "answer": 3,
+      "explanation": "Posteriorly, the spine of the scapula separates the supraspinous and infraspinous fossae, so the supraspinous fossa lies between the spine and the superior border.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Review Questions",
+      "topic": "The Pectoral Girdle",
+      "topic_n": 1
+    },
+    {
+      "question": "What structure is an extension of the spine of the scapula?",
+      "choices": [
+        "acromion",
+        "coracoid process",
+        "supraglenoid tubercle",
+        "glenoid cavity"
+      ],
+      "answer": 0,
+      "explanation": "The spine of the scapula extends laterally as the acromion.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Review Questions",
+      "topic": "The Pectoral Girdle",
+      "topic_n": 1
+    },
+    {
+      "question": "Name the short, hook-like bony process of the scapula that projects anteriorly.",
+      "choices": [
+        "acromial process",
+        "clavicle",
+        "coracoid process",
+        "glenoid fossa"
+      ],
+      "answer": 2,
+      "explanation": "The coracoid process of the scapula projects anteriorly, passing inferior to the lateral end of the clavicle.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Review Questions",
+      "topic": "The Pectoral Girdle",
+      "topic_n": 1
+    },
+    {
+      "question": "How many bones are there in the upper limbs combined?",
+      "choices": [
+        "20",
+        "30",
+        "40",
+        "60"
+      ],
+      "answer": 3,
+      "explanation": "Each upper limb contains a total of 30 bones, so the two upper limbs combined contain 60 bones.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Review Questions",
+      "topic": "Bones of the Upper Limb",
+      "topic_n": 2
+    },
+    {
+      "question": "Which bony landmark is located on the lateral side of the proximal humerus?",
+      "choices": [
+        "greater tubercle",
+        "trochlea",
+        "lateral epicondyle",
+        "lesser tubercle"
+      ],
+      "answer": 0,
+      "explanation": "The proximal humerus consists of the head and the greater and lesser tubercles, with the greater tubercle located on the lateral side.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Review Questions",
+      "topic": "Bones of the Upper Limb",
+      "topic_n": 2
+    },
+    {
+      "question": "Which region of the humerus articulates with the radius as part of the elbow joint?",
+      "choices": [
+        "trochlea",
+        "styloid process",
+        "capitulum",
+        "olecranon process"
+      ],
+      "answer": 2,
+      "explanation": "The elbow joint includes the articulation between the capitulum of the humerus and the head of the radius.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Review Questions",
+      "topic": "Bones of the Upper Limb",
+      "topic_n": 2
+    },
+    {
+      "question": "Which is the lateral-most carpal bone of the proximal row?",
+      "choices": [
+        "trapezium",
+        "hamate",
+        "pisiform",
+        "scaphoid"
+      ],
+      "answer": 3,
+      "explanation": "The proximal row of carpal bones contains, from lateral to medial, the scaphoid, lunate, triquetrum, and pisiform bones.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Review Questions",
+      "topic": "Bones of the Upper Limb",
+      "topic_n": 2
+    },
+    {
+      "question": "The radius bone ________.",
+      "choices": [
+        "is found on the medial side of the forearm",
+        "has a head that articulates with the radial notch of the ulna",
+        "does not articulate with any of the carpal bones",
+        "has the radial tuberosity located near its distal end"
+      ],
+      "answer": 1,
+      "explanation": "The proximal radioulnar joint is the articulation between the head of the radius and the radial notch of the ulna.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Review Questions",
+      "topic": "Bones of the Upper Limb",
+      "topic_n": 2
+    },
+    {
+      "question": "How many bones fuse in adulthood to form the hip bone?",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "The hip bone consists of three regions—the ilium, ischium, and pubis—which fuse to form the single adult hip bone.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Review Questions",
+      "topic": "The Pelvic Girdle and Pelvis",
+      "topic_n": 3
+    },
+    {
+      "question": "Which component forms the superior part of the hip bone?",
+      "choices": [
+        "ilium",
+        "pubis",
+        "ischium",
+        "sacrum"
+      ],
+      "answer": 0,
+      "explanation": "The ilium forms the large, fan-like region of the hip bone, and its superior margin is the iliac crest.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Review Questions",
+      "topic": "The Pelvic Girdle and Pelvis",
+      "topic_n": 3
+    },
+    {
+      "question": "Which of the following supports body weight when sitting?",
+      "choices": [
+        "iliac crest",
+        "ischial tuberosity",
+        "ischiopubic ramus",
+        "pubic body"
+      ],
+      "answer": 1,
+      "explanation": "The ischium has the expanded ischial tuberosity, which supports body weight when sitting.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Review Questions",
+      "topic": "The Pelvic Girdle and Pelvis",
+      "topic_n": 3
+    },
+    {
+      "question": "The ischial spine is found between which of the following structures?",
+      "choices": [
+        "inferior pubic ramus and ischial ramus",
+        "pectineal line and arcuate line",
+        "lesser sciatic notch and greater sciatic notch",
+        "anterior superior iliac spine and posterior superior iliac spine"
+      ],
+      "answer": 2,
+      "explanation": "The posterior margin of the ischium has the ischial spine, which separates the greater and lesser sciatic notches.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Review Questions",
+      "topic": "The Pelvic Girdle and Pelvis",
+      "topic_n": 3
+    },
+    {
+      "question": "The pelvis ________.",
+      "choices": [
+        "has a subpubic angle that is larger in females",
+        "consists of the two hip bones, but does not include the sacrum or coccyx",
+        "has an obturator foramen, an opening that is defined in part by the sacrospinous and sacrotuberous ligaments",
+        "has a space located inferior to the pelvic brim called the greater pelvis"
+      ],
+      "answer": 0,
+      "explanation": "Compared to the male, the female pelvis is wider to accommodate childbirth and has a larger subpubic angle.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Review Questions",
+      "topic": "The Pelvic Girdle and Pelvis",
+      "topic_n": 3
+    },
+    {
+      "question": "Which bony landmark of the femur serves as a site for muscle attachments?",
+      "choices": [
+        "fovea capitis",
+        "lesser trochanter",
+        "head",
+        "medial condyle"
+      ],
+      "answer": 1,
+      "explanation": "The lesser trochanter is a bony expansion of the proximal femur that serves as a muscle attachment site, whereas the head and medial condyle are articular surfaces and the fovea capitis is for attachment of a ligament.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Review Questions",
+      "topic": "Bones of the Lower Limb",
+      "topic_n": 4
+    },
+    {
+      "question": "What structure contributes to the knee joint?",
+      "choices": [
+        "lateral malleolus of the fibula",
+        "tibial tuberosity",
+        "medial condyle of the tibia",
+        "lateral epicondyle of the femur"
+      ],
+      "answer": 2,
+      "explanation": "The proximal tibia consists of the expanded medial and lateral condyles, which articulate with the medial and lateral condyles of the femur to form the knee joint.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Review Questions",
+      "topic": "Bones of the Lower Limb",
+      "topic_n": 4
+    },
+    {
+      "question": "Which tarsal bone articulates with the tibia and fibula?",
+      "choices": [
+        "calcaneus",
+        "cuboid",
+        "navicular",
+        "talus"
+      ],
+      "answer": 3,
+      "explanation": "The talus articulates superiorly with the distal tibia, the medial malleolus of the tibia, and the lateral malleolus of the fibula to form the ankle joint.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Review Questions",
+      "topic": "Bones of the Lower Limb",
+      "topic_n": 4
+    },
+    {
+      "question": "What is the total number of bones found in the foot and toes?",
+      "choices": [
+        "7",
+        "14",
+        "26",
+        "30"
+      ],
+      "answer": 2,
+      "explanation": "The foot and toes contain seven tarsal bones, five metatarsal bones, and 14 phalanges, for a total of 26 bones.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Review Questions",
+      "topic": "Bones of the Lower Limb",
+      "topic_n": 4
+    },
+    {
+      "question": "The tibia ________.",
+      "choices": [
+        "has an expanded distal end called the lateral malleolus",
+        "is not a weight-bearing bone",
+        "is firmly anchored to the fibula by an interosseous membrane",
+        "can be palpated (felt) under the skin only at its proximal and distal ends"
+      ],
+      "answer": 2,
+      "explanation": "The interosseous border of each leg bone is the attachment site for the interosseous membrane, the connective tissue sheet that unites the tibia and fibula.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Review Questions",
+      "topic": "Bones of the Lower Limb",
+      "topic_n": 4
+    },
+    {
+      "question": "Which event takes place during the seventh week of development?",
+      "choices": [
+        "appearance of the upper and lower limb buds",
+        "flattening of the distal limb bud into a paddle shape",
+        "the first appearance of hyaline cartilage models of future bones",
+        "the rotation of the limbs"
+      ],
+      "answer": 3,
+      "explanation": "During the seventh week, the upper limbs rotate laterally and the lower limbs rotate medially, bringing the limbs into their final positions.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Review Questions",
+      "topic": "Development of the Appendicular Skeleton",
+      "topic_n": 5
+    },
+    {
+      "question": "During endochondral ossification of a long bone, ________.",
+      "choices": [
+        "a primary ossification center will develop within the epiphysis",
+        "mesenchyme will differentiate directly into bone tissue",
+        "growth of the epiphyseal plate will produce bone lengthening",
+        "all epiphyseal plates will disappear before birth"
+      ],
+      "answer": 2,
+      "explanation": "Continued growth of the epiphyseal plate cartilage provides for bone lengthening during endochondral ossification.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Review Questions",
+      "topic": "Development of the Appendicular Skeleton",
+      "topic_n": 5
+    },
+    {
+      "question": "The clavicle ________.",
+      "choices": [
+        "develops via intramembranous ossification",
+        "develops via endochondral ossification",
+        "is the last bone of the body to begin ossification",
+        "is fully ossified at the time of birth"
+      ],
+      "answer": 0,
+      "explanation": "The clavicle develops via intramembranous ossification, in which mesenchyme is converted directly into bone tissue.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Review Questions",
+      "topic": "Development of the Appendicular Skeleton",
+      "topic_n": 5
+    }
+  ]
+}

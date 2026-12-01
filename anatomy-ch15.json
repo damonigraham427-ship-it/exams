@@ -1,0 +1,284 @@
+{
+  "questions": [
+    {
+      "question": "Which of these physiological changes would not be considered part of the sympathetic fight-or-flight response?",
+      "choices": [
+        "increased heart rate",
+        "increased sweating",
+        "dilated pupils",
+        "increased stomach motility"
+      ],
+      "answer": 3,
+      "explanation": "The review describes the sympathetic division as producing the fight-or-flight response while the parasympathetic division is the one that makes the digestive system more active, so increased stomach motility is not a sympathetic effect.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Review Questions",
+      "topic": "Divisions of the Autonomic Nervous System",
+      "topic_n": 1
+    },
+    {
+      "question": "Which type of fiber could be considered the longest?",
+      "choices": [
+        "preganglionic parasympathetic",
+        "preganglionic sympathetic",
+        "postganglionic parasympathetic",
+        "postganglionic sympathetic"
+      ],
+      "answer": 0,
+      "explanation": "The review states that parasympathetic preganglionic neurons project all the way to terminal ganglia located close to or within the wall of the target effector, making the preganglionic parasympathetic fiber the longest.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Review Questions",
+      "topic": "Divisions of the Autonomic Nervous System",
+      "topic_n": 1
+    },
+    {
+      "question": "Which signaling molecule is most likely responsible for an increase in digestive activity?",
+      "choices": [
+        "epinephrine",
+        "norepinephrine",
+        "acetylcholine",
+        "adrenaline"
+      ],
+      "answer": 2,
+      "explanation": "The review states that parasympathetic postganglionic fibers release acetylcholine onto muscarinic receptors to induce rest-and-digest responses, which include increased digestive activity.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Review Questions",
+      "topic": "Divisions of the Autonomic Nervous System",
+      "topic_n": 1
+    },
+    {
+      "question": "Which of these cranial nerves contains preganglionic parasympathetic fibers?",
+      "choices": [
+        "optic, CN II",
+        "facial, CN VII",
+        "trigeminal, CN V",
+        "hypoglossal, CN XII"
+      ],
+      "answer": 1,
+      "explanation": "The review places parasympathetic output in the brain stem, where preganglionic neurons from particular nuclei project to terminal ganglia, and the facial nerve (CN VII) is one of the cranial nerves carrying those preganglionic parasympathetic fibers.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Review Questions",
+      "topic": "Divisions of the Autonomic Nervous System",
+      "topic_n": 1
+    },
+    {
+      "question": "Which of the following is not a target of a sympathetic preganglionic fiber?",
+      "choices": [
+        "intermural ganglion",
+        "collateral ganglion",
+        "adrenal gland",
+        "chain ganglion"
+      ],
+      "answer": 0,
+      "explanation": "The review states that sympathetic preganglionic fibers synapse in the sympathetic chain ganglia or collateral ganglia (or on the adrenal medulla), whereas intermural (terminal) ganglia are the parasympathetic targets.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Review Questions",
+      "topic": "Divisions of the Autonomic Nervous System",
+      "topic_n": 1
+    },
+    {
+      "question": "Which of the following represents a sensory input that is not part of both the somatic and autonomic systems?",
+      "choices": [
+        "vision",
+        "taste",
+        "baroreception",
+        "proprioception"
+      ],
+      "answer": 2,
+      "explanation": "The review notes that the afferent branches of the somatic and visceral reflexes are very similar because many somatic and special senses activate autonomic responses, but visceral senses such as baroreception do not form part of conscious perception or the somatic system.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Review Questions",
+      "topic": "Autonomic Reflexes and Homeostasis",
+      "topic_n": 2
+    },
+    {
+      "question": "What is the term for a reflex that does not include a CNS component?",
+      "choices": [
+        "long reflex",
+        "visceral reflex",
+        "somatic reflex",
+        "short reflex"
+      ],
+      "answer": 3,
+      "explanation": "The review describes the visceral reflex as having a central neuron that projects from the spinal cord or brain stem to a ganglionic neuron, so a reflex that bypasses that CNS component is a short reflex.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Review Questions",
+      "topic": "Autonomic Reflexes and Homeostasis",
+      "topic_n": 2
+    },
+    {
+      "question": "What neurotransmitter will result in constriction of the pupil?",
+      "choices": [
+        "norepinephrine",
+        "acetylcholine",
+        "epinephrine",
+        "serotonin"
+      ],
+      "answer": 1,
+      "explanation": "The review states that the parasympathetic system constricts the pupil of the eye while the sympathetic system dilates it, and the parasympathetic system acts on effectors through acetylcholine.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Review Questions",
+      "topic": "Autonomic Reflexes and Homeostasis",
+      "topic_n": 2
+    },
+    {
+      "question": "What gland produces a secretion that causes fight-or-flight responses in effectors?",
+      "choices": [
+        "adrenal medulla",
+        "salivatory gland",
+        "reproductive gland",
+        "thymus"
+      ],
+      "answer": 0,
+      "explanation": "The review describes the sympathetic system's specialized preganglionic connection to the adrenal medulla, which releases epinephrine and norepinephrine into the bloodstream to produce fight-or-flight responses in effectors.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Review Questions",
+      "topic": "Divisions of the Autonomic Nervous System",
+      "topic_n": 1
+    },
+    {
+      "question": "Which of the following is an incorrect pairing?",
+      "choices": [
+        "norepinephrine dilates the pupil",
+        "epinephrine increases blood pressure",
+        "acetylcholine decreases digestion",
+        "norepinephrine increases heart rate"
+      ],
+      "answer": 2,
+      "explanation": "Acetylcholine is the parasympathetic postganglionic transmitter, and the review states that in the parasympathetic restful mode the digestive system is more active, so pairing acetylcholine with decreased digestion is incorrect.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Review Questions",
+      "topic": "Divisions of the Autonomic Nervous System",
+      "topic_n": 1
+    },
+    {
+      "question": "Which of these locations in the forebrain is the master control center for homeostasis through the autonomic and endocrine systems?",
+      "choices": [
+        "hypothalamus",
+        "thalamus",
+        "amygdala",
+        "cerebral cortex"
+      ],
+      "answer": 0,
+      "explanation": "The review identifies the hypothalamus as the central autonomic structure that coordinates sympathetic and parasympathetic efferent pathways to regulate the organ systems of the body.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Review Questions",
+      "topic": "Central Control",
+      "topic_n": 3
+    },
+    {
+      "question": "Which nerve projects to the hypothalamus to indicate the level of light stimuli in the retina?",
+      "choices": [
+        "glossopharyngeal",
+        "oculomotor",
+        "optic",
+        "vagus"
+      ],
+      "answer": 2,
+      "explanation": "The optic nerve carries visual signals from the retina, including the light-level information that projects to the hypothalamus so the autonomic system can integrate sensory information into its homeostatic control.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Review Questions",
+      "topic": "Central Control",
+      "topic_n": 3
+    },
+    {
+      "question": "What region of the limbic lobe is responsible for generating stress responses via the hypothalamus?",
+      "choices": [
+        "hippocampus",
+        "amygdala",
+        "mammillary bodies",
+        "prefrontal cortex"
+      ],
+      "answer": 1,
+      "explanation": "The review states that the amygdala is a limbic system structure that influences the hypothalamus in the regulation of the autonomic system, which is how it generates stress responses.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Review Questions",
+      "topic": "Central Control",
+      "topic_n": 3
+    },
+    {
+      "question": "What is another name for the preganglionic sympathetic fibers that project to the heart?",
+      "choices": [
+        "solitary tract",
+        "vasomotor nerve",
+        "vagus nerve",
+        "cardiac accelerator nerve"
+      ],
+      "answer": 3,
+      "explanation": "The review states that the solitary nucleus increases sympathetic tone of the cardiovascular system through the cardiac accelerator and vasomotor nerves, so the sympathetic fibers projecting to the heart are the cardiac accelerator nerves.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Review Questions",
+      "topic": "Central Control",
+      "topic_n": 3
+    },
+    {
+      "question": "What central fiber tract connects forebrain and brain stem structures with the hypothalamus?",
+      "choices": [
+        "cardiac accelerator nerve",
+        "medial forebrain bundle",
+        "dorsal longitudinal fasciculus",
+        "corticospinal tract"
+      ],
+      "answer": 1,
+      "explanation": "The review states that the medial forebrain bundle connects the hypothalamus with higher centers of the limbic system in the forebrain and is one of the two tracts carrying the majority of hypothalamic output to brain stem and spinal components.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Review Questions",
+      "topic": "Central Control",
+      "topic_n": 3
+    },
+    {
+      "question": "A drug that affects both divisions of the autonomic system is going to bind to, or block, which type of neurotransmitter receptor?",
+      "choices": [
+        "nicotinic",
+        "muscarinic",
+        "α-adrenergic",
+        "β-adrenergic"
+      ],
+      "answer": 0,
+      "explanation": "The review notes that nicotine stimulates both sympathetic and parasympathetic ganglia at the preganglionic fiber synapse, where acetylcholine acts on nicotinic receptors, so a drug acting at nicotinic receptors affects both divisions.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Review Questions",
+      "topic": "Drugs that Affect the Autonomic System",
+      "topic_n": 4
+    },
+    {
+      "question": "A drug is called an agonist if it ________.",
+      "choices": [
+        "blocks a receptor",
+        "interferes with neurotransmitter reuptake",
+        "acts like the endogenous neurotransmitter by binding to its receptor",
+        "blocks the voltage-gated calcium ion channel"
+      ],
+      "answer": 2,
+      "explanation": "The review describes agonist drugs as acting just like the endogenous signaling molecule, as when a muscarinic agonist acts just like ACh released by the parasympathetic postganglionic fiber.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Review Questions",
+      "topic": "Drugs that Affect the Autonomic System",
+      "topic_n": 4
+    },
+    {
+      "question": "Which type of drug would be an antidote to atropine poisoning?",
+      "choices": [
+        "nicotinic agonist",
+        "anticholinergic",
+        "muscarinic agonist",
+        "α-blocker"
+      ],
+      "answer": 2,
+      "explanation": "Atropine is an anticholinergic drug that blocks muscarinic receptors (the review notes anticholinergic drugs block muscarinic receptors and suppress parasympathetic interaction), so a muscarinic agonist that acts like ACh at those receptors is the antidote.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Review Questions",
+      "topic": "Drugs that Affect the Autonomic System",
+      "topic_n": 4
+    },
+    {
+      "question": "Which kind of drug would have anti-anxiety effects?",
+      "choices": [
+        "nicotinic agonist",
+        "anticholinergic",
+        "muscarinic agonist",
+        "α-blocker"
+      ],
+      "answer": 3,
+      "explanation": "An α-blocker is a sympatholytic drug, and the review describes sympatholytic drugs as blocking adrenergic activity and canceling the sympathetic influence on target organs, which reduces the sympathetic arousal associated with anxiety.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Review Questions",
+      "topic": "Drugs that Affect the Autonomic System",
+      "topic_n": 4
+    },
+    {
+      "question": "Which type of drug could be used to treat asthma by opening airways wider?",
+      "choices": [
+        "sympatholytic drug",
+        "sympathomimetic drug",
+        "anticholinergic drug",
+        "parasympathomimetic drug"
+      ],
+      "answer": 1,
+      "explanation": "The review states that sympathomimetic drugs bind to adrenergic receptors and stimulate target organs just as sympathetic activity would, and sympathetic activation dilates the airways.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Review Questions",
+      "topic": "Drugs that Affect the Autonomic System",
+      "topic_n": 4
+    }
+  ]
+}

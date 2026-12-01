@@ -1,0 +1,284 @@
+{
+ "questions": [
+  {
+   "question": "Which of the following is part of the axial skeleton?",
+   "choices": [
+    "shoulder bones",
+    "thigh bone",
+    "foot bones",
+    "vertebral column"
+   ],
+   "answer": 3,
+   "explanation": "The axial skeleton consists of the skull, vertebral column, and thoracic cage, while the shoulder, thigh, and foot bones belong to the appendicular skeleton.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Review Questions",
+   "topic": "Divisions of the Skeletal System",
+   "topic_n": 1
+  },
+  {
+   "question": "Which of the following is a function of the axial skeleton?",
+   "choices": [
+    "allows for movement of the wrist and hand",
+    "protects nerves and blood vessels at the elbow",
+    "supports trunk of body",
+    "allows for movements of the ankle and foot"
+   ],
+   "answer": 2,
+   "explanation": "The axial skeleton forms a vertical axis that includes the head, neck, back, and chest, so it supports the trunk of the body.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Review Questions",
+   "topic": "Divisions of the Skeletal System",
+   "topic_n": 1
+  },
+  {
+   "question": "The axial skeleton ________.",
+   "choices": [
+    "consists of 126 bones",
+    "forms the vertical axis of the body",
+    "includes all bones of the body trunk and limbs",
+    "includes only the bones of the lower limbs"
+   ],
+   "answer": 1,
+   "explanation": "The axial skeleton forms a vertical axis that includes the head, neck, back, and chest and has 80 bones; the 126-bone count describes the appendicular skeleton.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Review Questions",
+   "topic": "Divisions of the Skeletal System",
+   "topic_n": 1
+  },
+  {
+   "question": "Which of the following is a bone of the brain case?",
+   "choices": [
+    "parietal bone",
+    "zygomatic bone",
+    "maxillary bone",
+    "lacrimal bone"
+   ],
+   "answer": 0,
+   "explanation": "The brain case is formed by the paired parietal and temporal bones plus the unpaired frontal, occipital, sphenoid, and ethmoid bones, whereas the zygomatic, maxillary, and lacrimal bones are facial bones.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Review Questions",
+   "topic": "The Skull",
+   "topic_n": 2
+  },
+  {
+   "question": "The lambdoid suture joins the parietal bone to the ________.",
+   "choices": [
+    "frontal bone",
+    "occipital bone",
+    "other parietal bone",
+    "temporal bone"
+   ],
+   "answer": 1,
+   "explanation": "The lambdoid suture joins the parietal bones to the occipital bone.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Review Questions",
+   "topic": "The Skull",
+   "topic_n": 2
+  },
+  {
+   "question": "The middle cranial fossa ________.",
+   "choices": [
+    "is bounded anteriorly by the petrous ridge",
+    "is bounded posteriorly by the lesser wing of the sphenoid bone",
+    "is divided at the midline by a small area of the ethmoid bone",
+    "has the foramen rotundum, foramen ovale, and foramen spinosum"
+   ],
+   "answer": 3,
+   "explanation": "Openings through the skull in the floor of the middle cranial fossa include the foramen rotundum, foramen ovale, and foramen spinosum; the fossa extends from the lesser wing of the sphenoid bone to the petrous ridge and is divided at the midline by the sella turcica.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Review Questions",
+   "topic": "The Skull",
+   "topic_n": 2
+  },
+  {
+   "question": "The paranasal sinuses are ________.",
+   "choices": [
+    "air-filled spaces found within the frontal, maxilla, sphenoid, and ethmoid bones only",
+    "air-filled spaces found within all bones of the skull",
+    "not connected to the nasal cavity",
+    "divided at the midline by the nasal septum"
+   ],
+   "answer": 0,
+   "explanation": "The paranasal sinuses are air-filled spaces located within the frontal, maxillary, sphenoid, and ethmoid bones.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Review Questions",
+   "topic": "The Skull",
+   "topic_n": 2
+  },
+  {
+   "question": "Parts of the sphenoid bone include the ________.",
+   "choices": [
+    "sella turcica",
+    "squamous portion",
+    "glabella",
+    "zygomatic process"
+   ],
+   "answer": 0,
+   "explanation": "The sella turcica is part of the sphenoid bone and surrounds the shallow hypophyseal fossa at the midline of the middle cranial fossa.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Review Questions",
+   "topic": "The Skull",
+   "topic_n": 2
+  },
+  {
+   "question": "The bony openings of the skull include the ________.",
+   "choices": [
+    "carotid canal, which is located in the anterior cranial fossa",
+    "superior orbital fissure, which is located at the superior margin of the anterior orbit",
+    "mental foramen, which is located just below the orbit",
+    "hypoglossal canal, which is located in the posterior cranial fossa"
+   ],
+   "answer": 3,
+   "explanation": "The openings of the posterior cranial fossa include the foramen magnum, the internal acoustic meatus, the jugular foramina, and the hypoglossal canals.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Review Questions",
+   "topic": "The Skull",
+   "topic_n": 2
+  },
+  {
+   "question": "The cervical region of the vertebral column consists of ________.",
+   "choices": [
+    "seven vertebrae",
+    "12 vertebrae",
+    "five vertebrae",
+    "a single bone derived from the fusion of five vertebrae"
+   ],
+   "answer": 0,
+   "explanation": "The vertebrae are divided into the cervical region (C1–C7 vertebrae), the thoracic region (T1–T12 vertebrae), and the lumbar region (L1–L5 vertebrae).",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Review Questions",
+   "topic": "The Vertebral Column",
+   "topic_n": 3
+  },
+  {
+   "question": "The primary curvatures of the vertebral column ________.",
+   "choices": [
+    "include the lumbar curve",
+    "are remnants of the original fetal curvature",
+    "include the cervical curve",
+    "develop after the time of birth"
+   ],
+   "answer": 1,
+   "explanation": "The thoracic and sacrococcygeal curves are primary curves retained from the original fetal curvature, while the cervical and lumbar curves are secondary curves that develop after birth.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Review Questions",
+   "topic": "The Vertebral Column",
+   "topic_n": 3
+  },
+  {
+   "question": "A typical vertebra has ________.",
+   "choices": [
+    "a vertebral foramen that passes through the body",
+    "a superior articular process that projects downward to articulate with the superior portion of the next lower vertebra",
+    "lamina that spans between the transverse process and spinous process",
+    "a pair of laterally projecting spinous processes"
+   ],
+   "answer": 2,
+   "explanation": "The vertebral arch consists of the pedicles, which attach to the vertebral body, and the laminae, which span between the transverse process and the spinous process to form the roof of the arch.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Review Questions",
+   "topic": "The Vertebral Column",
+   "topic_n": 3
+  },
+  {
+   "question": "A typical lumbar vertebra has ________.",
+   "choices": [
+    "a short, rounded spinous process",
+    "a bifid spinous process",
+    "articulation sites for ribs",
+    "a transverse foramen"
+   ],
+   "answer": 0,
+   "explanation": "Lumbar vertebrae have a large, thick body and a short, blunt spinous process, while a bifid spinous process and transverse foramen are features of cervical vertebrae and rib articulation sites belong to thoracic vertebrae.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Review Questions",
+   "topic": "The Vertebral Column",
+   "topic_n": 3
+  },
+  {
+   "question": "Which is found only in the cervical region of the vertebral column?",
+   "choices": [
+    "nuchal ligament",
+    "ligamentum flavum",
+    "supraspinous ligament",
+    "anterior longitudinal ligament"
+   ],
+   "answer": 0,
+   "explanation": "In the neck, the supraspinous ligament expands to become the nuchal ligament, which is attached to the cervical spinous processes and superiorly to the base of the skull.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Review Questions",
+   "topic": "The Vertebral Column",
+   "topic_n": 3
+  },
+  {
+   "question": "The sternum ________.",
+   "choices": [
+    "consists of only two parts, the manubrium and xiphoid process",
+    "has the sternal angle located between the manubrium and body",
+    "receives direct attachments from the costal cartilages of all 12 pairs of ribs",
+    "articulates directly with the thoracic vertebrae"
+   ],
+   "answer": 1,
+   "explanation": "The sternum consists of the manubrium, body, and xiphoid process, and the manubrium and body are joined at the sternal angle.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Review Questions",
+   "topic": "The Thoracic Cage",
+   "topic_n": 4
+  },
+  {
+   "question": "The sternal angle is the ________.",
+   "choices": [
+    "junction between the body and xiphoid process",
+    "site for attachment of the clavicle",
+    "site for attachment of the floating ribs",
+    "junction between the manubrium and body"
+   ],
+   "answer": 3,
+   "explanation": "The manubrium and body of the sternum are joined at the sternal angle, which is also the site for attachment of the second ribs.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Review Questions",
+   "topic": "The Thoracic Cage",
+   "topic_n": 4
+  },
+  {
+   "question": "The tubercle of a rib ________.",
+   "choices": [
+    "is for articulation with the transverse process of a thoracic vertebra",
+    "is for articulation with the body of a thoracic vertebra",
+    "provides for passage of blood vessels and a nerve",
+    "is the area of greatest rib curvature"
+   ],
+   "answer": 0,
+   "explanation": "The rib tubercle articulates with the facet located on the vertebral transverse process, while the head of the rib articulates with the bodies of thoracic vertebrae.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Review Questions",
+   "topic": "The Thoracic Cage",
+   "topic_n": 4
+  },
+  {
+   "question": "True ribs are ________.",
+   "choices": [
+    "ribs 8–12",
+    "attached via their costal cartilage to the next higher rib",
+    "made entirely of bone, and thus do not have a costal cartilage",
+    "attached via their costal cartilage directly to the sternum"
+   ],
+   "answer": 3,
+   "explanation": "True ribs (1–7) attach directly to the sternum via their costal cartilage, while ribs 8–10 attach to the cartilage of the next higher rib.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Review Questions",
+   "topic": "The Thoracic Cage",
+   "topic_n": 4
+  },
+  {
+   "question": "Embryonic development of the axial skeleton involves ________.",
+   "choices": [
+    "intramembranous ossification, which forms the facial bones.",
+    "endochondral ossification, which forms the ribs and sternum",
+    "the notochord, which produces the cartilage models for the vertebrae",
+    "the formation of hyaline cartilage models, which give rise to the flat bones of the skull"
+   ],
+   "answer": 1,
+   "explanation": "The vertebrae, ribs, and sternum develop via endochondral ossification, in which mesenchyme produces hyaline cartilage models that are gradually converted into bone.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Review Questions",
+   "topic": "Embryonic Development of the Axial Skeleton",
+   "topic_n": 5
+  },
+  {
+   "question": "A fontanelle ________.",
+   "choices": [
+    "is the cartilage model for a vertebra that later is converted into bone",
+    "gives rise to the facial bones and vertebrae",
+    "is the rod-like structure that runs the length of the early embryo",
+    "is the area of fibrous connective tissue found at birth between the brain case bones"
+   ],
+   "answer": 3,
+   "explanation": "At the time of birth, the bones of the brain case are separated by fontanelles, wide areas of fibrous connective tissue that are reduced to sutures as the bones grow.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Review Questions",
+   "topic": "Embryonic Development of the Axial Skeleton",
+   "topic_n": 5
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+  "questions": [
+    {
+      "question": "Aside from the nervous system, which other organ system develops out of the ectoderm?",
+      "choices": [
+        "digestive",
+        "respiratory",
+        "integumentary",
+        "urinary"
+      ],
+      "answer": 2,
+      "explanation": "The chapter review states that the outer layer of the embryo, the ectoderm, gives rise to the skin (the integumentary system) and the nervous system.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 13 — Review Questions",
+      "topic": "The Embryologic Perspective",
+      "topic_n": 1
+    },
+    {
+      "question": "Which primary vesicle of the embryonic nervous system does not differentiate into more vesicles at the secondary stage?",
+      "choices": [
+        "prosencephalon",
+        "mesencephalon",
+        "diencephalon",
+        "rhombencephalon"
+      ],
+      "answer": 1,
+      "explanation": "The chapter review notes that two of the three primary vesicles differentiate further into the five secondary vesicles, while the mesencephalon remains a single vesicle.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 13 — Review Questions",
+      "topic": "The Embryologic Perspective",
+      "topic_n": 1
+    },
+    {
+      "question": "Which adult structure(s) arises from the diencephalon?",
+      "choices": [
+        "thalamus, hypothalamus, retina",
+        "midbrain, pons, medulla",
+        "pons and cerebellum",
+        "cerebrum"
+      ],
+      "answer": 0,
+      "explanation": "The chapter review states that the diencephalon is the only region that keeps its embryonic name, and it gives rise to adult structures including the thalamus, hypothalamus, and retina.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 13 — Review Questions",
+      "topic": "The Embryologic Perspective",
+      "topic_n": 1
+    },
+    {
+      "question": "Which non-nervous tissue develops from the neuroectoderm?",
+      "choices": [
+        "respiratory mucosa",
+        "vertebral bone",
+        "digestive lining",
+        "craniofacial bone"
+      ],
+      "answer": 3,
+      "explanation": "The chapter review states that the neural crest, which arises from the neuroectoderm at the edges of the neural groove, migrates to give rise to PNS structures as well as some non-nervous tissues such as craniofacial bone.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 13 — Review Questions",
+      "topic": "The Embryologic Perspective",
+      "topic_n": 1
+    },
+    {
+      "question": "Which structure is associated with the embryologic development of the peripheral nervous system?",
+      "choices": [
+        "neural crest",
+        "neuraxis",
+        "rhombencephalon",
+        "neural tube"
+      ],
+      "answer": 0,
+      "explanation": "The chapter review states that tissues at the edges of the neural groove, called the neural crest, migrate through the embryo to give rise to structures of the peripheral nervous system.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 13 — Review Questions",
+      "topic": "The Embryologic Perspective",
+      "topic_n": 1
+    },
+    {
+      "question": "Which lobe of the cerebral cortex is responsible for generating motor commands?",
+      "choices": [
+        "temporal",
+        "parietal",
+        "occipital",
+        "frontal"
+      ],
+      "answer": 3,
+      "explanation": "The chapter review states that the frontal lobe is responsible for motor functions, from planning movements through executing commands to be sent to the spinal cord and periphery.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 13 — Review Questions",
+      "topic": "The Central Nervous System",
+      "topic_n": 2
+    },
+    {
+      "question": "What region of the diencephalon coordinates homeostasis?",
+      "choices": [
+        "thalamus",
+        "epithalamus",
+        "hypothalamus",
+        "subthalamus"
+      ],
+      "answer": 2,
+      "explanation": "The chapter review states that the hypothalamus, as part of the diencephalon, coordinates homeostatic functions through the autonomic and endocrine systems.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 13 — Review Questions",
+      "topic": "The Central Nervous System",
+      "topic_n": 2
+    },
+    {
+      "question": "What level of the brain stem is the major input to the cerebellum?",
+      "choices": [
+        "midbrain",
+        "pons",
+        "medulla",
+        "spinal cord"
+      ],
+      "answer": 1,
+      "explanation": "The chapter review states that the cerebellum is connected to the brain stem primarily at the pons, where it receives a copy of the descending input from the cerebrum.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 13 — Review Questions",
+      "topic": "The Central Nervous System",
+      "topic_n": 2
+    },
+    {
+      "question": "What region of the spinal cord contains motor neurons that direct the movement of skeletal muscles?",
+      "choices": [
+        "anterior horn",
+        "posterior horn",
+        "lateral horn",
+        "alar plate"
+      ],
+      "answer": 0,
+      "explanation": "The anterior (ventral) horn of the spinal cord contains the motor neurons whose axons direct the movement of skeletal muscles.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 13 — Review Questions",
+      "topic": "The Central Nervous System",
+      "topic_n": 2
+    },
+    {
+      "question": "Brodmann’s areas map different regions of the ________ to particular functions.",
+      "choices": [
+        "cerebellum",
+        "cerebral cortex",
+        "basal forebrain",
+        "corpus callosum"
+      ],
+      "answer": 1,
+      "explanation": "Brodmann’s areas are a map of the cerebral cortex, dividing its regions according to the particular functions the chapter review assigns to the cortical lobes.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 13 — Review Questions",
+      "topic": "The Central Nervous System",
+      "topic_n": 2
+    },
+    {
+      "question": "What blood vessel enters the cranium to supply the brain with fresh, oxygenated blood?",
+      "choices": [
+        "common carotid artery",
+        "jugular vein",
+        "internal carotid artery",
+        "aorta"
+      ],
+      "answer": 2,
+      "explanation": "The chapter review states that the arterial blood to the brain comes from the internal carotid and vertebral arteries, and the internal carotid artery is the vessel that enters the cranium.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 13 — Review Questions",
+      "topic": "Circulation and the Central Nervous System",
+      "topic_n": 3
+    },
+    {
+      "question": "Which layer of the meninges surrounds and supports the sinuses that form the route through which blood drains from the CNS?",
+      "choices": [
+        "dura mater",
+        "arachnoid mater",
+        "subarachnoid",
+        "pia mater"
+      ],
+      "answer": 0,
+      "explanation": "The chapter review states that the dura mater is the tough outer covering of the CNS and that it surrounds the venous space known as the dural sinuses, through which blood drains from the CNS.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 13 — Review Questions",
+      "topic": "Circulation and the Central Nervous System",
+      "topic_n": 3
+    },
+    {
+      "question": "What type of glial cell is responsible for filtering blood to produce CSF at the choroid plexus?",
+      "choices": [
+        "ependymal cell",
+        "astrocyte",
+        "oligodendrocyte",
+        "Schwann cell"
+      ],
+      "answer": 0,
+      "explanation": "The chapter review states that CSF is produced by filtering blood at the choroid plexuses in the four ventricles, a function performed by ependymal cells.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 13 — Review Questions",
+      "topic": "Circulation and the Central Nervous System",
+      "topic_n": 3
+    },
+    {
+      "question": "Which portion of the ventricular system is found within the diencephalon?",
+      "choices": [
+        "lateral ventricles",
+        "third ventricle",
+        "cerebral aqueduct",
+        "fourth ventricle"
+      ],
+      "answer": 1,
+      "explanation": "The third ventricle is the portion of the ventricular system found within the diencephalon, while the lateral ventricles lie in the cerebrum, the cerebral aqueduct in the midbrain, and the fourth ventricle in the hindbrain region.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 13 — Review Questions",
+      "topic": "Circulation and the Central Nervous System",
+      "topic_n": 3
+    },
+    {
+      "question": "What condition causes a stroke?",
+      "choices": [
+        "inflammation of meninges",
+        "lumbar puncture",
+        "infection of cerebral spinal fluid",
+        "disruption of blood to the brain"
+      ],
+      "answer": 3,
+      "explanation": "A stroke is caused by a disruption of blood flow to the brain, which deprives central nervous tissue of the privileged blood supply described in the chapter review.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 13 — Review Questions",
+      "topic": "Circulation and the Central Nervous System",
+      "topic_n": 3
+    },
+    {
+      "question": "What type of ganglion contains neurons that control homeostatic mechanisms of the body?",
+      "choices": [
+        "sensory ganglion",
+        "dorsal root ganglion",
+        "autonomic ganglion",
+        "cranial nerve ganglion"
+      ],
+      "answer": 2,
+      "explanation": "The chapter review states that autonomic ganglia are associated with the organs controlled by the autonomic nervous system, which is responsible for homeostatic mechanisms of the body.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 13 — Review Questions",
+      "topic": "The Peripheral Nervous System",
+      "topic_n": 4
+    },
+    {
+      "question": "Which ganglion is responsible for cutaneous sensations of the face?",
+      "choices": [
+        "otic ganglion",
+        "vestibular ganglion",
+        "geniculate ganglion",
+        "trigeminal ganglion"
+      ],
+      "answer": 3,
+      "explanation": "Cutaneous sensations of the face are carried by the trigeminal nerve, and the sensory neurons responsible for them have their cell bodies in the trigeminal ganglion.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 13 — Review Questions",
+      "topic": "The Peripheral Nervous System",
+      "topic_n": 4
+    },
+    {
+      "question": "What is the name for a bundle of axons within a nerve?",
+      "choices": [
+        "fascicle",
+        "tract",
+        "nerve root",
+        "epineurium"
+      ],
+      "answer": 0,
+      "explanation": "Within a nerve, axons are grouped into bundles called fascicles, whereas a tract is a bundle of axons within the CNS and the epineurium is the nerve's outer covering.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 13 — Review Questions",
+      "topic": "The Peripheral Nervous System",
+      "topic_n": 4
+    },
+    {
+      "question": "Which cranial nerve does not control functions in the head and neck?",
+      "choices": [
+        "olfactory",
+        "trochlear",
+        "glossopharyngeal",
+        "vagus"
+      ],
+      "answer": 3,
+      "explanation": "The vagus nerve extends beyond the head and neck to control functions in the thoracic and abdominal cavities, unlike the olfactory, trochlear, and glossopharyngeal nerves.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 13 — Review Questions",
+      "topic": "The Peripheral Nervous System",
+      "topic_n": 4
+    },
+    {
+      "question": "Which of these structures is not under direct control of the peripheral nervous system?",
+      "choices": [
+        "trigeminal ganglion",
+        "gastric plexus",
+        "sympathetic chain ganglia",
+        "cervical plexus"
+      ],
+      "answer": 1,
+      "explanation": "The gastric plexus is part of the enteric nervous system, which functions without direct control by the peripheral nervous system, while the trigeminal ganglion, sympathetic chain ganglia, and cervical plexus are all PNS structures.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 13 — Review Questions",
+      "topic": "The Peripheral Nervous System",
+      "topic_n": 4
+    }
+  ]
+}

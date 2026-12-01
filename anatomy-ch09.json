@@ -1,0 +1,466 @@
+{
+  "questions": [
+    {
+      "question": "The joint between adjacent vertebrae that includes an invertebral disc is classified as which type of joint?",
+      "choices": [
+        "diarthrosis",
+        "multiaxial",
+        "amphiarthrosis",
+        "synarthrosis"
+      ],
+      "answer": 2,
+      "explanation": "The chapter review states that the cartilaginous joints in which vertebrae are united by intervertebral discs provide for small movements between the adjacent vertebrae and are also an amphiarthrosis type of joint.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Classification of Joints",
+      "topic_n": 1
+    },
+    {
+      "question": "Which of these joints is classified as a synarthrosis?",
+      "choices": [
+        "the pubic symphysis",
+        "the manubriosternal joint",
+        "an invertebral disc",
+        "the shoulder joint"
+      ],
+      "answer": 1,
+      "explanation": "The chapter review lists the cartilaginous manubriosternal joint as an example of a synarthrosis, a joint that is essentially immobile.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Classification of Joints",
+      "topic_n": 1
+    },
+    {
+      "question": "Which of these joints is classified as a biaxial diarthrosis?",
+      "choices": [
+        "the metacarpophalangeal joint",
+        "the hip joint",
+        "the elbow joint",
+        "the pubic symphysis"
+      ],
+      "answer": 0,
+      "explanation": "The chapter review states that joints that allow for movements in two planes are biaxial joints, such as the metacarpophalangeal joints of the fingers.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Classification of Joints",
+      "topic_n": 1
+    },
+    {
+      "question": "Synovial joints ________.",
+      "choices": [
+        "may be functionally classified as a synarthrosis",
+        "are joints where the bones are connected to each other by hyaline cartilage",
+        "may be functionally classified as an amphiarthrosis",
+        "are joints where the bones articulate with each other within a fluid-filled joint cavity"
+      ],
+      "answer": 3,
+      "explanation": "The chapter review explains that at a synovial joint, the articulating bone surfaces are not directly united to each other, but come together within a fluid-filled joint cavity.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Classification of Joints",
+      "topic_n": 1
+    },
+    {
+      "question": "Which type of fibrous joint connects the tibia and fibula?",
+      "choices": [
+        "syndesmosis",
+        "symphysis",
+        "suture",
+        "gomphosis"
+      ],
+      "answer": 0,
+      "explanation": "The chapter review states that syndesmoses are found between the bones of the forearm (radius and ulna) and the leg (tibia and fibula).",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Fibrous Joints",
+      "topic_n": 2
+    },
+    {
+      "question": "An example of a wide fibrous joint is ________.",
+      "choices": [
+        "the interosseous membrane of the forearm",
+        "a gomphosis",
+        "a suture joint",
+        "a synostosis"
+      ],
+      "answer": 0,
+      "explanation": "The chapter review describes a syndesmosis in which the gap between the bones may be wide and filled with a fibrous interosseous membrane, such as the interosseous membrane of the forearm.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Fibrous Joints",
+      "topic_n": 2
+    },
+    {
+      "question": "A gomphosis ________.",
+      "choices": [
+        "is formed by an interosseous membrane",
+        "connects the tibia and fibula bones of the leg",
+        "contains a joint cavity",
+        "anchors a tooth to the jaw"
+      ],
+      "answer": 3,
+      "explanation": "The chapter review states that at a gomphosis, the root of a tooth is anchored across a narrow gap by periodontal ligaments to the walls of its socket in the bony jaw.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Fibrous Joints",
+      "topic_n": 2
+    },
+    {
+      "question": "A syndesmosis is ________.",
+      "choices": [
+        "a narrow fibrous joint",
+        "the type of joint that unites bones of the skull",
+        "a fibrous joint that unites parallel bones",
+        "the type of joint that anchors the teeth in the jaws"
+      ],
+      "answer": 2,
+      "explanation": "The chapter review defines a syndesmosis as the type of fibrous joint found between parallel bones.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Fibrous Joints",
+      "topic_n": 2
+    },
+    {
+      "question": "A cartilaginous joint ________.",
+      "choices": [
+        "has a joint cavity",
+        "is called a symphysis when the bones are united by fibrocartilage",
+        "anchors the teeth to the jaws",
+        "is formed by a wide sheet of fibrous connective tissue"
+      ],
+      "answer": 1,
+      "explanation": "The chapter review states that a symphysis is where the bones are joined by fibrocartilage, and a symphysis is one of the two types of cartilaginous joints.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Cartilaginous Joints",
+      "topic_n": 3
+    },
+    {
+      "question": "A synchondrosis is ________.",
+      "choices": [
+        "found at the pubic symphysis",
+        "where bones are connected together with fibrocartilage",
+        "a type of fibrous joint",
+        "found at the first sternocostal joint of the thoracic cage"
+      ],
+      "answer": 3,
+      "explanation": "The chapter review states that permanent synchondroses that do not ossify are found at the first sternocostal joint, where the adjacent bones are united by hyaline cartilage.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Cartilaginous Joints",
+      "topic_n": 3
+    },
+    {
+      "question": "Which of the following are joined by a symphysis?",
+      "choices": [
+        "adjacent vertebrae",
+        "the first rib and the sternum",
+        "the end and shaft of a long bone",
+        "the radius and ulna bones"
+      ],
+      "answer": 0,
+      "explanation": "The chapter review identifies the intervertebral symphysis, in which the bodies of adjacent vertebrae are united by an intervertebral disc, as a wide symphysis.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Cartilaginous Joints",
+      "topic_n": 3
+    },
+    {
+      "question": "The epiphyseal plate of a growing long bone in a child is classified as a ________.",
+      "choices": [
+        "synchondrosis",
+        "synostosis",
+        "symphysis",
+        "syndesmosis"
+      ],
+      "answer": 0,
+      "explanation": "The chapter review states that a temporary synchondrosis is formed by the epiphyseal plate of a growing long bone, which is lost when the plate ossifies as the bone reaches maturity.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Cartilaginous Joints",
+      "topic_n": 3
+    },
+    {
+      "question": "Which type of joint provides the greatest range of motion?",
+      "choices": [
+        "ball-and-socket",
+        "hinge",
+        "condyloid",
+        "plane"
+      ],
+      "answer": 0,
+      "explanation": "The chapter review states that ball-and-socket joints have the greatest range of motion of all synovial joints.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Synovial Joints",
+      "topic_n": 4
+    },
+    {
+      "question": "Which type of joint allows for only uniaxial movement?",
+      "choices": [
+        "saddle joint",
+        "hinge joint",
+        "condyloid joint",
+        "ball-and-socket joint"
+      ],
+      "answer": 1,
+      "explanation": "The chapter review classifies pivot and hinge joints as uniaxial joints, with hinge joints allowing only bending and straightening movements.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Synovial Joints",
+      "topic_n": 4
+    },
+    {
+      "question": "Which of the following is a type of synovial joint?",
+      "choices": [
+        "a synostosis",
+        "a suture",
+        "a plane joint",
+        "a synchondrosis"
+      ],
+      "answer": 2,
+      "explanation": "The chapter review lists plane joints among the six types of synovial joints, whereas sutures, synchondroses, and synostoses are fibrous or cartilaginous joints, not synovial joints.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Synovial Joints",
+      "topic_n": 4
+    },
+    {
+      "question": "A bursa ________.",
+      "choices": [
+        "surrounds a tendon at the point where the tendon crosses a joint",
+        "secretes the lubricating fluid for a synovial joint",
+        "prevents friction between skin and bone, or a muscle tendon and bone",
+        "is the strong band of connective tissue that holds bones together at a synovial joint"
+      ],
+      "answer": 2,
+      "explanation": "The chapter review states that subcutaneous bursae prevent friction between the skin and an underlying bone, and subtendinous bursae prevent friction between bone and a muscle tendon.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Synovial Joints",
+      "topic_n": 4
+    },
+    {
+      "question": "At synovial joints, ________.",
+      "choices": [
+        "the articulating ends of the bones are directly connected by fibrous connective tissue",
+        "the ends of the bones are enclosed within a space called a subcutaneous bursa",
+        "intrinsic ligaments are located entirely inside of the articular capsule",
+        "the joint cavity is filled with a thick, lubricating fluid"
+      ],
+      "answer": 3,
+      "explanation": "The chapter review explains that synovial joints are characterized by the presence of a joint cavity inside of which the bones articulate with each other, with lubricating synovial fluid reducing friction between the bones.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Synovial Joints",
+      "topic_n": 4
+    },
+    {
+      "question": "At a synovial joint, the synovial membrane ________.",
+      "choices": [
+        "forms the fibrous connective walls of the joint cavity",
+        "is the layer of cartilage that covers the articulating surfaces of the bones",
+        "forms the intracapsular ligaments",
+        "secretes the lubricating synovial fluid"
+      ],
+      "answer": 3,
+      "explanation": "The chapter review states that friction between the bones at a synovial joint is reduced by a lubricating synovial fluid, which is secreted by the synovial membrane.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Synovial Joints",
+      "topic_n": 4
+    },
+    {
+      "question": "Condyloid joints ________.",
+      "choices": [
+        "are a type of ball-and-socket joint",
+        "include the radiocarpal joint",
+        "are a uniaxial diarthrosis joint",
+        "are found at the proximal radioulnar joint"
+      ],
+      "answer": 1,
+      "explanation": "The chapter review states that condyloid joints are found at the base of the fingers (metacarpophalangeal joints) and at the wrist (radiocarpal joint).",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Synovial Joints",
+      "topic_n": 4
+    },
+    {
+      "question": "A meniscus is ________.",
+      "choices": [
+        "a fibrocartilage pad that provides padding between bones",
+        "a fluid-filled space that prevents friction between a muscle tendon and underlying bone",
+        "the articular cartilage that covers the ends of a bone at a synovial joint",
+        "the lubricating fluid within a synovial joint"
+      ],
+      "answer": 0,
+      "explanation": "The chapter review states that some synovial joints have an articular disc (meniscus), which can provide padding between the bones.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Synovial Joints",
+      "topic_n": 4
+    },
+    {
+      "question": "The joints between the articular processes of adjacent vertebrae can contribute to which movement?",
+      "choices": [
+        "lateral flexion",
+        "circumduction",
+        "dorsiflexion",
+        "abduction"
+      ],
+      "answer": 0,
+      "explanation": "The chapter review states that plane joints, such as those between the articular processes of adjacent vertebrae, allow for flexion, extension, and lateral flexion movements of the vertebral column.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Types of Body Movements",
+      "topic_n": 5
+    },
+    {
+      "question": "Which motion moves the bottom of the foot away from the midline of the body?",
+      "choices": [
+        "elevation",
+        "dorsiflexion",
+        "eversion",
+        "plantar flexion"
+      ],
+      "answer": 2,
+      "explanation": "The chapter discusses inversion and eversion of the foot, with eversion being the motion that moves the bottom of the foot away from the midline of the body.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Types of Body Movements",
+      "topic_n": 5
+    },
+    {
+      "question": "Movement of a body region in a circular movement at a condyloid joint is what type of motion?",
+      "choices": [
+        "rotation",
+        "elevation",
+        "abduction",
+        "circumduction"
+      ],
+      "answer": 3,
+      "explanation": "The chapter review states that the sequential combination of flexion, adduction, extension, and abduction produces circumduction, the circular movement of a body region.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Types of Body Movements",
+      "topic_n": 5
+    },
+    {
+      "question": "Supination is the motion that moves the ________.",
+      "choices": [
+        "hand from the palm backward position to the palm forward position",
+        "foot so that the bottom of the foot faces the midline of the body",
+        "hand from the palm forward position to the palm backward position",
+        "scapula in an upward direction"
+      ],
+      "answer": 0,
+      "explanation": "The chapter review explains that the proximal radioulnar articulation allows for rotation of the radius during pronation and supination of the forearm, and supination moves the hand from the palm backward position to the palm forward position.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Types of Body Movements",
+      "topic_n": 5
+    },
+    {
+      "question": "Movement at the shoulder joint that moves the upper limb laterally away from the body is called ________.",
+      "choices": [
+        "elevation",
+        "eversion",
+        "abduction",
+        "lateral rotation"
+      ],
+      "answer": 2,
+      "explanation": "The chapter review describes abduction among the movements available at synovial joints, and abduction is the motion that moves a limb laterally away from the body.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Types of Body Movements",
+      "topic_n": 5
+    },
+    {
+      "question": "The primary support for the glenohumeral joint is provided by the ________.",
+      "choices": [
+        "coracohumeral ligament",
+        "glenoid labrum",
+        "rotator cuff muscles",
+        "subacromial bursa"
+      ],
+      "answer": 2,
+      "explanation": "The chapter review states that intrinsic ligaments provide some support for the shoulder joint, but the primary support comes from muscles crossing the joint whose tendons form the rotator cuff.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Anatomy of Selected Synovial Joints",
+      "topic_n": 6
+    },
+    {
+      "question": "The proximal radioulnar joint ________.",
+      "choices": [
+        "is supported by the annular ligament",
+        "contains an articular disc that strongly unites the bones",
+        "is supported by the ulnar collateral ligament",
+        "is a hinge joint that allows for flexion/extension of the forearm"
+      ],
+      "answer": 0,
+      "explanation": "The chapter review states that the annular ligament surrounds the head of the radius to hold it in place at the proximal radioulnar joint.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Anatomy of Selected Synovial Joints",
+      "topic_n": 6
+    },
+    {
+      "question": "Which statement is true concerning the knee joint?",
+      "choices": [
+        "The lateral meniscus is an intrinsic ligament located on the lateral side of the knee joint.",
+        "Hyperextension is resisted by the posterior cruciate ligament.",
+        "The anterior cruciate ligament supports the knee when it is flexed and weight bearing.",
+        "The medial meniscus is attached to the tibial collateral ligament."
+      ],
+      "answer": 3,
+      "explanation": "The chapter states that the tibial collateral ligament is firmly attached on its deep side to the articular capsule and to the medial meniscus.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Anatomy of Selected Synovial Joints",
+      "topic_n": 6
+    },
+    {
+      "question": "The ankle joint ________.",
+      "choices": [
+        "is also called the subtalar joint",
+        "allows for gliding movements that produce inversion/eversion of the foot",
+        "is a uniaxial hinge joint",
+        "is supported by the tibial collateral ligament on the lateral side"
+      ],
+      "answer": 2,
+      "explanation": "The chapter review states that the talocrural joint forms the ankle and is a uniaxial hinge joint that allows only dorsiflexion and plantar flexion of the foot.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Anatomy of Selected Synovial Joints",
+      "topic_n": 6
+    },
+    {
+      "question": "Which region of the vertebral column has the greatest range of motion for axial rotation?",
+      "choices": [
+        "sacral",
+        "cervical",
+        "lumbar",
+        "thoracic"
+      ],
+      "answer": 1,
+      "explanation": "The chapter states that the cervical and lumbar regions have the greatest ranges of motion, with the cervical vertebrae providing extensive rotation, while the orientation of the lumbar articular processes largely prohibits rotation.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Anatomy of Selected Synovial Joints",
+      "topic_n": 6
+    },
+    {
+      "question": "Intramembranous ossification ________.",
+      "choices": [
+        "gives rise to the bones of the limbs",
+        "produces the bones of the top and sides of the skull",
+        "produces the bones of the face and base of the skull",
+        "involves the conversion of a hyaline cartilage model into bone"
+      ],
+      "answer": 1,
+      "explanation": "The chapter review states that in the skull, the bones develop either directly from mesenchyme through the process of intramembranous ossification or indirectly through endochondral ossification, with intramembranous ossification producing the flat bones of the top and sides of the skull.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Development of Joints",
+      "topic_n": 7
+    },
+    {
+      "question": "Synovial joints ________.",
+      "choices": [
+        "are derived from fontanelles",
+        "are produced by intramembranous ossification",
+        "develop at an interzone site",
+        "are produced by endochondral ossification"
+      ],
+      "answer": 2,
+      "explanation": "The chapter review states that in the limbs, a joint interzone develops between the areas of cartilage, and mesenchyme at the interzone gives rise to the articular capsule and the space that becomes the joint cavity of the future synovial joint.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Development of Joints",
+      "topic_n": 7
+    },
+    {
+      "question": "Endochondral ossification is ________.",
+      "choices": [
+        "the process that replaces hyaline cartilage with bone tissue",
+        "the process by which mesenchyme differentiates directly into bone tissue",
+        "completed before birth",
+        "the process that gives rise to the joint interzone and future joint cavity"
+      ],
+      "answer": 0,
+      "explanation": "The chapter review states that endochondral ossification initially forms a hyaline cartilage model of the future bone, which is later converted into bone.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
+      "topic": "Development of Joints",
+      "topic_n": 7
+    }
+  ]
+}

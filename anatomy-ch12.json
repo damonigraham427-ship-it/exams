@@ -1,0 +1,354 @@
+{
+  "questions": [
+    {
+      "question": "Which of the following cavities contains a component of the central nervous system?",
+      "choices": [
+        "abdominal",
+        "pelvic",
+        "cranial",
+        "thoracic"
+      ],
+      "answer": 2,
+      "explanation": "The central nervous system consists of the brain and spinal cord, and the brain is housed within the cranial cavity.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 12 — Review Questions",
+      "topic": "Basic Structure and Function of the Nervous System",
+      "topic_n": 1
+    },
+    {
+      "question": "Which structure predominates in the white matter of the brain?",
+      "choices": [
+        "myelinated axons",
+        "neuronal cell bodies",
+        "ganglia of the parasympathetic nerves",
+        "bundles of dendrites from the enteric nervous system"
+      ],
+      "answer": 0,
+      "explanation": "White matter is where tracts are found, and tracts are bundles of myelinated axons, whereas neuronal cell bodies predominate in gray matter.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 12 — Review Questions",
+      "topic": "Basic Structure and Function of the Nervous System",
+      "topic_n": 1
+    },
+    {
+      "question": "Which part of a neuron transmits an electrical signal to a target cell?",
+      "choices": [
+        "dendrites",
+        "soma",
+        "cell body",
+        "axon"
+      ],
+      "answer": 3,
+      "explanation": "Signals are received at the dendrites, are passed along the cell body, and propagate along the axon towards the target cell.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 12 — Review Questions",
+      "topic": "Basic Structure and Function of the Nervous System",
+      "topic_n": 1
+    },
+    {
+      "question": "Which term describes a bundle of axons in the peripheral nervous system?",
+      "choices": [
+        "nucleus",
+        "ganglion",
+        "tract",
+        "nerve"
+      ],
+      "answer": 3,
+      "explanation": "A bundle of axons is referred to as a tract in the CNS and as a nerve in the PNS.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 12 — Review Questions",
+      "topic": "Basic Structure and Function of the Nervous System",
+      "topic_n": 1
+    },
+    {
+      "question": "Which functional division of the nervous system would be responsible for the physiological changes seen during exercise (e.g., increased heart rate and sweating)?",
+      "choices": [
+        "somatic",
+        "autonomic",
+        "enteric",
+        "central"
+      ],
+      "answer": 1,
+      "explanation": "The autonomic nervous system is responsible for functions that affect cardiac or smooth muscle tissue or that cause glands to produce their secretions, such as raising heart rate and sweating.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 12 — Review Questions",
+      "topic": "Basic Structure and Function of the Nervous System",
+      "topic_n": 1
+    },
+    {
+      "question": "What type of glial cell provides myelin for the axons in a tract?",
+      "choices": [
+        "oligodendrocyte",
+        "astrocyte",
+        "Schwann cell",
+        "satellite cell"
+      ],
+      "answer": 0,
+      "explanation": "Oligodendrocytes are the myelinating glia in the CNS, and a tract is a bundle of axons within the CNS (Schwann cells myelinate peripheral axons).",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 12 — Review Questions",
+      "topic": "Nervous Tissue",
+      "topic_n": 2
+    },
+    {
+      "question": "Which part of a neuron contains the nucleus?",
+      "choices": [
+        "dendrite",
+        "soma",
+        "axon",
+        "synaptic end bulb"
+      ],
+      "answer": 1,
+      "explanation": "The nucleus is located in the neuron's cell body, which is called the soma.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 12 — Review Questions",
+      "topic": "Nervous Tissue",
+      "topic_n": 2
+    },
+    {
+      "question": "Which of the following substances is least able to cross the blood-brain barrier?",
+      "choices": [
+        "water",
+        "sodium ions",
+        "glucose",
+        "white blood cells"
+      ],
+      "answer": 3,
+      "explanation": "The blood-brain barrier, regulated by astrocytes, allows small substances such as water, sodium ions, and glucose to pass but keeps out cells such as white blood cells.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 12 — Review Questions",
+      "topic": "Nervous Tissue",
+      "topic_n": 2
+    },
+    {
+      "question": "What type of glial cell is the resident macrophage behind the blood-brain barrier?",
+      "choices": [
+        "microglia",
+        "astrocyte",
+        "Schwann cell",
+        "satellite cell"
+      ],
+      "answer": 0,
+      "explanation": "Microglia act as phagocytes and play a role in immune surveillance in the CNS, serving as its resident macrophages.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 12 — Review Questions",
+      "topic": "Nervous Tissue",
+      "topic_n": 2
+    },
+    {
+      "question": "What two types of macromolecules are the main components of myelin?",
+      "choices": [
+        "carbohydrates and lipids",
+        "proteins and nucleic acids",
+        "lipids and proteins",
+        "carbohydrates and nucleic acids"
+      ],
+      "answer": 2,
+      "explanation": "Myelin is the lipid-rich insulating substance around axons, and the sheath is composed mainly of lipids and proteins.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 12 — Review Questions",
+      "topic": "Nervous Tissue",
+      "topic_n": 2
+    },
+    {
+      "question": "If a thermoreceptor is sensitive to temperature sensations, what would a chemoreceptor be sensitive to?",
+      "choices": [
+        "light",
+        "sound",
+        "molecules",
+        "vibration"
+      ],
+      "answer": 2,
+      "explanation": "Receptors are classified by the stimulus they detect, so a chemoreceptor responds to chemical stimuli, meaning molecules.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 12 — Review Questions",
+      "topic": "The Function of Nervous Tissue",
+      "topic_n": 3
+    },
+    {
+      "question": "Which of these locations is where the greatest level of integration is taking place in the example of testing the temperature of the shower?",
+      "choices": [
+        "skeletal muscle",
+        "spinal cord",
+        "thalamus",
+        "cerebral cortex"
+      ],
+      "answer": 3,
+      "explanation": "In the shower example, the signal passes through the thalamus to the cerebral cortex, where conscious perception is made and the information is integrated with other cognitive processes and sensory information.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 12 — Review Questions",
+      "topic": "The Function of Nervous Tissue",
+      "topic_n": 3
+    },
+    {
+      "question": "How long does all the signaling through the sensory pathway, within the central nervous system, and through the motor command pathway take?",
+      "choices": [
+        "1 to 2 minutes",
+        "1 to 2 seconds",
+        "fraction of a second",
+        "varies with graded potential"
+      ],
+      "answer": 2,
+      "explanation": "The chapter's walkthrough of the sensory pathway, central processing, and motor command shows that the whole sequence takes only a fraction of a second.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 12 — Review Questions",
+      "topic": "The Function of Nervous Tissue",
+      "topic_n": 3
+    },
+    {
+      "question": "What is the target of an upper motor neuron?",
+      "choices": [
+        "cerebral cortex",
+        "lower motor neuron",
+        "skeletal muscle",
+        "thalamus"
+      ],
+      "answer": 1,
+      "explanation": "The upper motor neuron has its cell body in the cerebral cortex and synapses on a cell in the gray matter of the spinal cord, which is the lower motor neuron.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 12 — Review Questions",
+      "topic": "The Function of Nervous Tissue",
+      "topic_n": 3
+    },
+    {
+      "question": "What ion enters a neuron causing depolarization of the cell membrane?",
+      "choices": [
+        "sodium",
+        "chloride",
+        "potassium",
+        "phosphate"
+      ],
+      "answer": 0,
+      "explanation": "A stimulus starts depolarization of the membrane, and the influx of sodium ions (Na+) makes the membrane potential more positive.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 12 — Review Questions",
+      "topic": "The Action Potential",
+      "topic_n": 4
+    },
+    {
+      "question": "Voltage-gated Na+ channels open upon reaching what state?",
+      "choices": [
+        "resting potential",
+        "threshold",
+        "repolarization",
+        "overshoot"
+      ],
+      "answer": 1,
+      "explanation": "When depolarization reaches threshold, voltage-gated Na+ channels open and drive the rapid rising phase of the action potential.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 12 — Review Questions",
+      "topic": "The Action Potential",
+      "topic_n": 4
+    },
+    {
+      "question": "What does a ligand-gated channel require in order to open?",
+      "choices": [
+        "increase in concentration of Na+ ions",
+        "binding of a neurotransmitter",
+        "increase in concentration of K+ ions",
+        "depolarization of the membrane"
+      ],
+      "answer": 1,
+      "explanation": "A ligand-gated channel opens when a chemical ligand, such as a neurotransmitter, binds to it.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 12 — Review Questions",
+      "topic": "The Action Potential",
+      "topic_n": 4
+    },
+    {
+      "question": "What does a mechanically gated channel respond to?",
+      "choices": [
+        "physical stimulus",
+        "chemical stimulus",
+        "increase in resistance",
+        "decrease in resistance"
+      ],
+      "answer": 0,
+      "explanation": "Mechanically gated channels open in response to a physical stimulus, such as pressure or stretch acting on the membrane.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 12 — Review Questions",
+      "topic": "The Action Potential",
+      "topic_n": 4
+    },
+    {
+      "question": "Which of the following voltages would most likely be measured during the relative refractory period?",
+      "choices": [
+        "+30 mV",
+        "0 mV",
+        "-45 mV",
+        "-80 mv"
+      ],
+      "answer": 3,
+      "explanation": "The relative refractory period falls in the hyperpolarizing overshoot after an action potential, when the membrane is more negative than its resting potential (about -80 mV) because K+ is leaving the cell, so a stronger stimulus is required.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 12 — Review Questions",
+      "topic": "The Action Potential",
+      "topic_n": 4
+    },
+    {
+      "question": "Which of the following is probably going to propagate an action potential fastest?",
+      "choices": [
+        "a thin, unmyelinated axon",
+        "a thin, myelinated axon",
+        "a thick, unmyelinated axon",
+        "a thick, myelinated axon"
+      ],
+      "answer": 3,
+      "explanation": "Saltatory conduction in myelinated axons is faster than continuous conduction, and a wider axon offers less resistance to ions diffusing within the cell, so a thick, myelinated axon propagates fastest.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 12 — Review Questions",
+      "topic": "The Action Potential",
+      "topic_n": 4
+    },
+    {
+      "question": "How much of a change in the membrane potential is necessary for the summation of postsynaptic potentials to result in an action potential being generated?",
+      "choices": [
+        "+30 mV",
+        "+15 mV",
+        "+10 mV",
+        "-15 mV"
+      ],
+      "answer": 1,
+      "explanation": "Summation of postsynaptic potentials must depolarize the membrane from its resting potential of about -70 mV to the threshold of about -55 mV, a change of +15 mV.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 12 — Review Questions",
+      "topic": "Communication Between Neurons",
+      "topic_n": 5
+    },
+    {
+      "question": "A channel opens on a postsynaptic membrane that causes a negative ion to enter the cell. What type of graded potential is this?",
+      "choices": [
+        "depolarizing",
+        "repolarizing",
+        "hyperpolarizing",
+        "non-polarizing"
+      ],
+      "answer": 2,
+      "explanation": "Graded potentials can be depolarizing or hyperpolarizing, and a negative ion entering the cell makes the membrane potential more negative, which is a hyperpolarizing potential.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 12 — Review Questions",
+      "topic": "Communication Between Neurons",
+      "topic_n": 5
+    },
+    {
+      "question": "What neurotransmitter is released at the neuromuscular junction?",
+      "choices": [
+        "norepinephrine",
+        "serotonin",
+        "dopamine",
+        "acetylcholine"
+      ],
+      "answer": 3,
+      "explanation": "The cholinergic system is found at the neuromuscular junction, and its neurotransmitter is acetylcholine.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 12 — Review Questions",
+      "topic": "Communication Between Neurons",
+      "topic_n": 5
+    },
+    {
+      "question": "What type of receptor requires an effector protein to initiate a signal?",
+      "choices": [
+        "biogenic amine",
+        "ionotropic receptor",
+        "cholinergic system",
+        "metabotropic receptor"
+      ],
+      "answer": 3,
+      "explanation": "A metabotropic receptor initiates a signal indirectly through an effector protein (a G protein), rather than itself forming an ion channel as an ionotropic receptor does.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 12 — Review Questions",
+      "topic": "Communication Between Neurons",
+      "topic_n": 5
+    },
+    {
+      "question": "Which of the following neurotransmitters is associated with inhibition exclusively?",
+      "choices": [
+        "GABA",
+        "acetylcholine",
+        "glutamate",
+        "norepinephrine"
+      ],
+      "answer": 0,
+      "explanation": "GABA (gamma-aminobutyric acid) is an amino acid neurotransmitter that is exclusively inhibitory, whereas glutamate is excitatory and acetylcholine and norepinephrine may be excitatory or inhibitory depending on the receptor.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 12 — Review Questions",
+      "topic": "Communication Between Neurons",
+      "topic_n": 5
+    }
+  ]
+}

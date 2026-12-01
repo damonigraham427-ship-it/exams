@@ -1,0 +1,494 @@
+{
+  "questions": [
+    {
+      "question": "Which of the following is not a type of tissue?",
+      "choices": [
+        "muscle",
+        "nervous",
+        "embryonic",
+        "epithelial"
+      ],
+      "answer": 2,
+      "explanation": "The chapter classifies all cells of the body into four tissue types—epithelial, connective, muscle, and nervous—so embryonic is not a tissue type.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Review Questions",
+      "topic": "Types of Tissues",
+      "topic_n": 1
+    },
+    {
+      "question": "The process by which a less specialized cell matures into a more specialized cell is called ________.",
+      "choices": [
+        "differentiation",
+        "maturation",
+        "modification",
+        "specialization"
+      ],
+      "answer": 0,
+      "explanation": "Differentiation is the process by which a less specialized cell matures into a more specialized cell.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Review Questions",
+      "topic": "Types of Tissues",
+      "topic_n": 1
+    },
+    {
+      "question": "Differentiated cells in a developing embryo derive from ________.",
+      "choices": [
+        "endothelium, mesothelium, and epithelium",
+        "ectoderm, mesoderm, and endoderm",
+        "connective tissue, epithelial tissue, and muscle tissue",
+        "epidermis, mesoderm, and endothelium"
+      ],
+      "answer": 1,
+      "explanation": "All cells and tissues in the body derive from the three germ layers in the embryo: the ectoderm, mesoderm, and endoderm.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Review Questions",
+      "topic": "Types of Tissues",
+      "topic_n": 1
+    },
+    {
+      "question": "Which of the following lines the body cavities exposed to the external environment?",
+      "choices": [
+        "mesothelium",
+        "lamina propria",
+        "mesenteries",
+        "mucosa"
+      ],
+      "answer": 3,
+      "explanation": "The mucosa (mucous membrane) is the epithelial membrane that lines body cavities exposed to the external environment.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Review Questions",
+      "topic": "Types of Tissues",
+      "topic_n": 1
+    },
+    {
+      "question": "In observing epithelial cells under a microscope, the cells are arranged in a single layer and look tall and narrow, and the nucleus is located close to the basal side of the cell. The specimen is what type of epithelial tissue?",
+      "choices": [
+        "columnar",
+        "stratified",
+        "squamous",
+        "transitional"
+      ],
+      "answer": 0,
+      "explanation": "Epithelial tissues are characterized by their cellular shapes and arrangements, and tall, narrow cells arranged in a single layer are columnar epithelium.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Review Questions",
+      "topic": "Epithelial Tissue",
+      "topic_n": 2
+    },
+    {
+      "question": "Which of the following is the epithelial tissue that lines the interior of blood vessels?",
+      "choices": [
+        "columnar",
+        "pseudostratified",
+        "simple squamous",
+        "transitional"
+      ],
+      "answer": 2,
+      "explanation": "The interior of blood vessels is lined by endothelium, a simple squamous epithelium made of a single layer of flat cells.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Review Questions",
+      "topic": "Epithelial Tissue",
+      "topic_n": 2
+    },
+    {
+      "question": "Which type of epithelial tissue specializes in moving particles across its surface?",
+      "choices": [
+        "transitional",
+        "stratified columnar",
+        "pseudostratified ciliated columnar",
+        "stratified squamous"
+      ],
+      "answer": 2,
+      "explanation": "Pseudostratified ciliated columnar epithelium bears cilia on its surface that move particles across the surface.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Review Questions",
+      "topic": "Epithelial Tissue",
+      "topic_n": 2
+    },
+    {
+      "question": "The ________ exocrine gland stores its secretion until the glandular cell ruptures, whereas the ________ gland releases its apical region and reforms.",
+      "choices": [
+        "holocrine; apocrine",
+        "eccrine; endocrine",
+        "apocrine; holocrine",
+        "eccrine; apocrine"
+      ],
+      "answer": 0,
+      "explanation": "Holocrine gland cells store their secretions until they rupture and release their contents, whereas apocrine glands release secretions by pinching off the apical portion of the cell.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Review Questions",
+      "topic": "Epithelial Tissue",
+      "topic_n": 2
+    },
+    {
+      "question": "Connective tissue is made of which three essential components?",
+      "choices": [
+        "cells, ground substance, and carbohydrate fibers",
+        "cells, ground substance, and protein fibers",
+        "collagen, ground substance, and protein fibers",
+        "matrix, ground substance, and fluid"
+      ],
+      "answer": 1,
+      "explanation": "All connective tissues contain cells embedded in an extracellular matrix of ground substance stabilized by protein fibers.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Review Questions",
+      "topic": "Connective Tissue Supports and Protects",
+      "topic_n": 3
+    },
+    {
+      "question": "Under the microscope, a tissue specimen shows cells located in spaces scattered in a transparent background. This is probably ________.",
+      "choices": [
+        "loose connective tissue",
+        "a tendon",
+        "bone",
+        "hyaline cartilage"
+      ],
+      "answer": 3,
+      "explanation": "Hyaline cartilage is smooth and clear, with its cells (chondrocytes) lodged in spaces scattered through its transparent matrix.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Review Questions",
+      "topic": "Connective Tissue Supports and Protects",
+      "topic_n": 3
+    },
+    {
+      "question": "Which connective tissue specializes in storage of fat?",
+      "choices": [
+        "tendon",
+        "adipose tissue",
+        "reticular tissue",
+        "dense connective tissue"
+      ],
+      "answer": 1,
+      "explanation": "Adipocytes specialize in fat storage, and adipose tissue serves to isolate and store energy reserves.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Review Questions",
+      "topic": "Connective Tissue Supports and Protects",
+      "topic_n": 3
+    },
+    {
+      "question": "Ligaments connect bones together and withstand a lot of stress. What type of connective tissue should you expect ligaments to contain?",
+      "choices": [
+        "areolar tissue",
+        "adipose tissue",
+        "dense regular connective tissue",
+        "dense irregular connective tissue"
+      ],
+      "answer": 2,
+      "explanation": "Dense connective tissue proper is regular, with fibers oriented in parallel, in ligaments and tendons, which lets ligaments withstand stress along their length.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Review Questions",
+      "topic": "Connective Tissue Supports and Protects",
+      "topic_n": 3
+    },
+    {
+      "question": "In adults, new connective tissue cells originate from the ________.",
+      "choices": [
+        "mesoderm",
+        "mesenchyme",
+        "ectoderm",
+        "endoderm"
+      ],
+      "answer": 1,
+      "explanation": "Connective tissue cells originate in the mesodermal germ layer and differentiate from mesenchyme, the source of new connective tissue cells in adults.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Review Questions",
+      "topic": "Connective Tissue Supports and Protects",
+      "topic_n": 3
+    },
+    {
+      "question": "In bone, the main cells are ________.",
+      "choices": [
+        "fibroblasts",
+        "chondrocytes",
+        "lymphocytes",
+        "osteocytes"
+      ],
+      "answer": 3,
+      "explanation": "Bones are made of a rigid, mineralized matrix containing osteocytes lodged in lacunae, making osteocytes the main cells of bone.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Review Questions",
+      "topic": "Connective Tissue Supports and Protects",
+      "topic_n": 3
+    },
+    {
+      "question": "Striations, cylindrical cells, and multiple nuclei are observed in ________.",
+      "choices": [
+        "skeletal muscle only",
+        "cardiac muscle only",
+        "smooth muscle only",
+        "skeletal and cardiac muscles"
+      ],
+      "answer": 0,
+      "explanation": "Skeletal muscle cells are striated and multinucleated and appear as long, unbranched cylinders, a combination found in skeletal muscle only.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Review Questions",
+      "topic": "Muscle Tissue and Motion",
+      "topic_n": 4
+    },
+    {
+      "question": "The cells of muscles, myocytes, develop from ________.",
+      "choices": [
+        "myoblasts",
+        "endoderm",
+        "fibrocytes",
+        "chondrocytes"
+      ],
+      "answer": 0,
+      "explanation": "Muscle cells, or myocytes, develop from precursor cells called myoblasts.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Review Questions",
+      "topic": "Muscle Tissue and Motion",
+      "topic_n": 4
+    },
+    {
+      "question": "Skeletal muscle is composed of very hard working cells. Which organelles do you expect to find in abundance in skeletal muscle cell?",
+      "choices": [
+        "nuclei",
+        "striations",
+        "golgi bodies",
+        "mitochondria"
+      ],
+      "answer": 3,
+      "explanation": "Skeletal muscle cells do heavy, repeated work and need abundant ATP for contraction, which is supplied by mitochondria.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Review Questions",
+      "topic": "Muscle Tissue and Motion",
+      "topic_n": 4
+    },
+    {
+      "question": "The cells responsible for the transmission of the nerve impulse are ________.",
+      "choices": [
+        "neurons",
+        "oligodendrocytes",
+        "astrocytes",
+        "microglia"
+      ],
+      "answer": 0,
+      "explanation": "The neuron is the nervous tissue cell characterized by its ability to receive stimuli and respond by generating an electrical signal, the nerve impulse.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Review Questions",
+      "topic": "Nervous Tissue Mediates Perception and Response",
+      "topic_n": 5
+    },
+    {
+      "question": "The nerve impulse travels down a(n) ________, away from the cell body.",
+      "choices": [
+        "dendrite",
+        "axon",
+        "microglia",
+        "collagen fiber"
+      ],
+      "answer": 1,
+      "explanation": "A neuron's long tail, the axon, relays signals away from the cell body to other neurons, muscles, or glands.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Review Questions",
+      "topic": "Nervous Tissue Mediates Perception and Response",
+      "topic_n": 5
+    },
+    {
+      "question": "Which of the following central nervous system cells regulate ions, regulate the uptake and/or breakdown of some neurotransmitters, and contribute to the formation of the blood-brain barrier?",
+      "choices": [
+        "microglia",
+        "neuroglia",
+        "oligodendrocytes",
+        "astrocytes"
+      ],
+      "answer": 3,
+      "explanation": "Astrocytes are neuroglia that regulate ions, regulate the uptake and/or breakdown of some neurotransmitters, and contribute to the formation of the blood-brain barrier.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Review Questions",
+      "topic": "Nervous Tissue Mediates Perception and Response",
+      "topic_n": 5
+    },
+    {
+      "question": "Which of the following processes is not a cardinal sign of inflammation?",
+      "choices": [
+        "redness",
+        "heat",
+        "fever",
+        "swelling"
+      ],
+      "answer": 2,
+      "explanation": "The classic signs of inflammation are that the injured area is red, feels warm to the touch, swells, and is painful; fever is not a cardinal sign.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Review Questions",
+      "topic": "Tissue Injury and Aging",
+      "topic_n": 6
+    },
+    {
+      "question": "When a mast cell reacts to an irritation, which of the following chemicals does it release?",
+      "choices": [
+        "collagen",
+        "histamine",
+        "hyaluronic acid",
+        "meylin"
+      ],
+      "answer": 1,
+      "explanation": "Mast cells are among the cells that release chemical signals when tissue is irritated or injured, and the chemical they release is histamine.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Review Questions",
+      "topic": "Tissue Injury and Aging",
+      "topic_n": 6
+    },
+    {
+      "question": "Atrophy refers to ________.",
+      "choices": [
+        "loss of elasticity",
+        "loss of mass",
+        "loss of rigidity",
+        "loss of permeability"
+      ],
+      "answer": 1,
+      "explanation": "Atrophy is a loss of mass, as when muscles atrophy with age and lose mass.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Review Questions",
+      "topic": "Tissue Injury and Aging",
+      "topic_n": 6
+    },
+    {
+      "question": "Individuals can slow the rate of aging by modifying all of these lifestyle aspects except for ________.",
+      "choices": [
+        "diet",
+        "exercise",
+        "genetic factors",
+        "stress"
+      ],
+      "answer": 2,
+      "explanation": "Diet, exercise, and stress are lifestyle factors a person can modify, but genetic factors cannot be modified.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Review Questions",
+      "topic": "Tissue Injury and Aging",
+      "topic_n": 6
+    },
+    {
+      "question": "Identify the four types of tissue in the body, and describe the major functions of each tissue.",
+      "choices": [
+        "Epithelial tissue binds organs together and supports them; connective tissue covers body surfaces and forms glands; muscle tissue transmits electrical impulses; nervous tissue contracts to produce movement.",
+        "Epithelial tissue covers body surfaces, lines cavities, and forms glands; connective tissue binds cells and organs together, protecting, supporting, and integrating the body; muscle tissue responds to stimulation and contracts to produce movement; nervous tissue receives signals and transmits information as electrical impulses.",
+        "Epithelial tissue stores fat and insulates the body; connective tissue contracts to produce movement; muscle tissue lines internal cavities; nervous tissue covers surfaces and forms glands.",
+        "Epithelial tissue transmits nerve impulses; connective tissue covers surfaces exposed to the exterior; muscle tissue binds and integrates organs; nervous tissue contracts to move the body."
+      ],
+      "answer": 1,
+      "explanation": "The four tissue types are epithelial (covers surfaces, lines cavities, forms glands), connective (binds, protects, supports, and integrates organs), muscle (contracts for movement), and nervous (transmits electrical impulses).",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Critical Thinking Questions (converted)",
+      "topic": "Types of Tissues",
+      "topic_n": 1
+    },
+    {
+      "question": "The zygote is described as totipotent because it ultimately gives rise to all the cells in your body including the highly specialized cells of your nervous system. Describe this transition, discussing the steps and processes that lead to these specialized cells.",
+      "choices": [
+        "The zygote's cells stay totipotent throughout development and simply enlarge into specialized cells without any change in the cells themselves.",
+        "The zygote first forms mesenchyme, which becomes nervous tissue directly, and the remaining tissues develop later from mature cells.",
+        "The zygote divides and its cells organize into the three germ layers (ectoderm, mesoderm, and endoderm), and through differentiation these less specialized cells mature into all of the body's specialized cell types.",
+        "Specialized cells arise when fully mature cells dedifferentiate back into germ layers, which then rebuild the body's tissues."
+      ],
+      "answer": 2,
+      "explanation": "Through cell division, formation of the three germ layers, and differentiation, the totipotent zygote gives rise to all of the body's specialized cells.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Critical Thinking Questions (converted)",
+      "topic": "Types of Tissues",
+      "topic_n": 1
+    },
+    {
+      "question": "What is the function of synovial membranes?",
+      "choices": [
+        "They line joint cavities, and their fibroblasts produce hyaluronan, which leads to the production of synovial fluid, a natural lubricant that enables the bones of a joint to move freely against each other.",
+        "They line body cavities exposed to the external environment and trap inhaled particles and pathogens in mucus.",
+        "They line the heart and blood vessels so that blood flows smoothly with reduced friction.",
+        "They secrete the ground substance and protein fibers that make up the extracellular matrix of cartilage."
+      ],
+      "answer": 0,
+      "explanation": "Synovial membranes line joint cavities and produce synovial fluid, a natural lubricant that lets the bones of a joint move freely against each other.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Critical Thinking Questions (converted)",
+      "topic": "Types of Tissues",
+      "topic_n": 1
+    },
+    {
+      "question": "The structure of a tissue usually is optimized for its function. Describe how the structure of the mucosa and its cells match its function of nutrient absorption.",
+      "choices": [
+        "It is built of many layers of flat cells that protect the underlying tissue from abrasion while nutrients pass between the layers.",
+        "Its goblet cells secrete mucus that dissolves nutrients, which are then stored inside the membrane itself.",
+        "It has a thick, keratinized surface that prevents water loss while nutrients slowly diffuse through it.",
+        "Its epithelium is a thin, single layer of cells, often bearing microvilli that greatly increase surface area, so nutrients can pass quickly and efficiently from the lumen into the underlying tissue."
+      ],
+      "answer": 3,
+      "explanation": "A thin, single layer of epithelial cells with microvilli gives the mucosa a large surface area and a short distance to cross, matching its function of efficient nutrient absorption.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Critical Thinking Questions (converted)",
+      "topic": "Types of Tissues",
+      "topic_n": 1
+    },
+    {
+      "question": "One of the main functions of connective tissue is to integrate organs and organ systems in the body. Discuss how blood fulfills this role.",
+      "choices": [
+        "Blood is an epithelial tissue that lines the blood vessels and exchanges materials across its surface from organ to organ.",
+        "Blood is a fluid connective tissue in which specialized cells circulate in a watery fluid containing salts, nutrients, and dissolved gases, transporting materials between organs and so integrating organ systems.",
+        "Blood integrates the body because its dense, parallel protein fibers bind organs together and withstand stress along their length.",
+        "Blood's cells are lodged in a rigid, mineralized matrix that supports and protects the organs it connects."
+      ],
+      "answer": 1,
+      "explanation": "Blood is a fluid connective tissue whose circulating cells and dissolved substances carry nutrients, gases, and other materials throughout the body, integrating organs and organ systems.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Critical Thinking Questions (converted)",
+      "topic": "Connective Tissue Supports and Protects",
+      "topic_n": 3
+    },
+    {
+      "question": "Why does an injury to cartilage, especially hyaline cartilage, heal much more slowly than a bone fracture?",
+      "choices": [
+        "Mature cartilage contains no living cells, so it cannot carry out any repair, while bone is fully cellular.",
+        "Hyaline cartilage's ground substance is mineralized like bone, and the minerals block the cell division repair requires.",
+        "Cartilage is avascular, so its chondrocytes receive nutrients only by slow diffusion through the matrix, whereas bone has a rich blood supply that quickly delivers the cells and materials needed for repair.",
+        "Bone heals faster because osteocytes are continually replaced from mesenchyme, a stem cell source cartilage entirely lacks."
+      ],
+      "answer": 2,
+      "explanation": "Cartilage lacks blood vessels, so repair depends on slow diffusion through its matrix, while well-vascularized bone receives repair cells and materials quickly.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Critical Thinking Questions (converted)",
+      "topic": "Connective Tissue Supports and Protects",
+      "topic_n": 3
+    },
+    {
+      "question": "You are watching cells in a dish spontaneously contract. They are all contracting at different rates; some fast, some slow. After a while, several cells link up and they begin contracting in synchrony. Discuss what is going on and what type of cells you are looking at.",
+      "choices": [
+        "They are skeletal muscle cells; once myoblasts fuse into multinucleated fibers, the fibers begin contracting in unison.",
+        "They are smooth muscle cells; their contractions synchronize because each cell comes under the control of a single motor neuron.",
+        "They are neurons; once the cells link into a network, their synchronized impulses make the dish contract.",
+        "They are cardiomyocytes, cardiac muscle cells with an intrinsic ability to contract; once they link up through intercalated discs, the cells communicate and synchronize, so they begin contracting together."
+      ],
+      "answer": 3,
+      "explanation": "The cells are cardiomyocytes, which contract intrinsically and, once joined by intercalated discs that allow communication and synchronization, begin contracting together.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Critical Thinking Questions (converted)",
+      "topic": "Muscle Tissue and Motion",
+      "topic_n": 4
+    },
+    {
+      "question": "Why does skeletal muscle look striated?",
+      "choices": [
+        "Its actin and myosin myofilaments are arranged in regular, repeating units (sarcomeres), creating alternating light and dark bands across the fiber.",
+        "Alternating rows of nuclei and mitochondria line up across the fiber and produce the striped appearance.",
+        "The stripes are the visible boundaries between the myoblasts that fused to form the fiber.",
+        "Sheets of dense connective tissue wrapped around each fiber create the banded pattern seen under the microscope."
+      ],
+      "answer": 0,
+      "explanation": "Skeletal muscle looks striated because its actin and myosin filaments are organized into repeating sarcomeres that form alternating light and dark bands.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Critical Thinking Questions (converted)",
+      "topic": "Muscle Tissue and Motion",
+      "topic_n": 4
+    },
+    {
+      "question": "Which morphological adaptations of neurons make them suitable for the transmission of nerve impulse?",
+      "choices": [
+        "A thick layer of ground substance insulates the neuron, and its many identical short processes carry impulses equally in all directions.",
+        "Multiple nuclei and striations allow the neuron to generate the strong impulses it transmits.",
+        "Branching dendrites receive impulses from many sources, the cell body maintains the neuron, and a long axon carries the impulse over distance to its targets — a structure built for transmitting nerve impulses through axons and dendrites.",
+        "Rows of cilia along the neuron's surface sweep impulses from one end of the cell to the other."
+      ],
+      "answer": 2,
+      "explanation": "Neurons suit impulse transmission because dendrites receive signals, the cell body maintains the cell, and a long axon transmits the impulse to distant targets.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Critical Thinking Questions (converted)",
+      "topic": "Nervous Tissue Mediates Perception and Response",
+      "topic_n": 5
+    },
+    {
+      "question": "Aspirin is a non-steroidal anti-inflammatory drug (NSAID) that inhibits the formation of blood clots and is taken regularly by individuals with a heart condition. Steroids such as cortisol are used to control some autoimmune diseases and severe arthritis by down-regulating the inflammatory response. After reading the role of inflammation in the body’s response to infection, can you predict an undesirable consequence of taking anti-inflammatory drugs on a regular basis?",
+      "choices": [
+        "Mast cells would permanently stop releasing histamine, so allergic and inflammatory responses would become more severe over time.",
+        "Regularly down-regulating inflammation weakens one of the body's frontline responses to infection and injury, leaving the person less able to fight off infections.",
+        "Without inflammation, tissues can no longer differentiate, so damaged tissue would be replaced by embryonic tissue.",
+        "Suppressing inflammation removes the cardinal signs permanently, so tissues would undergo rapid atrophy."
+      ],
+      "answer": 1,
+      "explanation": "Because inflammation is a key response to infection and tissue injury, regularly suppressing it can leave the body less able to fight off infections.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Critical Thinking Questions (converted)",
+      "topic": "Tissue Injury and Aging",
+      "topic_n": 6
+    },
+    {
+      "question": "Discuss changes that occur in cells as a person ages.",
+      "choices": [
+        "Cells gain additional germ layers as the body ages, and worn tissues are replaced by embryonic tissue.",
+        "Cells divide more rapidly with age, which is why most tissues steadily gain mass over a lifetime.",
+        "Aging cells convert from one tissue type into another, turning, for example, muscle tissue into nervous tissue.",
+        "As telomeres shorten, cells lose their ability to divide, accumulate damage, and function less efficiently, contributing to tissue atrophy and loss of mass."
+      ],
+      "answer": 3,
+      "explanation": "With age, cells divide less as telomeres shorten, accumulate damage, and lose function, contributing to atrophy and the decline of tissues.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 4 — Critical Thinking Questions (converted)",
+      "topic": "Tissue Injury and Aging",
+      "topic_n": 6
+    }
+  ]
+}

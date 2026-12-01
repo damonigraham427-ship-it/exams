@@ -4381,6 +4381,258 @@
    "note": "134 questions",
    "pie": true,
    "title": "3D Solids"
+  },
+  {
+   "file": "anatomy-ch01.json",
+   "title": "Chapter 1 — An Introduction to the Human Body",
+   "note": "34 questions",
+   "category": "Anatomy",
+   "chapter": "1",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-ch02.json",
+   "title": "Chapter 2 — The Chemical Level of Organization",
+   "note": "40 questions",
+   "category": "Anatomy",
+   "chapter": "2",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-ch03.json",
+   "title": "Chapter 3 — The Cellular Level of Organization",
+   "note": "37 questions",
+   "category": "Anatomy",
+   "chapter": "3",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-ch04.json",
+   "title": "Chapter 4 — The Tissue Level of Organization",
+   "note": "35 questions",
+   "category": "Anatomy",
+   "chapter": "4",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-ch05.json",
+   "title": "Chapter 5 — The Integumentary System",
+   "note": "20 questions",
+   "category": "Anatomy",
+   "chapter": "5",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-ch06.json",
+   "title": "Chapter 6 — Bone and Skeletal Tissue",
+   "note": "39 questions",
+   "category": "Anatomy",
+   "chapter": "6",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-ch07.json",
+   "title": "Chapter 7 — The Axial Skeleton",
+   "note": "20 questions",
+   "category": "Anatomy",
+   "chapter": "7",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-ch08.json",
+   "title": "Chapter 8 — The Appendicular Skeleton",
+   "note": "23 questions",
+   "category": "Anatomy",
+   "chapter": "8",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-ch09.json",
+   "title": "Chapter 9 — Joints",
+   "note": "33 questions",
+   "category": "Anatomy",
+   "chapter": "9",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-ch10.json",
+   "title": "Chapter 10 — Muscle Tissue",
+   "note": "26 questions",
+   "category": "Anatomy",
+   "chapter": "10",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-ch11.json",
+   "title": "Chapter 11 — The Muscular System",
+   "note": "27 questions",
+   "category": "Anatomy",
+   "chapter": "11",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-ch12.json",
+   "title": "Chapter 12 — Introduction to the Nervous System",
+   "note": "25 questions",
+   "category": "Anatomy",
+   "chapter": "12",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-ch13.json",
+   "title": "Chapter 13 — The Anatomy of the Nervous System",
+   "note": "20 questions",
+   "category": "Anatomy",
+   "chapter": "13",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-ch14.json",
+   "title": "Chapter 14 — The Somatic Nervous System",
+   "note": "15 questions",
+   "category": "Anatomy",
+   "chapter": "14",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-ch15.json",
+   "title": "Chapter 15 — The Autonomic Nervous System",
+   "note": "20 questions",
+   "category": "Anatomy",
+   "chapter": "15",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-ch16.json",
+   "title": "Chapter 16 — The Neurological Exam",
+   "note": "25 questions",
+   "category": "Anatomy",
+   "chapter": "16",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-ch17.json",
+   "title": "Chapter 17 — The Endocrine System",
+   "note": "No questions yet",
+   "category": "Anatomy",
+   "chapter": "17",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-ch18.json",
+   "title": "Chapter 18 — Blood",
+   "note": "No questions yet",
+   "category": "Anatomy",
+   "chapter": "18",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-ch19.json",
+   "title": "Chapter 19 — The Cardiovascular System: The Heart",
+   "note": "No questions yet",
+   "category": "Anatomy",
+   "chapter": "19",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-ch20.json",
+   "title": "Chapter 20 — The Cardiovascular System: Blood Vessels and Circulation",
+   "note": "No questions yet",
+   "category": "Anatomy",
+   "chapter": "20",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-ch21.json",
+   "title": "Chapter 21 — The Lymphatic System and Immunity",
+   "note": "No questions yet",
+   "category": "Anatomy",
+   "chapter": "21",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-ch22.json",
+   "title": "Chapter 22 — The Respiratory System",
+   "note": "No questions yet",
+   "category": "Anatomy",
+   "chapter": "22",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-ch23.json",
+   "title": "Chapter 23 — The Digestive System",
+   "note": "No questions yet",
+   "category": "Anatomy",
+   "chapter": "23",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-ch24.json",
+   "title": "Chapter 24 — Nutrition and Metabolism",
+   "note": "No questions yet",
+   "category": "Anatomy",
+   "chapter": "24",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-ch25.json",
+   "title": "Chapter 25 — The Urinary System",
+   "note": "No questions yet",
+   "category": "Anatomy",
+   "chapter": "25",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-ch26.json",
+   "title": "Chapter 26 — Fluid, Electrolyte, and Acid-Base Balance",
+   "note": "No questions yet",
+   "category": "Anatomy",
+   "chapter": "26",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-ch27.json",
+   "title": "Chapter 27 — The Reproductive System",
+   "note": "No questions yet",
+   "category": "Anatomy",
+   "chapter": "27",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-ch28.json",
+   "title": "Chapter 28 — Development and Genetic Inheritance",
+   "note": "No questions yet",
+   "category": "Anatomy",
+   "chapter": "28",
+   "pie": true,
+   "draw": 20
   }
  ]
 }

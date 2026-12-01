@@ -1,0 +1,284 @@
+{
+  "questions": [
+    {
+      "question": "The papillary layer of the dermis is most closely associated with which layer of the epidermis?",
+      "choices": [
+        "stratum spinosum",
+        "stratum corneum",
+        "stratum granulosum",
+        "stratum basale"
+      ],
+      "answer": 3,
+      "explanation": "The dermis has only two layers, and its papillary layer has papillae that extend into the epidermis, interlocking most closely with the innermost epidermal layer, the stratum basale.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Review Questions",
+      "topic": "Layers of the Skin",
+      "topic_n": 1
+    },
+    {
+      "question": "Langerhans cells are commonly found in the ________.",
+      "choices": [
+        "stratum spinosum",
+        "stratum corneum",
+        "stratum granulosum",
+        "stratum basale"
+      ],
+      "answer": 0,
+      "explanation": "The stratum spinosum is the epidermal layer above the stratum basale where melanin is transferred to keratinocytes, and it is the layer in which Langerhans cells are commonly found.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Review Questions",
+      "topic": "Layers of the Skin",
+      "topic_n": 1
+    },
+    {
+      "question": "The papillary and reticular layers of the dermis are composed mainly of ________.",
+      "choices": [
+        "melanocytes",
+        "keratinocytes",
+        "connective tissue",
+        "adipose tissue"
+      ],
+      "answer": 2,
+      "explanation": "The dermis connects the epidermis to the hypodermis and provides strength and elasticity due to collagen and elastin fibers, so both of its layers are composed mainly of connective tissue.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Review Questions",
+      "topic": "Layers of the Skin",
+      "topic_n": 1
+    },
+    {
+      "question": "Collagen lends ________ to the skin.",
+      "choices": [
+        "elasticity",
+        "structure",
+        "color",
+        "UV protection"
+      ],
+      "answer": 1,
+      "explanation": "The dermis provides strength and elasticity due to the presence of collagen and elastin fibers, with collagen supplying the skin's structure and tensile strength.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Review Questions",
+      "topic": "Layers of the Skin",
+      "topic_n": 1
+    },
+    {
+      "question": "Which of the following is not a function of the hypodermis?",
+      "choices": [
+        "protects underlying organs",
+        "helps maintain body temperature",
+        "source of blood vessels in the epidermis",
+        "a site to long-term energy storage"
+      ],
+      "answer": 2,
+      "explanation": "The hypodermis harbors adipose tissue for fat storage and protection and aids in thermoregulation, but the epidermis has no blood vessels, so the hypodermis is not a source of blood vessels in the epidermis.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Review Questions",
+      "topic": "Layers of the Skin",
+      "topic_n": 1
+    },
+    {
+      "question": "In response to stimuli from the sympathetic nervous system, the arrector pili ________.",
+      "choices": [
+        "are glands on the skin surface",
+        "can lead to excessive sweating",
+        "are responsible for goose bumps",
+        "secrete sebum"
+      ],
+      "answer": 2,
+      "explanation": "The arrector pili are small muscles associated with hair, an accessory structure of the skin, and their contraction pulls the hair upright, producing goose bumps.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Review Questions",
+      "topic": "Accessory Structures of the Skin",
+      "topic_n": 2
+    },
+    {
+      "question": "The hair matrix contains ________.",
+      "choices": [
+        "the hair follicle",
+        "the hair shaft",
+        "the glassy membrane",
+        "a layer of basal cells"
+      ],
+      "answer": 3,
+      "explanation": "Hair is an accessory structure made of dead keratinized cells that grow from the base of the follicle, where the hair matrix contains a layer of basal cells that divide to form the hair.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Review Questions",
+      "topic": "Accessory Structures of the Skin",
+      "topic_n": 2
+    },
+    {
+      "question": "Eccrine sweat glands ________.",
+      "choices": [
+        "are present on hair",
+        "are present in the skin throughout the body and produce watery sweat",
+        "produce sebum",
+        "act as a moisturizer"
+      ],
+      "answer": 1,
+      "explanation": "Sweat glands are accessory structures that produce sweat to cool the body surface, and eccrine glands are distributed throughout the body and produce watery sweat.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Review Questions",
+      "topic": "Accessory Structures of the Skin",
+      "topic_n": 2
+    },
+    {
+      "question": "Sebaceous glands ________.",
+      "choices": [
+        "are a type of sweat gland",
+        "are associated with hair follicles",
+        "may function in response to touch",
+        "release a watery solution of salt and metabolic waste"
+      ],
+      "answer": 1,
+      "explanation": "Sebaceous glands are accessory structures that produce sebum, the natural moisturizer, and they are associated with hair follicles.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Review Questions",
+      "topic": "Accessory Structures of the Skin",
+      "topic_n": 2
+    },
+    {
+      "question": "Similar to the hair, nails grow continuously throughout our lives. Which of the following is furthest from the nail growth center?",
+      "choices": [
+        "nail bed",
+        "hyponychium",
+        "nail root",
+        "eponychium"
+      ],
+      "answer": 1,
+      "explanation": "Nails are accessory structures of dead keratinized cells that grow outward from the nail root, so the hyponychium at the far end beneath the free edge is furthest from the growth center.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Review Questions",
+      "topic": "Accessory Structures of the Skin",
+      "topic_n": 2
+    },
+    {
+      "question": "In humans, exposure of the skin to sunlight is required for ________.",
+      "choices": [
+        "vitamin D synthesis",
+        "arteriole constriction",
+        "folate production",
+        "thermoregulation"
+      ],
+      "answer": 0,
+      "explanation": "The skin plays a role in the synthesis of vitamin D, which is necessary for well-being, and that synthesis requires exposure of the skin to sunlight.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Review Questions",
+      "topic": "Functions of the Integumentary System",
+      "topic_n": 3
+    },
+    {
+      "question": "One of the functions of the integumentary system is protection. Which of the following does not directly contribute to that function?",
+      "choices": [
+        "stratum lucidum",
+        "desmosomes",
+        "folic acid synthesis",
+        "Merkel cells"
+      ],
+      "answer": 2,
+      "explanation": "The skin's protective function comes from its layers and structures, while its synthesis role is the production of vitamin D, not folic acid, so folic acid synthesis does not contribute to protection.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Review Questions",
+      "topic": "Functions of the Integumentary System",
+      "topic_n": 3
+    },
+    {
+      "question": "An individual using a sharp knife notices a small amount of blood where he just cut himself. Which of the following layers of skin did he have to cut into in order to bleed?",
+      "choices": [
+        "stratum corneum",
+        "stratum basale",
+        "papillary dermis",
+        "stratum granulosum"
+      ],
+      "answer": 2,
+      "explanation": "The epidermal layers contain no blood vessels, so a cut bleeds only once it passes through the epidermis into the papillary dermis, the upper layer of the dermis whose papillae extend into the epidermis.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Review Questions",
+      "topic": "Functions of the Integumentary System",
+      "topic_n": 3
+    },
+    {
+      "question": "As you are walking down the beach, you see a dead, dry, shriveled-up fish. Which layer of your epidermis keeps you from drying out?",
+      "choices": [
+        "stratum corneum",
+        "stratum basale",
+        "stratum spinosum",
+        "stratum granulosum"
+      ],
+      "answer": 0,
+      "explanation": "The stratum corneum is the outermost layer of the epidermis, made of dead cells that are shed and replaced, and it forms the barrier that keeps the body from drying out.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Review Questions",
+      "topic": "Functions of the Integumentary System",
+      "topic_n": 3
+    },
+    {
+      "question": "If you cut yourself and bacteria enter the wound, which of the following cells would help get rid of the bacteria?",
+      "choices": [
+        "Merkel cells",
+        "keratinocytes",
+        "Langerhans cells",
+        "melanocytes"
+      ],
+      "answer": 2,
+      "explanation": "Immune cells present among the skin layers patrol the areas to keep them free of foreign materials, and those immune cells are the Langerhans cells, which help get rid of bacteria entering a wound.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Review Questions",
+      "topic": "Functions of the Integumentary System",
+      "topic_n": 3
+    },
+    {
+      "question": "In general, skin cancers ________.",
+      "choices": [
+        "are easily treatable and not a major health concern",
+        "occur due to poor hygiene",
+        "can be reduced by limiting exposure to the sun",
+        "affect only the epidermis"
+      ],
+      "answer": 2,
+      "explanation": "Skin cancer is a result of damage to the DNA of skin cells, often due to excessive exposure to UV radiation, so skin cancers can be reduced by limiting exposure to the sun.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Review Questions",
+      "topic": "Diseases, Disorders, and Injuries of the Integumentary System",
+      "topic_n": 4
+    },
+    {
+      "question": "Bedsores ________.",
+      "choices": [
+        "can be treated with topical moisturizers",
+        "can result from deep massages",
+        "are preventable by eliminating pressure points",
+        "are caused by dry skin"
+      ],
+      "answer": 2,
+      "explanation": "Bedsores are characterized by necrosis of tissue due to immobility and result from excessive pressure on the skin and underlying tissue, so they are preventable by eliminating pressure points.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Review Questions",
+      "topic": "Diseases, Disorders, and Injuries of the Integumentary System",
+      "topic_n": 4
+    },
+    {
+      "question": "An individual has spent too much time sun bathing. Not only is their skin painful to touch, but small blisters have appeared in the affected area. This indicates that they have damaged which layers of skin?",
+      "choices": [
+        "epidermis only",
+        "hypodermis only",
+        "epidermis and hypodermis",
+        "epidermis and dermis"
+      ],
+      "answer": 3,
+      "explanation": "Painful skin with blisters indicates a second-degree burn, and burns are injuries that damage the skin's layers, in this case both the epidermis and the dermis.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Review Questions",
+      "topic": "Diseases, Disorders, and Injuries of the Integumentary System",
+      "topic_n": 4
+    },
+    {
+      "question": "After a skin injury, the body initiates a wound-healing response. The first step of this response is the formation of a blood clot to stop bleeding. Which of the following would be the next response?",
+      "choices": [
+        "increased production of melanin by melanocytes",
+        "increased production of connective tissue",
+        "an increase in Pacinian corpuscles around the wound",
+        "an increased activity in the stratum lucidum"
+      ],
+      "answer": 1,
+      "explanation": "Scars occur when there is repair of skin damage, as fibroblasts generate scar tissue in the form of collagen, so after the clot forms the next response is increased production of connective tissue.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Review Questions",
+      "topic": "Diseases, Disorders, and Injuries of the Integumentary System",
+      "topic_n": 4
+    },
+    {
+      "question": "Squamous cell carcinomas are the second most common of the skin cancers and are capable of metastasizing if not treated. This cancer affects which cells?",
+      "choices": [
+        "basal cells of the stratum basale",
+        "melanocytes of the stratum basale",
+        "keratinocytes of the stratum spinosum",
+        "Langerhans cells of the stratum lucidum"
+      ],
+      "answer": 2,
+      "explanation": "Basal cell carcinoma and squamous cell carcinoma arise from cells in the stratum basale and stratum spinosum, respectively, so squamous cell carcinoma affects the keratinocytes of the stratum spinosum.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Review Questions",
+      "topic": "Diseases, Disorders, and Injuries of the Integumentary System",
+      "topic_n": 4
+    }
+  ]
+}
