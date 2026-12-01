@@ -69,29 +69,6 @@ function navCard(label, sub, color, onclick) {
   return b;
 }
 
-// Meta Retention Exam card count: number sets (60 Minutes + Fraction Bases)
-// with a finished attempt at 80% or better. Mirrors the qualify rule in
-// retention.js (retModulePassed) — keep the two in sync.
-function retQualifyingCount() {
-  let hist = {};
-  try { hist = JSON.parse(localStorage.getItem('examHistory') || '{}'); } catch (e) { /* none */ }
-  let n = 0;
-  allExams.forEach(e => {
-    if (e.category !== '60 Minutes' && e.category !== 'Fraction Bases') return;
-    let passed = false;
-    Object.keys(hist).forEach(k => {
-      if (passed) return;
-      if (k === e.file || k.indexOf(e.file + '#') === 0) {
-        (hist[k] || []).forEach(a => {
-          if (a && a.total > 0 && a.score / a.total >= 0.8) passed = true;
-        });
-      }
-    });
-    if (passed) n++;
-  });
-  return n;
-}
-
 function renderCategories() {
   const wrap = document.getElementById('level-categories');
   wrap.innerHTML = '';
@@ -112,8 +89,8 @@ function renderCategories() {
   cats.forEach((c, i) => {
     if (c === '60 Minutes' || c === 'Fraction Bases') {
       // Under the Math portal now (Damoni, Nov 26, 2026): no top-level
-      // door here. Their entries stay in this index so Retention and the
-      // portals keep counting them here; the way in is the Math door.
+      // door here. Their entries stay in this index so the portals
+      // keep counting them here; the way in is the Math door.
       return;
     }
     if (c === 'Signal') {
@@ -138,6 +115,16 @@ function renderCategories() {
       // keep counting them here.
       wrap.appendChild(navCard(c, 'its own site \u00B7 4 chapters', PALETTE[i % PALETTE.length], () => {
         location.href = 'https://damonigraham427-ship-it.github.io/nremt/';
+      }));
+      return;
+    }
+    if (c === 'Anatomy') {
+      // Anatomy spawned to its own site (Damoni, Nov 30, 2026): topic
+      // pies by body system plus a basics pie. Its entries stay in this
+      // index so the portals keep counting them here. He places this
+      // door on page 1 or page 2 himself with the shuffle controls.
+      wrap.appendChild(navCard(c, 'its own site \u00B7 28 chapter pies', PALETTE[i % PALETTE.length], () => {
+        location.href = 'https://damonigraham427-ship-it.github.io/anatomy/';
       }));
       return;
     }
@@ -212,15 +199,8 @@ function renderCategories() {
       }));
     }
   });
-  // Meta Retention Exam (Damoni, Nov 23, 2026): sits different — its own
-  // spot under the subject cards. Random test from sets finished at 80%+.
-  const retN = retQualifyingCount();
-  wrap.appendChild(navCard('Meta Retention Exam',
-    retN ? 'random test from sets you finished \u00B7 ' + retN + (retN === 1 ? ' set' : ' sets') + ' in the mix'
-         : 'random test from sets you finished \u00B7 none yet',
-    '#9333ea', () => { location.href = 'retention.html'; }));
   // Cooking portal door (Damoni, Nov 24, 2026): a video portal on its own
-  // site — not an exam category, so it is appended here beside Retention
+  // site — not an exam category, so it is appended here
   // rather than driven by the index.
   wrap.appendChild(navCard('Cooking', 'its own site \u00B7 video portal \u00B7 cooking + vegetarian', '#ea580c', () => {
     location.href = 'https://damonigraham427-ship-it.github.io/cooking/';

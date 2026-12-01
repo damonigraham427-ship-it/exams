@@ -11,8 +11,6 @@
   if (!box) return;
 
   var SUBJECTS = ['NREMT', '60 Minutes', 'Fraction Bases', 'Vocabulary'];
-  var RETENTION = 'Meta Retention';
-  var RETENTION_KEY = 'meta-retention';
   var allExams = [];
   var selected = null;
 
@@ -29,7 +27,7 @@
     var min = null;
     for (var i = 0; i < atts.length; i++) {
       var a = atts[i];
-      // Attempts store ts as an ISO string (exam.js/retention.js) — accept
+      // Attempts store ts as an ISO string (exam.js) — accept
       // numeric ms too (fix, Nov 23, 2026: numeric-only check hid every
       // real finished test).
       var t = a ? (typeof a.ts === 'number' ? a.ts : (typeof a.ts === 'string' ? Date.parse(a.ts) : NaN)) : NaN;
@@ -64,9 +62,6 @@
 
   // Groups for one subject: [{head|null, rows:[{name, ts}]}]
   function groupsFor(cat, hist) {
-    if (cat === RETENTION) {
-      return [{ head: null, rows: [{ name: 'Meta Retention Exam', ts: firstFinish(hist, RETENTION_KEY) }] }];
-    }
     var entries = allExams.filter(function (e) { return (e.category || 'General') === cat; });
     if (cat === 'NREMT') {
       var order = [], byCh = {};
@@ -114,7 +109,7 @@
     box.appendChild(el('h2', 'cl-title', 'Completion Dates'));
 
     var btnRow = el('div');
-    SUBJECTS.concat([RETENTION]).forEach(function (cat) {
+    SUBJECTS.forEach(function (cat) {
       var b = el('button', 'np-chip' + (selected === cat ? ' np-chip-on' : ''), cat);
       b.type = 'button';
       b.addEventListener('click', function () {
@@ -161,7 +156,7 @@
       render();
     })
     .catch(function () {
-      // No index: subject lists stay empty, Meta Retention still works.
+      // No index: subject lists stay empty.
       render();
     });
 })();
