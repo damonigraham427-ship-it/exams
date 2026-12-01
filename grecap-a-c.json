@@ -1,0 +1,2804 @@
+{
+ "questions": [
+  {
+   "question": "What does \"ascetic\" mean?",
+   "choices": [
+    "abrupt; curt; harsh.",
+    "practicing self-denial.",
+    "oppressive; causing difficulty or worry.",
+    "slanted to one side."
+   ],
+   "answer": 1,
+   "explanation": "ascetic — practicing self-denial.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: practicing self-denial.",
+   "choices": [
+    "beseech",
+    "ascetic",
+    "banal",
+    "brevity"
+   ],
+   "answer": 1,
+   "explanation": "ascetic — practicing self-denial.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"ashen\" mean?",
+   "choices": [
+    "something huge.",
+    "to put down; to disparage.",
+    "impulsive; done without forethought.",
+    "very pale."
+   ],
+   "answer": 3,
+   "explanation": "ashen — very pale.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: very pale.",
+   "choices": [
+    "beatify",
+    "bemoan",
+    "attenuate",
+    "ashen"
+   ],
+   "answer": 3,
+   "explanation": "ashen — very pale.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"askew\" mean?",
+   "choices": [
+    "oppressive; causing difficulty or worry.",
+    "shortness of duration.",
+    "slanted to one side.",
+    "to beg or ask."
+   ],
+   "answer": 2,
+   "explanation": "askew — slanted to one side.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: slanted to one side.",
+   "choices": [
+    "assiduous",
+    "battery",
+    "askew",
+    "august"
+   ],
+   "answer": 2,
+   "explanation": "askew — slanted to one side.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"asperity\" mean?",
+   "choices": [
+    "bad temper.",
+    "distress caused by disappointment.",
+    "to beg or get via begging.",
+    "overly critical."
+   ],
+   "answer": 0,
+   "explanation": "asperity — bad temper.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: bad temper.",
+   "choices": [
+    "becalm",
+    "cajole",
+    "cerebral",
+    "asperity"
+   ],
+   "answer": 3,
+   "explanation": "asperity — bad temper.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"aspersion\" mean?",
+   "choices": [
+    "of main importance.",
+    "a false claim intended to harm.",
+    "to make less severe.",
+    "weary, tired, bothered."
+   ],
+   "answer": 1,
+   "explanation": "aspersion — a false claim intended to harm.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a false claim intended to harm.",
+   "choices": [
+    "aspersion",
+    "bludgeon",
+    "bloviated",
+    "caricatured"
+   ],
+   "answer": 0,
+   "explanation": "aspersion — a false claim intended to harm.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"aspiration\" mean?",
+   "choices": [
+    "to make a saint (literal) or to put someone beyond reproach (figurative).",
+    "spacious.",
+    "togetherness.",
+    "a hope or ambition."
+   ],
+   "answer": 3,
+   "explanation": "aspiration — a hope or ambition.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a hope or ambition.",
+   "choices": [
+    "beguile",
+    "aspiration",
+    "bedlam",
+    "callow"
+   ],
+   "answer": 1,
+   "explanation": "aspiration — a hope or ambition.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"assail\" mean?",
+   "choices": [
+    "distress caused by disappointment.",
+    "to attack violently.",
+    "impulsive; done without forethought.",
+    "a crude person with rude, clumsy manners."
+   ],
+   "answer": 1,
+   "explanation": "assail — to attack violently.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to attack violently.",
+   "choices": [
+    "assail",
+    "avaricious",
+    "becalm",
+    "bemoan"
+   ],
+   "answer": 0,
+   "explanation": "assail — to attack violently.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"assiduous\" mean?",
+   "choices": [
+    "to make motionless; to soothe.",
+    "hardworking; dedicated.",
+    "a benefit.",
+    "bad temper."
+   ],
+   "answer": 1,
+   "explanation": "assiduous — hardworking; dedicated.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: hardworking; dedicated.",
+   "choices": [
+    "buttress",
+    "assiduous",
+    "askew",
+    "burgeoning"
+   ],
+   "answer": 1,
+   "explanation": "assiduous — hardworking; dedicated.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"assuage\" mean?",
+   "choices": [
+    "to make less severe.",
+    "practicing self-denial.",
+    "greedy.",
+    "a hope or ambition."
+   ],
+   "answer": 0,
+   "explanation": "assuage — to make less severe.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to make less severe.",
+   "choices": [
+    "assuage",
+    "canonize",
+    "buoyant",
+    "bloviated"
+   ],
+   "answer": 0,
+   "explanation": "assuage — to make less severe.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"astray\" mean?",
+   "choices": [
+    "oppressive; causing difficulty or worry.",
+    "a strong support or protection.",
+    "hardworking; dedicated.",
+    "away from the correct path; into error."
+   ],
+   "answer": 3,
+   "explanation": "astray — away from the correct path; into error.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: away from the correct path; into error.",
+   "choices": [
+    "astray",
+    "beatify",
+    "captious",
+    "avuncular"
+   ],
+   "answer": 0,
+   "explanation": "astray — away from the correct path; into error.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"astute\" mean?",
+   "choices": [
+    "split in two.",
+    "a secure storage place or something in that place.",
+    "unsympathetic; hard-hearted.",
+    "clever."
+   ],
+   "answer": 3,
+   "explanation": "astute — clever.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: clever.",
+   "choices": [
+    "astute",
+    "bygone",
+    "bemoan",
+    "callous"
+   ],
+   "answer": 0,
+   "explanation": "astute — clever.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"attenuate\" mean?",
+   "choices": [
+    "a large group of similar things.",
+    "past.",
+    "to reduce.",
+    "to cut out all the offensive parts of a book."
+   ],
+   "answer": 2,
+   "explanation": "attenuate — to reduce.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to reduce.",
+   "choices": [
+    "beatify",
+    "bedlam",
+    "attenuate",
+    "caricatured"
+   ],
+   "answer": 2,
+   "explanation": "attenuate — to reduce.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"audacious\" mean?",
+   "choices": [
+    "having impressive knowledge about a subject; confident.",
+    "to beg or ask.",
+    "to put down; to disparage.",
+    "fearlessly bold; arrogantly bold."
+   ],
+   "answer": 3,
+   "explanation": "audacious — fearlessly bold; arrogantly bold.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: fearlessly bold; arrogantly bold.",
+   "choices": [
+    "audacious",
+    "cerebral",
+    "camaraderie",
+    "aver"
+   ],
+   "answer": 0,
+   "explanation": "audacious — fearlessly bold; arrogantly bold.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"augment\" mean?",
+   "choices": [
+    "apathetic; unconcerned.",
+    "distorted, often comically.",
+    "a small, inexpensive piece of jewelry or toy.",
+    "to increase the size of or to improve."
+   ],
+   "answer": 3,
+   "explanation": "augment — to increase the size of or to improve.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to increase the size of or to improve.",
+   "choices": [
+    "belittle",
+    "attenuate",
+    "battery",
+    "augment"
+   ],
+   "answer": 3,
+   "explanation": "augment — to increase the size of or to improve.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"august\" mean?",
+   "choices": [
+    "clever.",
+    "distress caused by disappointment.",
+    "majestic.",
+    "a pleasant and friendly mood."
+   ],
+   "answer": 2,
+   "explanation": "august — majestic.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: majestic.",
+   "choices": [
+    "capitulate",
+    "boor",
+    "august",
+    "bloviated"
+   ],
+   "answer": 2,
+   "explanation": "august — majestic.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"auspicious\" mean?",
+   "choices": [
+    "to trick.",
+    "away from the correct path; into error.",
+    "plain; strict; serious; cold.",
+    "favorable."
+   ],
+   "answer": 3,
+   "explanation": "auspicious — favorable.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: favorable.",
+   "choices": [
+    "auspicious",
+    "beguile",
+    "calamitous",
+    "battery"
+   ],
+   "answer": 0,
+   "explanation": "auspicious — favorable.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"austere\" mean?",
+   "choices": [
+    "relating to the cause of something or causing something.",
+    "plain; strict; serious; cold.",
+    "of main importance.",
+    "unsympathetic; hard-hearted."
+   ],
+   "answer": 1,
+   "explanation": "austere — plain; strict; serious; cold.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: plain; strict; serious; cold.",
+   "choices": [
+    "bungle",
+    "camaraderie",
+    "aspiration",
+    "austere"
+   ],
+   "answer": 3,
+   "explanation": "austere — plain; strict; serious; cold.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"authoritative\" mean?",
+   "choices": [
+    "apathetic; unconcerned.",
+    "quickness.",
+    "clever.",
+    "having impressive knowledge about a subject; confident."
+   ],
+   "answer": 3,
+   "explanation": "authoritative — having impressive knowledge about a subject; confident.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: having impressive knowledge about a subject; confident.",
+   "choices": [
+    "authoritative",
+    "callous",
+    "bauble",
+    "asperity"
+   ],
+   "answer": 0,
+   "explanation": "authoritative — having impressive knowledge about a subject; confident.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"automaton\" mean?",
+   "choices": [
+    "one who acts in a robotic way.",
+    "a pleasant and friendly mood.",
+    "unsympathetic; hard-hearted.",
+    "hardworking; dedicated."
+   ],
+   "answer": 0,
+   "explanation": "automaton — one who acts in a robotic way.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: one who acts in a robotic way.",
+   "choices": [
+    "automaton",
+    "buttress",
+    "caterwaul",
+    "blase"
+   ],
+   "answer": 0,
+   "explanation": "automaton — one who acts in a robotic way.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"autonomous\" mean?",
+   "choices": [
+    "like an uncle.",
+    "a benefit.",
+    "devious; complicated.",
+    "operating independently."
+   ],
+   "answer": 3,
+   "explanation": "autonomous — operating independently.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: operating independently.",
+   "choices": [
+    "bromide",
+    "autonomous",
+    "calumnious",
+    "bifurcated"
+   ],
+   "answer": 1,
+   "explanation": "autonomous — operating independently.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"avaricious\" mean?",
+   "choices": [
+    "togetherness.",
+    "hardworking; dedicated.",
+    "operating independently.",
+    "greedy."
+   ],
+   "answer": 3,
+   "explanation": "avaricious — greedy.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: greedy.",
+   "choices": [
+    "avaricious",
+    "assail",
+    "astute",
+    "callous"
+   ],
+   "answer": 0,
+   "explanation": "avaricious — greedy.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"aver\" mean?",
+   "choices": [
+    "hardworking; dedicated.",
+    "to state confidently; to declare.",
+    "very pale.",
+    "happy, casual, unconcerned."
+   ],
+   "answer": 1,
+   "explanation": "aver — to state confidently; to declare.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to state confidently; to declare.",
+   "choices": [
+    "attenuate",
+    "brusque",
+    "bauble",
+    "aver"
+   ],
+   "answer": 3,
+   "explanation": "aver — to state confidently; to declare.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"aversion\" mean?",
+   "choices": [
+    "shamelessly bold.",
+    "threatening harm.",
+    "A tendency to avoid or dislike.",
+    "a false claim intended to harm."
+   ],
+   "answer": 2,
+   "explanation": "aversion — A tendency to avoid or dislike.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: A tendency to avoid or dislike.",
+   "choices": [
+    "astray",
+    "boon",
+    "aversion",
+    "causal"
+   ],
+   "answer": 2,
+   "explanation": "aversion — A tendency to avoid or dislike.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"avuncular\" mean?",
+   "choices": [
+    "shamelessly bold.",
+    "favorable.",
+    "like an uncle.",
+    "togetherness."
+   ],
+   "answer": 2,
+   "explanation": "avuncular — like an uncle.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: like an uncle.",
+   "choices": [
+    "castigate",
+    "augment",
+    "avuncular",
+    "capricious"
+   ],
+   "answer": 2,
+   "explanation": "avuncular — like an uncle.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"badger\" mean?",
+   "choices": [
+    "to annoy or pester.",
+    "to hit forcefully.",
+    "to criticize harshly.",
+    "clever."
+   ],
+   "answer": 0,
+   "explanation": "badger — to annoy or pester.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to annoy or pester.",
+   "choices": [
+    "badger",
+    "bravado",
+    "aversion",
+    "capitulate"
+   ],
+   "answer": 0,
+   "explanation": "badger — to annoy or pester.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"baleful\" mean?",
+   "choices": [
+    "a state of uproar and confusion.",
+    "greedy.",
+    "threatening harm.",
+    "practicing self-denial."
+   ],
+   "answer": 2,
+   "explanation": "baleful — threatening harm.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: threatening harm.",
+   "choices": [
+    "august",
+    "calumnious",
+    "baleful",
+    "bereft"
+   ],
+   "answer": 2,
+   "explanation": "baleful — threatening harm.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"banal\" mean?",
+   "choices": [
+    "a hope or ambition.",
+    "a support.",
+    "a crude person with rude, clumsy manners.",
+    "unoriginal."
+   ],
+   "answer": 3,
+   "explanation": "banal — unoriginal.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: unoriginal.",
+   "choices": [
+    "bungle",
+    "banal",
+    "belied",
+    "canny"
+   ],
+   "answer": 1,
+   "explanation": "banal — unoriginal.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"base\" mean?",
+   "choices": [
+    "not honest or good; having low quality or value.",
+    "past.",
+    "relating to the cause of something or causing something.",
+    "to put down; to disparage."
+   ],
+   "answer": 0,
+   "explanation": "base — not honest or good; having low quality or value.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: not honest or good; having low quality or value.",
+   "choices": [
+    "base",
+    "buttress",
+    "chagrin",
+    "cacophony"
+   ],
+   "answer": 0,
+   "explanation": "base — not honest or good; having low quality or value.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"battery\" mean?",
+   "choices": [
+    "to put down; to disparage.",
+    "a large group of similar things.",
+    "apathetic; unconcerned.",
+    "a harsh, unharmonious sound."
+   ],
+   "answer": 1,
+   "explanation": "battery — a large group of similar things.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a large group of similar things.",
+   "choices": [
+    "attenuate",
+    "becalm",
+    "avaricious",
+    "battery"
+   ],
+   "answer": 3,
+   "explanation": "battery — a large group of similar things.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"bauble\" mean?",
+   "choices": [
+    "away from the correct path; into error.",
+    "a small, inexpensive piece of jewelry or toy.",
+    "assertive in a loud, arrogant way.",
+    "greedy."
+   ],
+   "answer": 1,
+   "explanation": "bauble — a small, inexpensive piece of jewelry or toy.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a small, inexpensive piece of jewelry or toy.",
+   "choices": [
+    "attenuate",
+    "bauble",
+    "behemoth",
+    "cadge"
+   ],
+   "answer": 1,
+   "explanation": "bauble — a small, inexpensive piece of jewelry or toy.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"baying\" mean?",
+   "choices": [
+    "clever.",
+    "related to a terrible event.",
+    "to coax.",
+    "shouting."
+   ],
+   "answer": 3,
+   "explanation": "baying — shouting.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: shouting.",
+   "choices": [
+    "battery",
+    "bellicose",
+    "baying",
+    "brazen"
+   ],
+   "answer": 2,
+   "explanation": "baying — shouting.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"beatific\" mean?",
+   "choices": [
+    "overly critical.",
+    "to surrender.",
+    "extremely happy.",
+    "abrupt; curt; harsh."
+   ],
+   "answer": 2,
+   "explanation": "beatific — extremely happy.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: extremely happy.",
+   "choices": [
+    "autonomous",
+    "bedlam",
+    "beatific",
+    "brusque"
+   ],
+   "answer": 2,
+   "explanation": "beatific — extremely happy.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"beatify\" mean?",
+   "choices": [
+    "was wordy/windy when speaking.",
+    "rustic; rural.",
+    "to bless; to make happy.",
+    "shortness of duration."
+   ],
+   "answer": 2,
+   "explanation": "beatify — to bless; to make happy.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to bless; to make happy.",
+   "choices": [
+    "avaricious",
+    "cajole",
+    "beatify",
+    "bilious"
+   ],
+   "answer": 2,
+   "explanation": "beatify — to bless; to make happy.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"becalm\" mean?",
+   "choices": [
+    "away from the correct path; into error.",
+    "togetherness.",
+    "to make motionless; to soothe.",
+    "to beg or get via begging."
+   ],
+   "answer": 2,
+   "explanation": "becalm — to make motionless; to soothe.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to make motionless; to soothe.",
+   "choices": [
+    "baying",
+    "bauble",
+    "becalm",
+    "beguile"
+   ],
+   "answer": 2,
+   "explanation": "becalm — to make motionless; to soothe.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"bedlam\" mean?",
+   "choices": [
+    "shortness of duration.",
+    "to screw up.",
+    "a state of uproar and confusion.",
+    "warlike; inclined to fight."
+   ],
+   "answer": 2,
+   "explanation": "bedlam — a state of uproar and confusion.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a state of uproar and confusion.",
+   "choices": [
+    "caricatured",
+    "bauble",
+    "bedlam",
+    "caterwaul"
+   ],
+   "answer": 2,
+   "explanation": "bedlam — a state of uproar and confusion.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"beguile\" mean?",
+   "choices": [
+    "to trick.",
+    "to increase the size of or to improve.",
+    "intellectual.",
+    "past."
+   ],
+   "answer": 0,
+   "explanation": "beguile — to trick.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to trick.",
+   "choices": [
+    "bedlam",
+    "avuncular",
+    "beguile",
+    "callous"
+   ],
+   "answer": 2,
+   "explanation": "beguile — to trick.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"behemoth\" mean?",
+   "choices": [
+    "A tendency to avoid or dislike.",
+    "plain; strict; serious; cold.",
+    "distorted, often comically.",
+    "something huge."
+   ],
+   "answer": 3,
+   "explanation": "behemoth — something huge.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: something huge.",
+   "choices": [
+    "behemoth",
+    "beleaguered",
+    "brusque",
+    "aver"
+   ],
+   "answer": 0,
+   "explanation": "behemoth — something huge.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"beleaguered\" mean?",
+   "choices": [
+    "distorted, often comically.",
+    "weary, tired, bothered.",
+    "to put down; to disparage.",
+    "past."
+   ],
+   "answer": 1,
+   "explanation": "beleaguered — weary, tired, bothered.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: weary, tired, bothered.",
+   "choices": [
+    "beleaguered",
+    "chagrin",
+    "chary",
+    "bonhomie"
+   ],
+   "answer": 0,
+   "explanation": "beleaguered — weary, tired, bothered.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"belied\" mean?",
+   "choices": [
+    "contradicted.",
+    "harmless.",
+    "practicing self-denial.",
+    "useless."
+   ],
+   "answer": 0,
+   "explanation": "belied — contradicted.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: contradicted.",
+   "choices": [
+    "calamitous",
+    "beguile",
+    "belied",
+    "brevity"
+   ],
+   "answer": 2,
+   "explanation": "belied — contradicted.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"belittle\" mean?",
+   "choices": [
+    "to put down; to disparage.",
+    "a state of uproar and confusion.",
+    "to make less severe.",
+    "unoriginal."
+   ],
+   "answer": 0,
+   "explanation": "belittle — to put down; to disparage.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to put down; to disparage.",
+   "choices": [
+    "belittle",
+    "bilious",
+    "assiduous",
+    "astray"
+   ],
+   "answer": 0,
+   "explanation": "belittle — to put down; to disparage.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"bellicose\" mean?",
+   "choices": [
+    "to coax.",
+    "warlike; inclined to fight.",
+    "rustic; rural.",
+    "to criticize severely."
+   ],
+   "answer": 1,
+   "explanation": "bellicose — warlike; inclined to fight.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: warlike; inclined to fight.",
+   "choices": [
+    "blase",
+    "austere",
+    "bellicose",
+    "cacophony"
+   ],
+   "answer": 2,
+   "explanation": "bellicose — warlike; inclined to fight.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"bemoan\" mean?",
+   "choices": [
+    "to mourn over; to express grief for.",
+    "to cry or to complain loudly.",
+    "a false show of bravery; swagger.",
+    "to state confidently; to declare."
+   ],
+   "answer": 0,
+   "explanation": "bemoan — to mourn over; to express grief for.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to mourn over; to express grief for.",
+   "choices": [
+    "celerity",
+    "blithe",
+    "bemoan",
+    "chary"
+   ],
+   "answer": 2,
+   "explanation": "bemoan — to mourn over; to express grief for.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"beneficence\" mean?",
+   "choices": [
+    "the quality of being kind or charitable.",
+    "happy, casual, unconcerned.",
+    "a benefit.",
+    "having impressive knowledge about a subject; confident."
+   ],
+   "answer": 0,
+   "explanation": "beneficence — the quality of being kind or charitable.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: the quality of being kind or charitable.",
+   "choices": [
+    "capricious",
+    "beneficence",
+    "cerebral",
+    "autonomous"
+   ],
+   "answer": 1,
+   "explanation": "beneficence — the quality of being kind or charitable.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"benign\" mean?",
+   "choices": [
+    "to mourn over; to express grief for.",
+    "harmless.",
+    "relating to the cause of something or causing something.",
+    "bad temper."
+   ],
+   "answer": 1,
+   "explanation": "benign — harmless.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: harmless.",
+   "choices": [
+    "baleful",
+    "astray",
+    "belittle",
+    "benign"
+   ],
+   "answer": 3,
+   "explanation": "benign — harmless.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"bereft\" mean?",
+   "choices": [
+    "a secure storage place or something in that place.",
+    "deprived or robbed of something.",
+    "unsympathetic; hard-hearted.",
+    "greedy."
+   ],
+   "answer": 1,
+   "explanation": "bereft — deprived or robbed of something.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: deprived or robbed of something.",
+   "choices": [
+    "battery",
+    "authoritative",
+    "bereft",
+    "bootless"
+   ],
+   "answer": 2,
+   "explanation": "bereft — deprived or robbed of something.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"beseech\" mean?",
+   "choices": [
+    "to beg or ask.",
+    "growing.",
+    "shamelessly bold.",
+    "plain; strict; serious; cold."
+   ],
+   "answer": 0,
+   "explanation": "beseech — to beg or ask.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to beg or ask.",
+   "choices": [
+    "beseech",
+    "cadge",
+    "bygone",
+    "beguile"
+   ],
+   "answer": 0,
+   "explanation": "beseech — to beg or ask.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"bifurcated\" mean?",
+   "choices": [
+    "to beg or ask.",
+    "split in two.",
+    "a small, inexpensive piece of jewelry or toy.",
+    "a large group of similar things."
+   ],
+   "answer": 1,
+   "explanation": "bifurcated — split in two.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: split in two.",
+   "choices": [
+    "bifurcated",
+    "bulwark",
+    "bootless",
+    "blithe"
+   ],
+   "answer": 0,
+   "explanation": "bifurcated — split in two.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"bilious\" mean?",
+   "choices": [
+    "useless.",
+    "a false report or rumor.",
+    "plain; strict; serious; cold.",
+    "bad-tempered."
+   ],
+   "answer": 3,
+   "explanation": "bilious — bad-tempered.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: bad-tempered.",
+   "choices": [
+    "aspiration",
+    "bilious",
+    "bereft",
+    "bellicose"
+   ],
+   "answer": 1,
+   "explanation": "bilious — bad-tempered.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"blase\" mean?",
+   "choices": [
+    "to mourn over; to express grief for.",
+    "devious; complicated.",
+    "a harsh, unharmonious sound.",
+    "apathetic; unconcerned."
+   ],
+   "answer": 3,
+   "explanation": "blase — apathetic; unconcerned.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: apathetic; unconcerned.",
+   "choices": [
+    "bulwark",
+    "bilious",
+    "blase",
+    "avaricious"
+   ],
+   "answer": 2,
+   "explanation": "blase — apathetic; unconcerned.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"blithe\" mean?",
+   "choices": [
+    "happy, casual, unconcerned.",
+    "to coax.",
+    "to annoy or pester.",
+    "A tendency to avoid or dislike."
+   ],
+   "answer": 0,
+   "explanation": "blithe — happy, casual, unconcerned.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: happy, casual, unconcerned.",
+   "choices": [
+    "belied",
+    "beatify",
+    "asperity",
+    "blithe"
+   ],
+   "answer": 3,
+   "explanation": "blithe — happy, casual, unconcerned.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"bloviated\" mean?",
+   "choices": [
+    "extremely happy.",
+    "deprived or robbed of something.",
+    "was wordy/windy when speaking.",
+    "fearlessly bold; arrogantly bold."
+   ],
+   "answer": 2,
+   "explanation": "bloviated — was wordy/windy when speaking.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: was wordy/windy when speaking.",
+   "choices": [
+    "brevity",
+    "assuage",
+    "bromide",
+    "bloviated"
+   ],
+   "answer": 3,
+   "explanation": "bloviated — was wordy/windy when speaking.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"bludgeon\" mean?",
+   "choices": [
+    "apathetic; unconcerned.",
+    "spacious.",
+    "growing.",
+    "to hit forcefully."
+   ],
+   "answer": 3,
+   "explanation": "bludgeon — to hit forcefully.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to hit forcefully.",
+   "choices": [
+    "beguile",
+    "bifurcated",
+    "burgeoning",
+    "bludgeon"
+   ],
+   "answer": 3,
+   "explanation": "bludgeon — to hit forcefully.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"bonhomie\" mean?",
+   "choices": [
+    "something to fear.",
+    "a pleasant and friendly mood.",
+    "impulsive; done without forethought.",
+    "majestic."
+   ],
+   "answer": 1,
+   "explanation": "bonhomie — a pleasant and friendly mood.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a pleasant and friendly mood.",
+   "choices": [
+    "bauble",
+    "bonhomie",
+    "boor",
+    "belittle"
+   ],
+   "answer": 1,
+   "explanation": "bonhomie — a pleasant and friendly mood.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"boon\" mean?",
+   "choices": [
+    "a benefit.",
+    "split in two.",
+    "the quality of being kind or charitable.",
+    "not honest or good; having low quality or value."
+   ],
+   "answer": 0,
+   "explanation": "boon — a benefit.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a benefit.",
+   "choices": [
+    "behemoth",
+    "boon",
+    "assiduous",
+    "bromide"
+   ],
+   "answer": 1,
+   "explanation": "boon — a benefit.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"boor\" mean?",
+   "choices": [
+    "to criticize harshly.",
+    "a small, inexpensive piece of jewelry or toy.",
+    "not honest or good; having low quality or value.",
+    "a crude person with rude, clumsy manners."
+   ],
+   "answer": 3,
+   "explanation": "boor — a crude person with rude, clumsy manners.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a crude person with rude, clumsy manners.",
+   "choices": [
+    "beatify",
+    "boor",
+    "banal",
+    "brevity"
+   ],
+   "answer": 1,
+   "explanation": "boor — a crude person with rude, clumsy manners.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"bootless\" mean?",
+   "choices": [
+    "away from the correct path; into error.",
+    "like an uncle.",
+    "unoriginal.",
+    "useless."
+   ],
+   "answer": 3,
+   "explanation": "bootless — useless.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: useless.",
+   "choices": [
+    "celerity",
+    "bootless",
+    "buttress",
+    "blase"
+   ],
+   "answer": 1,
+   "explanation": "bootless — useless.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"bowdlerize\" mean?",
+   "choices": [
+    "a large group of similar things.",
+    "to cut out all the offensive parts of a book.",
+    "a pleasant and friendly mood.",
+    "slanted to one side."
+   ],
+   "answer": 1,
+   "explanation": "bowdlerize — to cut out all the offensive parts of a book.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to cut out all the offensive parts of a book.",
+   "choices": [
+    "beguile",
+    "bravado",
+    "attenuate",
+    "bowdlerize"
+   ],
+   "answer": 3,
+   "explanation": "bowdlerize — to cut out all the offensive parts of a book.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"bravado\" mean?",
+   "choices": [
+    "clever.",
+    "clever.",
+    "a false show of bravery; swagger.",
+    "distorted, often comically."
+   ],
+   "answer": 2,
+   "explanation": "bravado — a false show of bravery; swagger.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a false show of bravery; swagger.",
+   "choices": [
+    "cadge",
+    "aspiration",
+    "beatify",
+    "bravado"
+   ],
+   "answer": 3,
+   "explanation": "bravado — a false show of bravery; swagger.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"brazen\" mean?",
+   "choices": [
+    "past.",
+    "to increase the size of or to improve.",
+    "shamelessly bold.",
+    "a crude person with rude, clumsy manners."
+   ],
+   "answer": 2,
+   "explanation": "brazen — shamelessly bold.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: shamelessly bold.",
+   "choices": [
+    "brazen",
+    "cerebral",
+    "censure",
+    "beneficence"
+   ],
+   "answer": 0,
+   "explanation": "brazen — shamelessly bold.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"brevity\" mean?",
+   "choices": [
+    "something huge.",
+    "a strong support or protection.",
+    "shortness of duration.",
+    "a false report or rumor."
+   ],
+   "answer": 2,
+   "explanation": "brevity — shortness of duration.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: shortness of duration.",
+   "choices": [
+    "askew",
+    "chary",
+    "brevity",
+    "beleaguered"
+   ],
+   "answer": 2,
+   "explanation": "brevity — shortness of duration.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"bromide\" mean?",
+   "choices": [
+    "devious; complicated.",
+    "clever.",
+    "a cliché or tired saying.",
+    "having impressive knowledge about a subject; confident."
+   ],
+   "answer": 2,
+   "explanation": "bromide — a cliché or tired saying.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a cliché or tired saying.",
+   "choices": [
+    "brazen",
+    "base",
+    "bromide",
+    "assuage"
+   ],
+   "answer": 2,
+   "explanation": "bromide — a cliché or tired saying.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"brusque\" mean?",
+   "choices": [
+    "abrupt; curt; harsh.",
+    "inexperienced; immature.",
+    "to beg or ask.",
+    "to fight for."
+   ],
+   "answer": 0,
+   "explanation": "brusque — abrupt; curt; harsh.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: abrupt; curt; harsh.",
+   "choices": [
+    "audacious",
+    "caricatured",
+    "cajole",
+    "brusque"
+   ],
+   "answer": 3,
+   "explanation": "brusque — abrupt; curt; harsh.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"bucolic\" mean?",
+   "choices": [
+    "a false claim intended to harm.",
+    "rustic; rural.",
+    "spacious.",
+    "a harsh, unharmonious sound."
+   ],
+   "answer": 1,
+   "explanation": "bucolic — rustic; rural.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: rustic; rural.",
+   "choices": [
+    "banal",
+    "bucolic",
+    "automaton",
+    "bumptious"
+   ],
+   "answer": 1,
+   "explanation": "bucolic — rustic; rural.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"bugbear\" mean?",
+   "choices": [
+    "a false show of bravery; swagger.",
+    "something to fear.",
+    "greedy.",
+    "extremely happy."
+   ],
+   "answer": 1,
+   "explanation": "bugbear — something to fear.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: something to fear.",
+   "choices": [
+    "authoritative",
+    "burgeoning",
+    "bugbear",
+    "callous"
+   ],
+   "answer": 2,
+   "explanation": "bugbear — something to fear.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"bulwark\" mean?",
+   "choices": [
+    "a strong support or protection.",
+    "to mourn over; to express grief for.",
+    "a state of uproar and confusion.",
+    "past."
+   ],
+   "answer": 0,
+   "explanation": "bulwark — a strong support or protection.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a strong support or protection.",
+   "choices": [
+    "bulwark",
+    "audacious",
+    "castigate",
+    "brevity"
+   ],
+   "answer": 0,
+   "explanation": "bulwark — a strong support or protection.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"bumptious\" mean?",
+   "choices": [
+    "to beg or get via begging.",
+    "distorted, often comically.",
+    "to surrender.",
+    "assertive in a loud, arrogant way."
+   ],
+   "answer": 3,
+   "explanation": "bumptious — assertive in a loud, arrogant way.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: assertive in a loud, arrogant way.",
+   "choices": [
+    "bumptious",
+    "callous",
+    "austere",
+    "cache"
+   ],
+   "answer": 0,
+   "explanation": "bumptious — assertive in a loud, arrogant way.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"bungle\" mean?",
+   "choices": [
+    "to screw up.",
+    "to put down; to disparage.",
+    "very pale.",
+    "to criticize severely."
+   ],
+   "answer": 0,
+   "explanation": "bungle — to screw up.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to screw up.",
+   "choices": [
+    "bungle",
+    "caricatured",
+    "champion",
+    "assail"
+   ],
+   "answer": 0,
+   "explanation": "bungle — to screw up.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"buoyant\" mean?",
+   "choices": [
+    "the quality of being kind or charitable.",
+    "happy; confident.",
+    "a harsh, unharmonious sound.",
+    "a large group of similar things."
+   ],
+   "answer": 1,
+   "explanation": "buoyant — happy; confident.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: happy; confident.",
+   "choices": [
+    "bugbear",
+    "buoyant",
+    "banal",
+    "cacophony"
+   ],
+   "answer": 1,
+   "explanation": "buoyant — happy; confident.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"burdensome\" mean?",
+   "choices": [
+    "operating independently.",
+    "togetherness.",
+    "oppressive; causing difficulty or worry.",
+    "a false show of bravery; swagger."
+   ],
+   "answer": 2,
+   "explanation": "burdensome — oppressive; causing difficulty or worry.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: oppressive; causing difficulty or worry.",
+   "choices": [
+    "banal",
+    "burdensome",
+    "baleful",
+    "belied"
+   ],
+   "answer": 1,
+   "explanation": "burdensome — oppressive; causing difficulty or worry.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"burgeoning\" mean?",
+   "choices": [
+    "shortness of duration.",
+    "a large group of similar things.",
+    "a pleasant and friendly mood.",
+    "growing."
+   ],
+   "answer": 3,
+   "explanation": "burgeoning — growing.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: growing.",
+   "choices": [
+    "burgeoning",
+    "avaricious",
+    "cajole",
+    "brazen"
+   ],
+   "answer": 0,
+   "explanation": "burgeoning — growing.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"buttress\" mean?",
+   "choices": [
+    "A tendency to avoid or dislike.",
+    "useless.",
+    "having impressive knowledge about a subject; confident.",
+    "a support."
+   ],
+   "answer": 3,
+   "explanation": "buttress — a support.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a support.",
+   "choices": [
+    "ascetic",
+    "banal",
+    "buttress",
+    "canny"
+   ],
+   "answer": 2,
+   "explanation": "buttress — a support.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"bygone\" mean?",
+   "choices": [
+    "past.",
+    "quickness.",
+    "to reduce.",
+    "to surrender."
+   ],
+   "answer": 0,
+   "explanation": "bygone — past.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: past.",
+   "choices": [
+    "cacophony",
+    "assuage",
+    "bygone",
+    "canard"
+   ],
+   "answer": 2,
+   "explanation": "bygone — past.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"byzantine\" mean?",
+   "choices": [
+    "devious; complicated.",
+    "past.",
+    "oppressive; causing difficulty or worry.",
+    "clever."
+   ],
+   "answer": 0,
+   "explanation": "byzantine — devious; complicated.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: devious; complicated.",
+   "choices": [
+    "camaraderie",
+    "byzantine",
+    "askew",
+    "bifurcated"
+   ],
+   "answer": 1,
+   "explanation": "byzantine — devious; complicated.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"cache\" mean?",
+   "choices": [
+    "to increase the size of or to improve.",
+    "a secure storage place or something in that place.",
+    "weary, tired, bothered.",
+    "favorable."
+   ],
+   "answer": 1,
+   "explanation": "cache — a secure storage place or something in that place.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a secure storage place or something in that place.",
+   "choices": [
+    "bucolic",
+    "bludgeon",
+    "cache",
+    "bungle"
+   ],
+   "answer": 2,
+   "explanation": "cache — a secure storage place or something in that place.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"cacophony\" mean?",
+   "choices": [
+    "majestic.",
+    "past.",
+    "a harsh, unharmonious sound.",
+    "operating independently."
+   ],
+   "answer": 2,
+   "explanation": "cacophony — a harsh, unharmonious sound.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a harsh, unharmonious sound.",
+   "choices": [
+    "capitulate",
+    "causal",
+    "augment",
+    "cacophony"
+   ],
+   "answer": 3,
+   "explanation": "cacophony — a harsh, unharmonious sound.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"cadge\" mean?",
+   "choices": [
+    "spacious.",
+    "to state confidently; to declare.",
+    "a strong support or protection.",
+    "to beg or get via begging."
+   ],
+   "answer": 3,
+   "explanation": "cadge — to beg or get via begging.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to beg or get via begging.",
+   "choices": [
+    "beseech",
+    "callous",
+    "cadge",
+    "cacophony"
+   ],
+   "answer": 2,
+   "explanation": "cadge — to beg or get via begging.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"cajole\" mean?",
+   "choices": [
+    "to coax.",
+    "weary, tired, bothered.",
+    "to make a saint (literal) or to put someone beyond reproach (figurative).",
+    "growing."
+   ],
+   "answer": 0,
+   "explanation": "cajole — to coax.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to coax.",
+   "choices": [
+    "cajole",
+    "august",
+    "battery",
+    "canonize"
+   ],
+   "answer": 0,
+   "explanation": "cajole — to coax.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"calamitous\" mean?",
+   "choices": [
+    "to state confidently; to declare.",
+    "intellectual.",
+    "majestic.",
+    "related to a terrible event."
+   ],
+   "answer": 3,
+   "explanation": "calamitous — related to a terrible event.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: related to a terrible event.",
+   "choices": [
+    "bygone",
+    "celerity",
+    "calamitous",
+    "bedlam"
+   ],
+   "answer": 2,
+   "explanation": "calamitous — related to a terrible event.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"callous\" mean?",
+   "choices": [
+    "impulsive; done without forethought.",
+    "contradicted.",
+    "to make less severe.",
+    "unsympathetic; hard-hearted."
+   ],
+   "answer": 3,
+   "explanation": "callous — unsympathetic; hard-hearted.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: unsympathetic; hard-hearted.",
+   "choices": [
+    "beleaguered",
+    "callous",
+    "camaraderie",
+    "beatify"
+   ],
+   "answer": 1,
+   "explanation": "callous — unsympathetic; hard-hearted.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"callow\" mean?",
+   "choices": [
+    "one who acts in a robotic way.",
+    "inexperienced; immature.",
+    "a small, inexpensive piece of jewelry or toy.",
+    "clever."
+   ],
+   "answer": 1,
+   "explanation": "callow — inexperienced; immature.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: inexperienced; immature.",
+   "choices": [
+    "bugbear",
+    "callow",
+    "capricious",
+    "asperity"
+   ],
+   "answer": 1,
+   "explanation": "callow — inexperienced; immature.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"calumnious\" mean?",
+   "choices": [
+    "slanderous, defamatory, an untrue statement intended to injure one's reputation.",
+    "a crude person with rude, clumsy manners.",
+    "a benefit.",
+    "distorted, often comically."
+   ],
+   "answer": 0,
+   "explanation": "calumnious — slanderous, defamatory, an untrue statement intended to injure one's reputation.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: slanderous, defamatory, an untrue statement intended to injure one's reputation.",
+   "choices": [
+    "brazen",
+    "askew",
+    "calumnious",
+    "boor"
+   ],
+   "answer": 2,
+   "explanation": "calumnious — slanderous, defamatory, an untrue statement intended to injure one's reputation.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"camaraderie\" mean?",
+   "choices": [
+    "oppressive; causing difficulty or worry.",
+    "togetherness.",
+    "shamelessly bold.",
+    "apathetic; unconcerned."
+   ],
+   "answer": 1,
+   "explanation": "camaraderie — togetherness.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: togetherness.",
+   "choices": [
+    "camaraderie",
+    "attenuate",
+    "bemoan",
+    "bulwark"
+   ],
+   "answer": 0,
+   "explanation": "camaraderie — togetherness.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"canard\" mean?",
+   "choices": [
+    "a false report or rumor.",
+    "to hit forcefully.",
+    "happy, casual, unconcerned.",
+    "distress caused by disappointment."
+   ],
+   "answer": 0,
+   "explanation": "canard — a false report or rumor.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a false report or rumor.",
+   "choices": [
+    "bungle",
+    "chary",
+    "beneficence",
+    "canard"
+   ],
+   "answer": 3,
+   "explanation": "canard — a false report or rumor.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"canny\" mean?",
+   "choices": [
+    "to make less severe.",
+    "shortness of duration.",
+    "clever.",
+    "deprived or robbed of something."
+   ],
+   "answer": 2,
+   "explanation": "canny — clever.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: clever.",
+   "choices": [
+    "bereft",
+    "canny",
+    "bromide",
+    "capacious"
+   ],
+   "answer": 1,
+   "explanation": "canny — clever.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"canonize\" mean?",
+   "choices": [
+    "bad temper.",
+    "to annoy or pester.",
+    "very cautious.",
+    "to make a saint (literal) or to put someone beyond reproach (figurative)."
+   ],
+   "answer": 3,
+   "explanation": "canonize — to make a saint (literal) or to put someone beyond reproach (figurative).",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to make a saint (literal) or to put someone beyond reproach (figurative).",
+   "choices": [
+    "ashen",
+    "bromide",
+    "canonize",
+    "canny"
+   ],
+   "answer": 2,
+   "explanation": "canonize — to make a saint (literal) or to put someone beyond reproach (figurative).",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"capacious\" mean?",
+   "choices": [
+    "like an uncle.",
+    "bad-tempered.",
+    "a large group of similar things.",
+    "spacious."
+   ],
+   "answer": 3,
+   "explanation": "capacious — spacious.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: spacious.",
+   "choices": [
+    "aspersion",
+    "callow",
+    "capacious",
+    "camaraderie"
+   ],
+   "answer": 2,
+   "explanation": "capacious — spacious.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"capitulate\" mean?",
+   "choices": [
+    "to bless; to make happy.",
+    "to surrender.",
+    "to criticize harshly.",
+    "away from the correct path; into error."
+   ],
+   "answer": 1,
+   "explanation": "capitulate — to surrender.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to surrender.",
+   "choices": [
+    "bygone",
+    "callous",
+    "canny",
+    "capitulate"
+   ],
+   "answer": 3,
+   "explanation": "capitulate — to surrender.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"capricious\" mean?",
+   "choices": [
+    "something huge.",
+    "deprived or robbed of something.",
+    "impulsive; done without forethought.",
+    "to annoy or pester."
+   ],
+   "answer": 2,
+   "explanation": "capricious — impulsive; done without forethought.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: impulsive; done without forethought.",
+   "choices": [
+    "bromide",
+    "capricious",
+    "benign",
+    "byzantine"
+   ],
+   "answer": 1,
+   "explanation": "capricious — impulsive; done without forethought.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"captious\" mean?",
+   "choices": [
+    "overly critical.",
+    "to put down; to disparage.",
+    "a cliché or tired saying.",
+    "to bless; to make happy."
+   ],
+   "answer": 0,
+   "explanation": "captious — overly critical.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: overly critical.",
+   "choices": [
+    "bygone",
+    "ashen",
+    "causal",
+    "captious"
+   ],
+   "answer": 3,
+   "explanation": "captious — overly critical.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"cardinal\" mean?",
+   "choices": [
+    "to make motionless; to soothe.",
+    "of main importance.",
+    "shamelessly bold.",
+    "clever."
+   ],
+   "answer": 1,
+   "explanation": "cardinal — of main importance.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: of main importance.",
+   "choices": [
+    "bungle",
+    "cardinal",
+    "audacious",
+    "assuage"
+   ],
+   "answer": 1,
+   "explanation": "cardinal — of main importance.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"caricatured\" mean?",
+   "choices": [
+    "inexperienced; immature.",
+    "happy; confident.",
+    "spacious.",
+    "distorted, often comically."
+   ],
+   "answer": 3,
+   "explanation": "caricatured — distorted, often comically.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: distorted, often comically.",
+   "choices": [
+    "caricatured",
+    "capacious",
+    "cache",
+    "bravado"
+   ],
+   "answer": 0,
+   "explanation": "caricatured — distorted, often comically.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"castigate\" mean?",
+   "choices": [
+    "growing.",
+    "relating to the cause of something or causing something.",
+    "to reduce.",
+    "to criticize severely."
+   ],
+   "answer": 3,
+   "explanation": "castigate — to criticize severely.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to criticize severely.",
+   "choices": [
+    "callow",
+    "castigate",
+    "buoyant",
+    "aspiration"
+   ],
+   "answer": 1,
+   "explanation": "castigate — to criticize severely.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"caterwaul\" mean?",
+   "choices": [
+    "to cry or to complain loudly.",
+    "unoriginal.",
+    "majestic.",
+    "to criticize severely."
+   ],
+   "answer": 0,
+   "explanation": "caterwaul — to cry or to complain loudly.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to cry or to complain loudly.",
+   "choices": [
+    "canny",
+    "caterwaul",
+    "cadge",
+    "aspersion"
+   ],
+   "answer": 1,
+   "explanation": "caterwaul — to cry or to complain loudly.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"causal\" mean?",
+   "choices": [
+    "a false report or rumor.",
+    "relating to the cause of something or causing something.",
+    "overly critical.",
+    "quickness."
+   ],
+   "answer": 1,
+   "explanation": "causal — relating to the cause of something or causing something.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: relating to the cause of something or causing something.",
+   "choices": [
+    "bromide",
+    "baying",
+    "causal",
+    "beleaguered"
+   ],
+   "answer": 2,
+   "explanation": "causal — relating to the cause of something or causing something.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"celerity\" mean?",
+   "choices": [
+    "was wordy/windy when speaking.",
+    "to beg or get via begging.",
+    "unsympathetic; hard-hearted.",
+    "quickness."
+   ],
+   "answer": 3,
+   "explanation": "celerity — quickness.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: quickness.",
+   "choices": [
+    "bucolic",
+    "brusque",
+    "celerity",
+    "burdensome"
+   ],
+   "answer": 2,
+   "explanation": "celerity — quickness.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"censure\" mean?",
+   "choices": [
+    "to criticize severely.",
+    "to criticize harshly.",
+    "something to fear.",
+    "practicing self-denial."
+   ],
+   "answer": 1,
+   "explanation": "censure — to criticize harshly.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to criticize harshly.",
+   "choices": [
+    "bowdlerize",
+    "byzantine",
+    "censure",
+    "bungle"
+   ],
+   "answer": 2,
+   "explanation": "censure — to criticize harshly.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"cerebral\" mean?",
+   "choices": [
+    "to beg or ask.",
+    "a support.",
+    "intellectual.",
+    "assertive in a loud, arrogant way."
+   ],
+   "answer": 2,
+   "explanation": "cerebral — intellectual.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: intellectual.",
+   "choices": [
+    "bugbear",
+    "cerebral",
+    "attenuate",
+    "battery"
+   ],
+   "answer": 1,
+   "explanation": "cerebral — intellectual.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"chagrin\" mean?",
+   "choices": [
+    "happy, casual, unconcerned.",
+    "distress caused by disappointment.",
+    "away from the correct path; into error.",
+    "to annoy or pester."
+   ],
+   "answer": 1,
+   "explanation": "chagrin — distress caused by disappointment.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: distress caused by disappointment.",
+   "choices": [
+    "cajole",
+    "bilious",
+    "chagrin",
+    "calamitous"
+   ],
+   "answer": 2,
+   "explanation": "chagrin — distress caused by disappointment.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"champion\" mean?",
+   "choices": [
+    "unoriginal.",
+    "to fight for.",
+    "one who acts in a robotic way.",
+    "togetherness."
+   ],
+   "answer": 1,
+   "explanation": "champion — to fight for.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to fight for.",
+   "choices": [
+    "caterwaul",
+    "cacophony",
+    "champion",
+    "astray"
+   ],
+   "answer": 2,
+   "explanation": "champion — to fight for.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"chary\" mean?",
+   "choices": [
+    "to beg or ask.",
+    "clever.",
+    "very cautious.",
+    "a false claim intended to harm."
+   ],
+   "answer": 2,
+   "explanation": "chary — very cautious.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: very cautious.",
+   "choices": [
+    "authoritative",
+    "chary",
+    "audacious",
+    "bloviated"
+   ],
+   "answer": 1,
+   "explanation": "chary — very cautious.",
+   "source": "GRE Vocab Capacity · A–C",
+   "topic": "A–C",
+   "topic_n": 1
+  }
+ ]
+}

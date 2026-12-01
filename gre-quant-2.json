@@ -1,0 +1,223 @@
+{
+  "questions": [
+    {
+      "question": "a and b are integers such that a < b < 0.\nQuantity A: a²\nQuantity B: b²",
+      "choices": [
+        "Quantity A is greater.",
+        "Quantity B is greater.",
+        "The two quantities are equal.",
+        "The relationship cannot be determined from the information given."
+      ],
+      "answer": 0,
+      "explanation": "Because a < b < 0, a is farther from 0 than b, so |a| > |b|. Squaring preserves the order of absolute values, so a² > b². For example, a = −5 and b = −2 give 25 > 4. Quantity A is greater.",
+      "source": "GRE General Test — Quantitative Reasoning, Section 2",
+      "topic": "Quantitative Comparison",
+      "topic_n": 1
+    },
+    {
+      "question": "Line ℓ passes through the points (0, 2) and (3, 8). Line m passes through the points (0, 0) and (2, 5).\nQuantity A: The slope of line ℓ\nQuantity B: The slope of line m",
+      "choices": [
+        "Quantity A is greater.",
+        "Quantity B is greater.",
+        "The two quantities are equal.",
+        "The relationship cannot be determined from the information given."
+      ],
+      "answer": 1,
+      "explanation": "Quantity A: the slope of line ℓ is (8 − 2)/(3 − 0) = 6/3 = 2. Quantity B: the slope of line m is (5 − 0)/(2 − 0) = 5/2 = 2.5. Since 2.5 > 2, Quantity B is greater.",
+      "source": "GRE General Test — Quantitative Reasoning, Section 2",
+      "topic": "Quantitative Comparison",
+      "topic_n": 1
+    },
+    {
+      "question": "Quantity A: 5/8\nQuantity B: 7/11",
+      "choices": [
+        "Quantity A is greater.",
+        "Quantity B is greater.",
+        "The two quantities are equal.",
+        "The relationship cannot be determined from the information given."
+      ],
+      "answer": 1,
+      "explanation": "Compare by cross-multiplying: 5 × 11 = 55 and 7 × 8 = 56. Since 55 < 56, 5/8 < 7/11. Quantity B is greater.",
+      "source": "GRE General Test — Quantitative Reasoning, Section 2",
+      "topic": "Quantitative Comparison",
+      "topic_n": 1
+    },
+    {
+      "question": "The average (arithmetic mean) of a and b is 10, and a > b.\nQuantity A: a\nQuantity B: 10",
+      "choices": [
+        "Quantity A is greater.",
+        "Quantity B is greater.",
+        "The two quantities are equal.",
+        "The relationship cannot be determined from the information given."
+      ],
+      "answer": 0,
+      "explanation": "Since the average of a and b is 10, a + b = 20. If a were 10 or less, then b < a would force a + b < 20, a contradiction. So a > 10, and Quantity A is greater. (Example: a = 13, b = 7.)",
+      "source": "GRE General Test — Quantitative Reasoning, Section 2",
+      "topic": "Quantitative Comparison",
+      "topic_n": 1
+    },
+    {
+      "question": "Maria is 3 times as old as her son. In 12 years, Maria will be twice as old as her son. How old is Maria now?",
+      "choices": [
+        "24",
+        "30",
+        "36",
+        "42",
+        "48"
+      ],
+      "answer": 2,
+      "explanation": "Let the son's current age be s; then Maria's age is 3s. In 12 years: 3s + 12 = 2(s + 12), so 3s + 12 = 2s + 24 and s = 12. Maria is 3(12) = 36 years old. Check: in 12 years they will be 48 and 24, and 48 = 2 × 24.",
+      "source": "GRE General Test — Quantitative Reasoning, Section 2",
+      "topic": "Problem Solving",
+      "topic_n": 2
+    },
+    {
+      "question": "A ladder 13 feet long leans against a vertical wall. The base of the ladder is 5 feet from the wall. How many feet above the ground does the top of the ladder reach?",
+      "choices": [
+        "8",
+        "10",
+        "11",
+        "12",
+        "14"
+      ],
+      "answer": 3,
+      "explanation": "The ladder, the wall, and the ground form a right triangle with hypotenuse 13 and one leg 5. The other leg is √(13² − 5²) = √(169 − 25) = √144 = 12 feet.",
+      "source": "GRE General Test — Quantitative Reasoning, Section 2",
+      "topic": "Problem Solving",
+      "topic_n": 2
+    },
+    {
+      "question": "A solution is made by mixing alcohol and water in the ratio 2 to 3, by volume. If the total volume of the solution is 45 liters, how many liters of alcohol are in the solution?",
+      "choices": [
+        "12",
+        "15",
+        "18",
+        "27",
+        "30"
+      ],
+      "answer": 2,
+      "explanation": "The mixture has 2 + 3 = 5 equal parts, each of 45/5 = 9 liters. Alcohol accounts for 2 parts: 2 × 9 = 18 liters.",
+      "source": "GRE General Test — Quantitative Reasoning, Section 2",
+      "topic": "Problem Solving",
+      "topic_n": 2
+    },
+    {
+      "question": "Which of the following is the equation of a line with slope −2 and y-intercept 3?",
+      "choices": [
+        "y = 2x + 3",
+        "y = −2x + 3",
+        "y = −2x − 3",
+        "y = 3x − 2",
+        "y = −3x + 2"
+      ],
+      "answer": 1,
+      "explanation": "In slope-intercept form, y = mx + b, where m is the slope and b is the y-intercept. With m = −2 and b = 3, the equation is y = −2x + 3.",
+      "source": "GRE General Test — Quantitative Reasoning, Section 2",
+      "topic": "Problem Solving",
+      "topic_n": 2
+    },
+    {
+      "question": "Which of the following has the greatest value?",
+      "choices": [
+        "2⁹",
+        "3⁶",
+        "10³",
+        "5⁴",
+        "4⁵"
+      ],
+      "answer": 4,
+      "explanation": "Compute each value: 2⁹ = 512; 3⁶ = 729; 10³ = 1,000; 5⁴ = 625; 4⁵ = 1,024. The greatest is 4⁵ = 1,024.",
+      "source": "GRE General Test — Quantitative Reasoning, Section 2",
+      "topic": "Problem Solving",
+      "topic_n": 2
+    },
+    {
+      "question": "A cylindrical tank has a radius of 3 meters and a height of 10 meters. What is the volume of the tank, in cubic meters?",
+      "choices": [
+        "30π",
+        "60π",
+        "90π",
+        "180π",
+        "300π"
+      ],
+      "answer": 2,
+      "explanation": "The volume of a cylinder is V = πr²h = π(3²)(10) = π(9)(10) = 90π cubic meters.",
+      "source": "GRE General Test — Quantitative Reasoning, Section 2",
+      "topic": "Problem Solving",
+      "topic_n": 2
+    },
+    {
+      "question": "The price of a car increased from $16,000 to $18,400. By what percent did the price increase?",
+      "choices": [
+        "12",
+        "13",
+        "15",
+        "18"
+      ],
+      "answer": 2,
+      "explanation": "The increase is 18,400 − 16,000 = 2,400. As a percent of the original price, 2,400/16,000 = 0.15 = 15%. Check: 16,000 × 1.15 = 18,400.",
+      "source": "GRE General Test — Quantitative Reasoning, Section 2",
+      "topic": "Numeric Entry",
+      "topic_n": 3
+    },
+    {
+      "question": "If (x + 3)(x − 2) = 0 and x > 0, what is the value of x?",
+      "choices": [
+        "0",
+        "3",
+        "−3",
+        "2"
+      ],
+      "answer": 3,
+      "explanation": "The product is zero when either factor is zero: x + 3 = 0 gives x = −3, and x − 2 = 0 gives x = 2. Since x > 0, x = 2.",
+      "source": "GRE General Test — Quantitative Reasoning, Section 2",
+      "topic": "Numeric Entry",
+      "topic_n": 3
+    },
+    {
+      "question": "The table shows the number of employees in three departments of a company in 2020 and 2024.\nDepartment — 2020 — 2024\nSales — 40 — 52\nEngineering — 60 — 75\nSupport — 30 — 24\nBy what percent did the number of employees in the Sales department increase from 2020 to 2024?",
+      "choices": [
+        "12%",
+        "20%",
+        "25%",
+        "30%",
+        "40%"
+      ],
+      "answer": 3,
+      "explanation": "Sales grew from 40 to 52, an increase of 12. Percent increase = 12/40 = 0.30 = 30%. Check: 40 × 1.30 = 52.",
+      "source": "GRE General Test — Quantitative Reasoning, Section 2",
+      "topic": "Data Interpretation",
+      "topic_n": 4
+    },
+    {
+      "question": "The table shows the number of employees in three departments of a company in 2020 and 2024.\nDepartment — 2020 — 2024\nSales — 40 — 52\nEngineering — 60 — 75\nSupport — 30 — 24\nIn 2024, the number of employees in the Engineering department was approximately what percent of the total number of employees in the three departments?",
+      "choices": [
+        "40%",
+        "45%",
+        "50%",
+        "55%",
+        "60%"
+      ],
+      "answer": 2,
+      "explanation": "The 2024 total is 52 + 75 + 24 = 151. Engineering's share is 75/151 ≈ 0.497, or about 50%.",
+      "source": "GRE General Test — Quantitative Reasoning, Section 2",
+      "topic": "Data Interpretation",
+      "topic_n": 4
+    },
+    {
+      "question": "The table shows the number of employees in three departments of a company in 2020 and 2024.\nDepartment — 2020 — 2024\nSales — 40 — 52\nEngineering — 60 — 75\nSupport — 30 — 24\nWhich department had the greatest percent increase in the number of employees from 2020 to 2024?",
+      "choices": [
+        "Sales",
+        "Engineering",
+        "Support",
+        "Sales and Engineering tied for the greatest percent increase",
+        "It cannot be determined from the information given"
+      ],
+      "answer": 0,
+      "explanation": "Sales: (52 − 40)/40 = 30% increase. Engineering: (75 − 60)/60 = 25% increase. Support: (24 − 30)/30 = a 20% decrease. The greatest percent increase was in Sales.",
+      "source": "GRE General Test — Quantitative Reasoning, Section 2",
+      "topic": "Data Interpretation",
+      "topic_n": 4
+    }
+  ]
+}

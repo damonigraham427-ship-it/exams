@@ -1,0 +1,2804 @@
+{
+ "questions": [
+  {
+   "question": "What does \"demean\" mean?",
+   "choices": [
+    "to lessen the concentration of.",
+    "varied.",
+    "to lower in character, status, or reputation.",
+    "sad; mournful."
+   ],
+   "answer": 2,
+   "explanation": "demean — to lower in character, status, or reputation.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to lower in character, status, or reputation.",
+   "choices": [
+    "disconcert",
+    "demean",
+    "descry",
+    "dormant"
+   ],
+   "answer": 1,
+   "explanation": "demean — to lower in character, status, or reputation.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"demeanor\" mean?",
+   "choices": [
+    "force; power.",
+    "one’s appearance and behavior.",
+    "bad in an obvious way.",
+    "cruelly strict."
+   ],
+   "answer": 1,
+   "explanation": "demeanor — one’s appearance and behavior.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: one’s appearance and behavior.",
+   "choices": [
+    "denuded",
+    "demeanor",
+    "desecrate",
+    "egregious"
+   ],
+   "answer": 1,
+   "explanation": "demeanor — one’s appearance and behavior.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"demotic\" mean?",
+   "choices": [
+    "popular; common.",
+    "tending to procrastinate.",
+    "not passionate / interested.",
+    "to make fun of."
+   ],
+   "answer": 0,
+   "explanation": "demotic — popular; common.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: popular; common.",
+   "choices": [
+    "demotic",
+    "emphatic",
+    "distension",
+    "devolve"
+   ],
+   "answer": 0,
+   "explanation": "demotic — popular; common.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"demur\" mean?",
+   "choices": [
+    "deceptive.",
+    "effective.",
+    "to object.",
+    "stubborn determination."
+   ],
+   "answer": 2,
+   "explanation": "demur — to object.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to object.",
+   "choices": [
+    "devout",
+    "emphatic",
+    "demeanor",
+    "demur"
+   ],
+   "answer": 3,
+   "explanation": "demur — to object.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"denigrate\" mean?",
+   "choices": [
+    "to notice subtle variations.",
+    "inclined to argue.",
+    "disuse.",
+    "to attack the reputation of or to put down."
+   ],
+   "answer": 3,
+   "explanation": "denigrate — to attack the reputation of or to put down.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to attack the reputation of or to put down.",
+   "choices": [
+    "denigrate",
+    "disconcert",
+    "dwindle",
+    "dyspeptic"
+   ],
+   "answer": 0,
+   "explanation": "denigrate — to attack the reputation of or to put down.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"denizen\" mean?",
+   "choices": [
+    "a difference, divergence, or disagreement.",
+    "tending to procrastinate.",
+    "inhabitant; one who is often at a place.",
+    "shameless boldness."
+   ],
+   "answer": 2,
+   "explanation": "denizen — inhabitant; one who is often at a place.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: inhabitant; one who is often at a place.",
+   "choices": [
+    "denizen",
+    "dudgeon",
+    "desiccated",
+    "deplete"
+   ],
+   "answer": 0,
+   "explanation": "denizen — inhabitant; one who is often at a place.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"denuded\" mean?",
+   "choices": [
+    "timid.",
+    "to mislead, hide or conceal.",
+    "stripped bare.",
+    "a departure from the main topic."
+   ],
+   "answer": 2,
+   "explanation": "denuded — stripped bare.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: stripped bare.",
+   "choices": [
+    "denuded",
+    "disseminated",
+    "disgruntled",
+    "devolve"
+   ],
+   "answer": 0,
+   "explanation": "denuded — stripped bare.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"depiction\" mean?",
+   "choices": [
+    "grumpy.",
+    "a representation.",
+    "in a difficult situation.",
+    "so flimsy as to be see-through."
+   ],
+   "answer": 1,
+   "explanation": "depiction — a representation.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a representation.",
+   "choices": [
+    "dyspeptic",
+    "dolorous",
+    "depiction",
+    "diffident"
+   ],
+   "answer": 2,
+   "explanation": "depiction — a representation.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"deplete\" mean?",
+   "choices": [
+    "an invisible, often harmful, vapor.",
+    "to make fun of.",
+    "effective.",
+    "to use up."
+   ],
+   "answer": 3,
+   "explanation": "deplete — to use up.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to use up.",
+   "choices": [
+    "embroiled",
+    "deplete",
+    "didactic",
+    "droll"
+   ],
+   "answer": 1,
+   "explanation": "deplete — to use up.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"deplore\" mean?",
+   "choices": [
+    "bad in an obvious way.",
+    "a difference, divergence, or disagreement.",
+    "to hate.",
+    "to make fun of."
+   ],
+   "answer": 2,
+   "explanation": "deplore — to hate.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to hate.",
+   "choices": [
+    "efficacious",
+    "deplore",
+    "distension",
+    "emancipate"
+   ],
+   "answer": 1,
+   "explanation": "deplore — to hate.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"depredate\" mean?",
+   "choices": [
+    "without strength or vitality; weak; soft.",
+    "to take by force; to ravage; to ruin.",
+    "to attack the reputation of or to put down.",
+    "to make fun of."
+   ],
+   "answer": 1,
+   "explanation": "depredate — to take by force; to ravage; to ruin.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to take by force; to ravage; to ruin.",
+   "choices": [
+    "eclectic",
+    "disparate",
+    "depredate",
+    "dilute"
+   ],
+   "answer": 2,
+   "explanation": "depredate — to take by force; to ravage; to ruin.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"deride\" mean?",
+   "choices": [
+    "daily; of the daytime.",
+    "blossoming.",
+    "to take apart or destroy.",
+    "to make fun of."
+   ],
+   "answer": 3,
+   "explanation": "deride — to make fun of.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to make fun of.",
+   "choices": [
+    "discriminate",
+    "devolve",
+    "deride",
+    "desuetude"
+   ],
+   "answer": 2,
+   "explanation": "deride — to make fun of.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"derivative\" mean?",
+   "choices": [
+    "praise.",
+    "excitedly enthusiastic.",
+    "an invisible, often harmful, vapor.",
+    "lacking originality."
+   ],
+   "answer": 3,
+   "explanation": "derivative — lacking originality.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: lacking originality.",
+   "choices": [
+    "disgruntled",
+    "derivative",
+    "despoiled",
+    "embroiled"
+   ],
+   "answer": 1,
+   "explanation": "derivative — lacking originality.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"descry\" mean?",
+   "choices": [
+    "skill; good coordination.",
+    "not passionate / interested.",
+    "to catch sight of; to discover.",
+    "tiring."
+   ],
+   "answer": 2,
+   "explanation": "descry — to catch sight of; to discover.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to catch sight of; to discover.",
+   "choices": [
+    "dilatory",
+    "encroaching",
+    "descry",
+    "dupe"
+   ],
+   "answer": 2,
+   "explanation": "descry — to catch sight of; to discover.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"desecrate\" mean?",
+   "choices": [
+    "poorly written verse.",
+    "to violate something sacred.",
+    "force; power.",
+    "to trick."
+   ],
+   "answer": 1,
+   "explanation": "desecrate — to violate something sacred.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to violate something sacred.",
+   "choices": [
+    "desecrate",
+    "divergent",
+    "demean",
+    "doctrinaire"
+   ],
+   "answer": 0,
+   "explanation": "desecrate — to violate something sacred.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"desiccated\" mean?",
+   "choices": [
+    "to insult or put down.",
+    "a departure from the main topic.",
+    "tending to procrastinate.",
+    "dried out."
+   ],
+   "answer": 3,
+   "explanation": "desiccated — dried out.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: dried out.",
+   "choices": [
+    "desiccated",
+    "despot",
+    "dormant",
+    "egalitarian"
+   ],
+   "answer": 0,
+   "explanation": "desiccated — dried out.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"despoiled\" mean?",
+   "choices": [
+    "an invisible, often harmful, vapor.",
+    "gloomy; stern.",
+    "to lessen the concentration of.",
+    "stripped of value."
+   ],
+   "answer": 3,
+   "explanation": "despoiled — stripped of value.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: stripped of value.",
+   "choices": [
+    "despoiled",
+    "dither",
+    "depiction",
+    "dispatch"
+   ],
+   "answer": 0,
+   "explanation": "despoiled — stripped of value.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"despot\" mean?",
+   "choices": [
+    "individually distinct; separate.",
+    "a representation.",
+    "to stress out from indecision.",
+    "an all-powerful ruler."
+   ],
+   "answer": 3,
+   "explanation": "despot — an all-powerful ruler.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: an all-powerful ruler.",
+   "choices": [
+    "discreet",
+    "dither",
+    "despot",
+    "dispassionate"
+   ],
+   "answer": 2,
+   "explanation": "despot — an all-powerful ruler.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"desuetude\" mean?",
+   "choices": [
+    "gloomy; stern.",
+    "disuse.",
+    "an angry speech.",
+    "moving in different directions."
+   ],
+   "answer": 1,
+   "explanation": "desuetude — disuse.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: disuse.",
+   "choices": [
+    "emollient",
+    "desuetude",
+    "despoiled",
+    "diurnal"
+   ],
+   "answer": 1,
+   "explanation": "desuetude — disuse.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"deteriorate\" mean?",
+   "choices": [
+    "skill; good coordination.",
+    "weird; eerie.",
+    "to worsen over time.",
+    "to make fun of."
+   ],
+   "answer": 2,
+   "explanation": "deteriorate — to worsen over time.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to worsen over time.",
+   "choices": [
+    "embellish",
+    "deteriorate",
+    "egregious",
+    "deplore"
+   ],
+   "answer": 1,
+   "explanation": "deteriorate — to worsen over time.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"devoid\" mean?",
+   "choices": [
+    "distinct; different.",
+    "to free.",
+    "completely lacking.",
+    "to mislead, hide or conceal."
+   ],
+   "answer": 2,
+   "explanation": "devoid — completely lacking.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: completely lacking.",
+   "choices": [
+    "desuetude",
+    "dispatch",
+    "devoid",
+    "denuded"
+   ],
+   "answer": 2,
+   "explanation": "devoid — completely lacking.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"devolve\" mean?",
+   "choices": [
+    "to become less advanced over time.",
+    "to use up.",
+    "stubborn determination.",
+    "spread out."
+   ],
+   "answer": 0,
+   "explanation": "devolve — to become less advanced over time.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to become less advanced over time.",
+   "choices": [
+    "devolve",
+    "egregious",
+    "desiccated",
+    "dismissive"
+   ],
+   "answer": 0,
+   "explanation": "devolve — to become less advanced over time.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"devout\" mean?",
+   "choices": [
+    "moving in different directions.",
+    "deeply religious or loyal.",
+    "dried out.",
+    "to violate something sacred."
+   ],
+   "answer": 1,
+   "explanation": "devout — deeply religious or loyal.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: deeply religious or loyal.",
+   "choices": [
+    "devout",
+    "encomium",
+    "dogmatic",
+    "divisive"
+   ],
+   "answer": 0,
+   "explanation": "devout — deeply religious or loyal.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"dexterity\" mean?",
+   "choices": [
+    "to confuse or frustrate.",
+    "mysterious, unpredictable.",
+    "skill; good coordination.",
+    "shameless boldness."
+   ],
+   "answer": 2,
+   "explanation": "dexterity — skill; good coordination.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: skill; good coordination.",
+   "choices": [
+    "dint",
+    "demotic",
+    "effaced",
+    "dexterity"
+   ],
+   "answer": 3,
+   "explanation": "dexterity — skill; good coordination.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"diabolical\" mean?",
+   "choices": [
+    "deeply religious or loyal.",
+    "devilish.",
+    "soothing.",
+    "two-part, polarity, contrast."
+   ],
+   "answer": 1,
+   "explanation": "diabolical — devilish.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: devilish.",
+   "choices": [
+    "dire",
+    "empirical",
+    "diabolical",
+    "discriminate"
+   ],
+   "answer": 2,
+   "explanation": "diabolical — devilish.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"diaphanous\" mean?",
+   "choices": [
+    "made less visible.",
+    "to worsen over time.",
+    "desparate.",
+    "so flimsy as to be see-through."
+   ],
+   "answer": 3,
+   "explanation": "diaphanous — so flimsy as to be see-through.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: so flimsy as to be see-through.",
+   "choices": [
+    "diaphanous",
+    "embryonic",
+    "encroaching",
+    "derivative"
+   ],
+   "answer": 0,
+   "explanation": "diaphanous — so flimsy as to be see-through.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"diatribe\" mean?",
+   "choices": [
+    "an invisible, often harmful, vapor.",
+    "an angry speech.",
+    "to use up.",
+    "an all-powerful ruler."
+   ],
+   "answer": 1,
+   "explanation": "diatribe — an angry speech.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: an angry speech.",
+   "choices": [
+    "diatribe",
+    "effusive",
+    "efflorescence",
+    "denizen"
+   ],
+   "answer": 0,
+   "explanation": "diatribe — an angry speech.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"dichotomy\" mean?",
+   "choices": [
+    "two-part, polarity, contrast.",
+    "shameless boldness.",
+    "swelling.",
+    "showing rejection and contempt for."
+   ],
+   "answer": 0,
+   "explanation": "dichotomy — two-part, polarity, contrast.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: two-part, polarity, contrast.",
+   "choices": [
+    "dint",
+    "dichotomy",
+    "deride",
+    "disconcert"
+   ],
+   "answer": 1,
+   "explanation": "dichotomy — two-part, polarity, contrast.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"didactic\" mean?",
+   "choices": [
+    "so flimsy as to be see-through.",
+    "one’s appearance and behavior.",
+    "shameless boldness.",
+    "designed to teach."
+   ],
+   "answer": 3,
+   "explanation": "didactic — designed to teach.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: designed to teach.",
+   "choices": [
+    "emancipate",
+    "effluvium",
+    "didactic",
+    "draconian"
+   ],
+   "answer": 2,
+   "explanation": "didactic — designed to teach.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"diffident\" mean?",
+   "choices": [
+    "doubtful.",
+    "to gradually become smaller.",
+    "respected, famous, well-known.",
+    "timid."
+   ],
+   "answer": 3,
+   "explanation": "diffident — timid.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: timid.",
+   "choices": [
+    "diffident",
+    "disgruntled",
+    "disputatious",
+    "diurnal"
+   ],
+   "answer": 0,
+   "explanation": "diffident — timid.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"digression\" mean?",
+   "choices": [
+    "removing from the usual place.",
+    "grumpy.",
+    "a departure from the main topic.",
+    "having or showing self-restraint and good judgment."
+   ],
+   "answer": 2,
+   "explanation": "digression — a departure from the main topic.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a departure from the main topic.",
+   "choices": [
+    "demeanor",
+    "digression",
+    "dispatch",
+    "deplore"
+   ],
+   "answer": 1,
+   "explanation": "digression — a departure from the main topic.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"dilatory\" mean?",
+   "choices": [
+    "a representation.",
+    "stubborn determination.",
+    "tending to procrastinate.",
+    "funny."
+   ],
+   "answer": 2,
+   "explanation": "dilatory — tending to procrastinate.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: tending to procrastinate.",
+   "choices": [
+    "discrete",
+    "diatribe",
+    "dilatory",
+    "docile"
+   ],
+   "answer": 2,
+   "explanation": "dilatory — tending to procrastinate.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"dilettante\" mean?",
+   "choices": [
+    "a difference, divergence, or disagreement.",
+    "to gradually become smaller.",
+    "a dabbler; one with superficial knowledge of an area.",
+    "gloomy; stern."
+   ],
+   "answer": 2,
+   "explanation": "dilettante — a dabbler; one with superficial knowledge of an area.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a dabbler; one with superficial knowledge of an area.",
+   "choices": [
+    "draconian",
+    "dilettante",
+    "descry",
+    "divisive"
+   ],
+   "answer": 1,
+   "explanation": "dilettante — a dabbler; one with superficial knowledge of an area.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"dilute\" mean?",
+   "choices": [
+    "to lessen the concentration of.",
+    "a difference, divergence, or disagreement.",
+    "to attack the reputation of or to put down.",
+    "in a difficult situation."
+   ],
+   "answer": 0,
+   "explanation": "dilute — to lessen the concentration of.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to lessen the concentration of.",
+   "choices": [
+    "dormant",
+    "disparate",
+    "dispassionate",
+    "dilute"
+   ],
+   "answer": 3,
+   "explanation": "dilute — to lessen the concentration of.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"dint\" mean?",
+   "choices": [
+    "removing from the usual place.",
+    "disuse.",
+    "blossoming.",
+    "force; power."
+   ],
+   "answer": 3,
+   "explanation": "dint — force; power.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: force; power.",
+   "choices": [
+    "discomfit",
+    "despot",
+    "dint",
+    "disconcert"
+   ],
+   "answer": 2,
+   "explanation": "dint — force; power.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"dire\" mean?",
+   "choices": [
+    "inhabitant; one who is often at a place.",
+    "based on the belief in human equality.",
+    "desparate.",
+    "gradually invading one's rights or property."
+   ],
+   "answer": 2,
+   "explanation": "dire — desparate.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: desparate.",
+   "choices": [
+    "effusive",
+    "dire",
+    "depiction",
+    "deplete"
+   ],
+   "answer": 1,
+   "explanation": "dire — desparate.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"discomfit\" mean?",
+   "choices": [
+    "one’s appearance and behavior.",
+    "to worsen over time.",
+    "to embarrass or confuse.",
+    "to mislead, hide or conceal."
+   ],
+   "answer": 2,
+   "explanation": "discomfit — to embarrass or confuse.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to embarrass or confuse.",
+   "choices": [
+    "dispassionate",
+    "discomfit",
+    "devout",
+    "diaphanous"
+   ],
+   "answer": 1,
+   "explanation": "discomfit — to embarrass or confuse.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"disconcert\" mean?",
+   "choices": [
+    "cruelly strict.",
+    "excitedly enthusiastic.",
+    "to confuse or frustrate.",
+    "force; power."
+   ],
+   "answer": 2,
+   "explanation": "disconcert — to confuse or frustrate.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to confuse or frustrate.",
+   "choices": [
+    "disconcert",
+    "despoiled",
+    "demotic",
+    "divergent"
+   ],
+   "answer": 0,
+   "explanation": "disconcert — to confuse or frustrate.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"discreet\" mean?",
+   "choices": [
+    "having or showing self-restraint and good judgment.",
+    "to embarrass or confuse.",
+    "stubborn; inflexible.",
+    "creating disunity."
+   ],
+   "answer": 0,
+   "explanation": "discreet — having or showing self-restraint and good judgment.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: having or showing self-restraint and good judgment.",
+   "choices": [
+    "dilettante",
+    "dither",
+    "demur",
+    "discreet"
+   ],
+   "answer": 3,
+   "explanation": "discreet — having or showing self-restraint and good judgment.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"discrepancy\" mean?",
+   "choices": [
+    "to make fun of.",
+    "made less visible.",
+    "one’s appearance and behavior.",
+    "a difference, divergence, or disagreement."
+   ],
+   "answer": 3,
+   "explanation": "discrepancy — a difference, divergence, or disagreement.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a difference, divergence, or disagreement.",
+   "choices": [
+    "doctrinaire",
+    "disgruntled",
+    "draconian",
+    "discrepancy"
+   ],
+   "answer": 3,
+   "explanation": "discrepancy — a difference, divergence, or disagreement.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"discrete\" mean?",
+   "choices": [
+    "to decorate.",
+    "to stress out from indecision.",
+    "devilish.",
+    "individually distinct; separate."
+   ],
+   "answer": 3,
+   "explanation": "discrete — individually distinct; separate.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: individually distinct; separate.",
+   "choices": [
+    "dyspeptic",
+    "despoiled",
+    "desecrate",
+    "discrete"
+   ],
+   "answer": 3,
+   "explanation": "discrete — individually distinct; separate.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"discriminate\" mean?",
+   "choices": [
+    "dried out.",
+    "to notice subtle variations.",
+    "individually distinct; separate.",
+    "two-part, polarity, contrast."
+   ],
+   "answer": 1,
+   "explanation": "discriminate — to notice subtle variations.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to notice subtle variations.",
+   "choices": [
+    "doggerel",
+    "discriminate",
+    "dubious",
+    "dint"
+   ],
+   "answer": 1,
+   "explanation": "discriminate — to notice subtle variations.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"disgruntled\" mean?",
+   "choices": [
+    "stubborn determination.",
+    "so flimsy as to be see-through.",
+    "rigid and dogmatic.",
+    "displeased."
+   ],
+   "answer": 3,
+   "explanation": "disgruntled — displeased.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: displeased.",
+   "choices": [
+    "dupe",
+    "ebullient",
+    "disgruntled",
+    "desecrate"
+   ],
+   "answer": 2,
+   "explanation": "disgruntled — displeased.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"dismantle\" mean?",
+   "choices": [
+    "popular; common.",
+    "varied.",
+    "completely lacking.",
+    "to take apart or destroy."
+   ],
+   "answer": 3,
+   "explanation": "dismantle — to take apart or destroy.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to take apart or destroy.",
+   "choices": [
+    "docile",
+    "desecrate",
+    "dissemble",
+    "dismantle"
+   ],
+   "answer": 3,
+   "explanation": "dismantle — to take apart or destroy.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"dismissive\" mean?",
+   "choices": [
+    "creating disunity.",
+    "to mislead, hide or conceal.",
+    "deceptive.",
+    "showing rejection and contempt for."
+   ],
+   "answer": 3,
+   "explanation": "dismissive — showing rejection and contempt for.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: showing rejection and contempt for.",
+   "choices": [
+    "devolve",
+    "dismissive",
+    "egregious",
+    "encompass"
+   ],
+   "answer": 1,
+   "explanation": "dismissive — showing rejection and contempt for.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"disparage\" mean?",
+   "choices": [
+    "varied.",
+    "to embarrass or confuse.",
+    "designed to teach.",
+    "to insult or put down."
+   ],
+   "answer": 3,
+   "explanation": "disparage — to insult or put down.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to insult or put down.",
+   "choices": [
+    "divisive",
+    "encompass",
+    "disparage",
+    "discrete"
+   ],
+   "answer": 2,
+   "explanation": "disparage — to insult or put down.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"disparate\" mean?",
+   "choices": [
+    "distinct; different.",
+    "disuse.",
+    "spread out.",
+    "to worsen over time."
+   ],
+   "answer": 0,
+   "explanation": "disparate — distinct; different.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: distinct; different.",
+   "choices": [
+    "disparate",
+    "enervating",
+    "diabolical",
+    "encroaching"
+   ],
+   "answer": 0,
+   "explanation": "disparate — distinct; different.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"dispassionate\" mean?",
+   "choices": [
+    "showing rejection and contempt for.",
+    "disuse.",
+    "not passionate / interested.",
+    "effective."
+   ],
+   "answer": 2,
+   "explanation": "dispassionate — not passionate / interested.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: not passionate / interested.",
+   "choices": [
+    "despoiled",
+    "digression",
+    "dispassionate",
+    "discomfit"
+   ],
+   "answer": 2,
+   "explanation": "dispassionate — not passionate / interested.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"dispatch\" mean?",
+   "choices": [
+    "spread out.",
+    "speed; efficiency.",
+    "without strength or vitality; weak; soft.",
+    "to mislead, hide or conceal."
+   ],
+   "answer": 1,
+   "explanation": "dispatch — speed; efficiency.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: speed; efficiency.",
+   "choices": [
+    "encomium",
+    "dilute",
+    "dispatch",
+    "dubious"
+   ],
+   "answer": 2,
+   "explanation": "dispatch — speed; efficiency.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"displacing\" mean?",
+   "choices": [
+    "excitedly enthusiastic.",
+    "removing from the usual place.",
+    "a dabbler; one with superficial knowledge of an area.",
+    "inhabitant; one who is often at a place."
+   ],
+   "answer": 1,
+   "explanation": "displacing — removing from the usual place.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: removing from the usual place.",
+   "choices": [
+    "displacing",
+    "duplicitous",
+    "denigrate",
+    "empirical"
+   ],
+   "answer": 0,
+   "explanation": "displacing — removing from the usual place.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"disputatious\" mean?",
+   "choices": [
+    "timid.",
+    "based on the belief in human equality.",
+    "desparate.",
+    "inclined to argue."
+   ],
+   "answer": 3,
+   "explanation": "disputatious — inclined to argue.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: inclined to argue.",
+   "choices": [
+    "descry",
+    "devolve",
+    "disputatious",
+    "depiction"
+   ],
+   "answer": 2,
+   "explanation": "disputatious — inclined to argue.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"dissemble\" mean?",
+   "choices": [
+    "to include.",
+    "completely lacking.",
+    "to mislead, hide or conceal.",
+    "disuse."
+   ],
+   "answer": 2,
+   "explanation": "dissemble — to mislead, hide or conceal.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to mislead, hide or conceal.",
+   "choices": [
+    "effluvium",
+    "demeanor",
+    "discreet",
+    "dissemble"
+   ],
+   "answer": 3,
+   "explanation": "dissemble — to mislead, hide or conceal.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"disseminated\" mean?",
+   "choices": [
+    "a tantrum caused by being offended.",
+    "spread out.",
+    "to notice subtle variations.",
+    "not passionate / interested."
+   ],
+   "answer": 1,
+   "explanation": "disseminated — spread out.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: spread out.",
+   "choices": [
+    "disparage",
+    "disseminated",
+    "dubious",
+    "demur"
+   ],
+   "answer": 1,
+   "explanation": "disseminated — spread out.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"distension\" mean?",
+   "choices": [
+    "respected, famous, well-known.",
+    "to embarrass or confuse.",
+    "to confuse or frustrate.",
+    "swelling."
+   ],
+   "answer": 3,
+   "explanation": "distension — swelling.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: swelling.",
+   "choices": [
+    "depiction",
+    "distension",
+    "deride",
+    "dubious"
+   ],
+   "answer": 1,
+   "explanation": "distension — swelling.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"dither\" mean?",
+   "choices": [
+    "to stress out from indecision.",
+    "force; power.",
+    "to mislead, hide or conceal.",
+    "popular; common."
+   ],
+   "answer": 0,
+   "explanation": "dither — to stress out from indecision.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to stress out from indecision.",
+   "choices": [
+    "eclectic",
+    "dilettante",
+    "dichotomy",
+    "dither"
+   ],
+   "answer": 3,
+   "explanation": "dither — to stress out from indecision.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"diurnal\" mean?",
+   "choices": [
+    "daily; of the daytime.",
+    "skill; good coordination.",
+    "weird; eerie.",
+    "to take apart or destroy."
+   ],
+   "answer": 0,
+   "explanation": "diurnal — daily; of the daytime.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: daily; of the daytime.",
+   "choices": [
+    "embryonic",
+    "dispassionate",
+    "diurnal",
+    "demean"
+   ],
+   "answer": 2,
+   "explanation": "diurnal — daily; of the daytime.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"divergent\" mean?",
+   "choices": [
+    "poorly written verse.",
+    "stripped of value.",
+    "moving in different directions.",
+    "to use up."
+   ],
+   "answer": 2,
+   "explanation": "divergent — moving in different directions.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: moving in different directions.",
+   "choices": [
+    "divergent",
+    "disseminated",
+    "distension",
+    "dogmatic"
+   ],
+   "answer": 0,
+   "explanation": "divergent — moving in different directions.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"divisive\" mean?",
+   "choices": [
+    "to trick.",
+    "to mislead, hide or conceal.",
+    "creating disunity.",
+    "without strength or vitality; weak; soft."
+   ],
+   "answer": 2,
+   "explanation": "divisive — creating disunity.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: creating disunity.",
+   "choices": [
+    "embellish",
+    "dormant",
+    "divisive",
+    "dilettante"
+   ],
+   "answer": 2,
+   "explanation": "divisive — creating disunity.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"docile\" mean?",
+   "choices": [
+    "to lower in character, status, or reputation.",
+    "Calm, even-tempered.",
+    "a tantrum caused by being offended.",
+    "skill; good coordination."
+   ],
+   "answer": 1,
+   "explanation": "docile — Calm, even-tempered.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: Calm, even-tempered.",
+   "choices": [
+    "disgruntled",
+    "docile",
+    "deplore",
+    "derivative"
+   ],
+   "answer": 1,
+   "explanation": "docile — Calm, even-tempered.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"doctrinaire\" mean?",
+   "choices": [
+    "to worsen over time.",
+    "shameless boldness.",
+    "rigid and dogmatic.",
+    "grumpy."
+   ],
+   "answer": 2,
+   "explanation": "doctrinaire — rigid and dogmatic.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: rigid and dogmatic.",
+   "choices": [
+    "doctrinaire",
+    "dormant",
+    "dolorous",
+    "displacing"
+   ],
+   "answer": 0,
+   "explanation": "doctrinaire — rigid and dogmatic.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"doggedness\" mean?",
+   "choices": [
+    "tiring.",
+    "stubborn; inflexible.",
+    "inhabitant; one who is often at a place.",
+    "stubborn determination."
+   ],
+   "answer": 3,
+   "explanation": "doggedness — stubborn determination.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: stubborn determination.",
+   "choices": [
+    "dire",
+    "dogmatic",
+    "dilettante",
+    "doggedness"
+   ],
+   "answer": 3,
+   "explanation": "doggedness — stubborn determination.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"doggerel\" mean?",
+   "choices": [
+    "removing from the usual place.",
+    "having or showing self-restraint and good judgment.",
+    "in an early stage.",
+    "poorly written verse."
+   ],
+   "answer": 3,
+   "explanation": "doggerel — poorly written verse.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: poorly written verse.",
+   "choices": [
+    "discomfit",
+    "doggerel",
+    "ebullient",
+    "dilute"
+   ],
+   "answer": 1,
+   "explanation": "doggerel — poorly written verse.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"dogmatic\" mean?",
+   "choices": [
+    "daily; of the daytime.",
+    "stubborn; inflexible.",
+    "tiring.",
+    "stubborn determination."
+   ],
+   "answer": 1,
+   "explanation": "dogmatic — stubborn; inflexible.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: stubborn; inflexible.",
+   "choices": [
+    "deteriorate",
+    "dogmatic",
+    "encomium",
+    "encroaching"
+   ],
+   "answer": 1,
+   "explanation": "dogmatic — stubborn; inflexible.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"dolorous\" mean?",
+   "choices": [
+    "deeply religious or loyal.",
+    "to object.",
+    "sad; mournful.",
+    "gloomy; stern."
+   ],
+   "answer": 2,
+   "explanation": "dolorous — sad; mournful.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: sad; mournful.",
+   "choices": [
+    "depiction",
+    "empirical",
+    "dolorous",
+    "enmity"
+   ],
+   "answer": 2,
+   "explanation": "dolorous — sad; mournful.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"dormant\" mean?",
+   "choices": [
+    "to hate.",
+    "skill; good coordination.",
+    "a tantrum caused by being offended.",
+    "temporarily inactive."
+   ],
+   "answer": 3,
+   "explanation": "dormant — temporarily inactive.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: temporarily inactive.",
+   "choices": [
+    "denuded",
+    "egalitarian",
+    "dormant",
+    "doctrinaire"
+   ],
+   "answer": 2,
+   "explanation": "dormant — temporarily inactive.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"dour\" mean?",
+   "choices": [
+    "observed, firsthand.",
+    "to free.",
+    "gloomy; stern.",
+    "shameless boldness."
+   ],
+   "answer": 2,
+   "explanation": "dour — gloomy; stern.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: gloomy; stern.",
+   "choices": [
+    "denigrate",
+    "ebullient",
+    "dour",
+    "dissemble"
+   ],
+   "answer": 2,
+   "explanation": "dour — gloomy; stern.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"draconian\" mean?",
+   "choices": [
+    "to take apart or destroy.",
+    "to gradually become smaller.",
+    "cruelly strict.",
+    "weird; eerie."
+   ],
+   "answer": 2,
+   "explanation": "draconian — cruelly strict.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: cruelly strict.",
+   "choices": [
+    "disseminated",
+    "egregious",
+    "enigmatic",
+    "draconian"
+   ],
+   "answer": 3,
+   "explanation": "draconian — cruelly strict.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"droll\" mean?",
+   "choices": [
+    "creating disunity.",
+    "a departure from the main topic.",
+    "gloomy; stern.",
+    "funny."
+   ],
+   "answer": 3,
+   "explanation": "droll — funny.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: funny.",
+   "choices": [
+    "demean",
+    "denigrate",
+    "droll",
+    "embryonic"
+   ],
+   "answer": 2,
+   "explanation": "droll — funny.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"dubious\" mean?",
+   "choices": [
+    "blossoming.",
+    "to take apart or destroy.",
+    "to confuse or frustrate.",
+    "doubtful."
+   ],
+   "answer": 3,
+   "explanation": "dubious — doubtful.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: doubtful.",
+   "choices": [
+    "deplore",
+    "diurnal",
+    "enervating",
+    "dubious"
+   ],
+   "answer": 3,
+   "explanation": "dubious — doubtful.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"dudgeon\" mean?",
+   "choices": [
+    "having or showing self-restraint and good judgment.",
+    "funny.",
+    "a tantrum caused by being offended.",
+    "to stress out from indecision."
+   ],
+   "answer": 2,
+   "explanation": "dudgeon — a tantrum caused by being offended.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a tantrum caused by being offended.",
+   "choices": [
+    "dudgeon",
+    "eminent",
+    "enigmatic",
+    "divergent"
+   ],
+   "answer": 0,
+   "explanation": "dudgeon — a tantrum caused by being offended.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"dupe\" mean?",
+   "choices": [
+    "to stress out from indecision.",
+    "to trick.",
+    "to make fun of.",
+    "deceptive."
+   ],
+   "answer": 1,
+   "explanation": "dupe — to trick.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to trick.",
+   "choices": [
+    "dupe",
+    "enigmatic",
+    "depredate",
+    "deride"
+   ],
+   "answer": 0,
+   "explanation": "dupe — to trick.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"duplicitous\" mean?",
+   "choices": [
+    "deceptive.",
+    "timid.",
+    "an invisible, often harmful, vapor.",
+    "a dabbler; one with superficial knowledge of an area."
+   ],
+   "answer": 0,
+   "explanation": "duplicitous — deceptive.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: deceptive.",
+   "choices": [
+    "devolve",
+    "duplicitous",
+    "dilatory",
+    "discrete"
+   ],
+   "answer": 1,
+   "explanation": "duplicitous — deceptive.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"dwindle\" mean?",
+   "choices": [
+    "to gradually become smaller.",
+    "hatred.",
+    "daily; of the daytime.",
+    "completely lacking."
+   ],
+   "answer": 0,
+   "explanation": "dwindle — to gradually become smaller.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to gradually become smaller.",
+   "choices": [
+    "desiccated",
+    "divergent",
+    "embroiled",
+    "dwindle"
+   ],
+   "answer": 3,
+   "explanation": "dwindle — to gradually become smaller.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"dyspeptic\" mean?",
+   "choices": [
+    "to take apart or destroy.",
+    "individually distinct; separate.",
+    "made less visible.",
+    "grumpy."
+   ],
+   "answer": 3,
+   "explanation": "dyspeptic — grumpy.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: grumpy.",
+   "choices": [
+    "deplete",
+    "demotic",
+    "eldritch",
+    "dyspeptic"
+   ],
+   "answer": 3,
+   "explanation": "dyspeptic — grumpy.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"ebullient\" mean?",
+   "choices": [
+    "excitedly enthusiastic.",
+    "desparate.",
+    "rigid and dogmatic.",
+    "stubborn; inflexible."
+   ],
+   "answer": 0,
+   "explanation": "ebullient — excitedly enthusiastic.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: excitedly enthusiastic.",
+   "choices": [
+    "discriminate",
+    "ebullient",
+    "droll",
+    "doggedness"
+   ],
+   "answer": 1,
+   "explanation": "ebullient — excitedly enthusiastic.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"eclectic\" mean?",
+   "choices": [
+    "varied.",
+    "force; power.",
+    "funny.",
+    "to insult or put down."
+   ],
+   "answer": 0,
+   "explanation": "eclectic — varied.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: varied.",
+   "choices": [
+    "didactic",
+    "divisive",
+    "doggedness",
+    "eclectic"
+   ],
+   "answer": 3,
+   "explanation": "eclectic — varied.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"effaced\" mean?",
+   "choices": [
+    "an angry speech.",
+    "to embarrass or confuse.",
+    "made less visible.",
+    "to notice subtle variations."
+   ],
+   "answer": 2,
+   "explanation": "effaced — made less visible.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: made less visible.",
+   "choices": [
+    "dither",
+    "discriminate",
+    "dyspeptic",
+    "effaced"
+   ],
+   "answer": 3,
+   "explanation": "effaced — made less visible.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"effete\" mean?",
+   "choices": [
+    "hatred.",
+    "to catch sight of; to discover.",
+    "without strength or vitality; weak; soft.",
+    "tiring."
+   ],
+   "answer": 2,
+   "explanation": "effete — without strength or vitality; weak; soft.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: without strength or vitality; weak; soft.",
+   "choices": [
+    "disseminated",
+    "disconcert",
+    "dichotomy",
+    "effete"
+   ],
+   "answer": 3,
+   "explanation": "effete — without strength or vitality; weak; soft.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"efficacious\" mean?",
+   "choices": [
+    "to notice subtle variations.",
+    "doubtful.",
+    "lacking originality.",
+    "effective."
+   ],
+   "answer": 3,
+   "explanation": "efficacious — effective.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: effective.",
+   "choices": [
+    "egregious",
+    "dissemble",
+    "efficacious",
+    "encroaching"
+   ],
+   "answer": 2,
+   "explanation": "efficacious — effective.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"efflorescence\" mean?",
+   "choices": [
+    "to include.",
+    "blossoming.",
+    "stubborn; inflexible.",
+    "soothing."
+   ],
+   "answer": 1,
+   "explanation": "efflorescence — blossoming.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: blossoming.",
+   "choices": [
+    "diffident",
+    "deride",
+    "efflorescence",
+    "dispatch"
+   ],
+   "answer": 2,
+   "explanation": "efflorescence — blossoming.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"effluvium\" mean?",
+   "choices": [
+    "creating disunity.",
+    "devilish.",
+    "tending to procrastinate.",
+    "an invisible, often harmful, vapor."
+   ],
+   "answer": 3,
+   "explanation": "effluvium — an invisible, often harmful, vapor.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: an invisible, often harmful, vapor.",
+   "choices": [
+    "effete",
+    "efficacious",
+    "demeanor",
+    "effluvium"
+   ],
+   "answer": 3,
+   "explanation": "effluvium — an invisible, often harmful, vapor.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"effrontery\" mean?",
+   "choices": [
+    "completely lacking.",
+    "an invisible, often harmful, vapor.",
+    "showing rejection and contempt for.",
+    "shameless boldness."
+   ],
+   "answer": 3,
+   "explanation": "effrontery — shameless boldness.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: shameless boldness.",
+   "choices": [
+    "depiction",
+    "diabolical",
+    "depredate",
+    "effrontery"
+   ],
+   "answer": 3,
+   "explanation": "effrontery — shameless boldness.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"effusive\" mean?",
+   "choices": [
+    "stubborn; inflexible.",
+    "extremely expressive.",
+    "deeply religious or loyal.",
+    "daily; of the daytime."
+   ],
+   "answer": 1,
+   "explanation": "effusive — extremely expressive.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: extremely expressive.",
+   "choices": [
+    "disparate",
+    "dither",
+    "eclectic",
+    "effusive"
+   ],
+   "answer": 3,
+   "explanation": "effusive — extremely expressive.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"egalitarian\" mean?",
+   "choices": [
+    "based on the belief in human equality.",
+    "one’s appearance and behavior.",
+    "shameless boldness.",
+    "to notice subtle variations."
+   ],
+   "answer": 0,
+   "explanation": "egalitarian — based on the belief in human equality.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: based on the belief in human equality.",
+   "choices": [
+    "diaphanous",
+    "descry",
+    "devolve",
+    "egalitarian"
+   ],
+   "answer": 3,
+   "explanation": "egalitarian — based on the belief in human equality.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"egregious\" mean?",
+   "choices": [
+    "removing from the usual place.",
+    "an angry speech.",
+    "in an early stage.",
+    "bad in an obvious way."
+   ],
+   "answer": 3,
+   "explanation": "egregious — bad in an obvious way.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: bad in an obvious way.",
+   "choices": [
+    "egregious",
+    "emancipate",
+    "desuetude",
+    "enigmatic"
+   ],
+   "answer": 0,
+   "explanation": "egregious — bad in an obvious way.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"eldritch\" mean?",
+   "choices": [
+    "disuse.",
+    "skill; good coordination.",
+    "weird; eerie.",
+    "varied."
+   ],
+   "answer": 2,
+   "explanation": "eldritch — weird; eerie.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: weird; eerie.",
+   "choices": [
+    "eldritch",
+    "disgruntled",
+    "demotic",
+    "empirical"
+   ],
+   "answer": 0,
+   "explanation": "eldritch — weird; eerie.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"emancipate\" mean?",
+   "choices": [
+    "in a difficult situation.",
+    "to free.",
+    "a departure from the main topic.",
+    "rigid and dogmatic."
+   ],
+   "answer": 1,
+   "explanation": "emancipate — to free.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to free.",
+   "choices": [
+    "emancipate",
+    "ebullient",
+    "doggedness",
+    "encroaching"
+   ],
+   "answer": 0,
+   "explanation": "emancipate — to free.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"embellish\" mean?",
+   "choices": [
+    "extremely expressive.",
+    "to decorate.",
+    "inclined to argue.",
+    "a departure from the main topic."
+   ],
+   "answer": 1,
+   "explanation": "embellish — to decorate.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to decorate.",
+   "choices": [
+    "dispatch",
+    "didactic",
+    "embellish",
+    "diffident"
+   ],
+   "answer": 2,
+   "explanation": "embellish — to decorate.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"embroiled\" mean?",
+   "choices": [
+    "an angry speech.",
+    "in an early stage.",
+    "gloomy; stern.",
+    "in a difficult situation."
+   ],
+   "answer": 3,
+   "explanation": "embroiled — in a difficult situation.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: in a difficult situation.",
+   "choices": [
+    "dilute",
+    "disparage",
+    "descry",
+    "embroiled"
+   ],
+   "answer": 3,
+   "explanation": "embroiled — in a difficult situation.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"embryonic\" mean?",
+   "choices": [
+    "speed; efficiency.",
+    "in an early stage.",
+    "temporarily inactive.",
+    "praise."
+   ],
+   "answer": 1,
+   "explanation": "embryonic — in an early stage.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: in an early stage.",
+   "choices": [
+    "embryonic",
+    "doggerel",
+    "docile",
+    "devoid"
+   ],
+   "answer": 0,
+   "explanation": "embryonic — in an early stage.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"eminent\" mean?",
+   "choices": [
+    "funny.",
+    "without strength or vitality; weak; soft.",
+    "to violate something sacred.",
+    "respected, famous, well-known."
+   ],
+   "answer": 3,
+   "explanation": "eminent — respected, famous, well-known.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: respected, famous, well-known.",
+   "choices": [
+    "denigrate",
+    "eminent",
+    "dolorous",
+    "devolve"
+   ],
+   "answer": 1,
+   "explanation": "eminent — respected, famous, well-known.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"emollient\" mean?",
+   "choices": [
+    "mysterious, unpredictable.",
+    "to take by force; to ravage; to ruin.",
+    "varied.",
+    "soothing."
+   ],
+   "answer": 3,
+   "explanation": "emollient — soothing.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: soothing.",
+   "choices": [
+    "emollient",
+    "dour",
+    "dogmatic",
+    "desuetude"
+   ],
+   "answer": 0,
+   "explanation": "emollient — soothing.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"emphatic\" mean?",
+   "choices": [
+    "shameless boldness.",
+    "forceful.",
+    "praise.",
+    "disuse."
+   ],
+   "answer": 1,
+   "explanation": "emphatic — forceful.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: forceful.",
+   "choices": [
+    "desecrate",
+    "emphatic",
+    "efficacious",
+    "discriminate"
+   ],
+   "answer": 1,
+   "explanation": "emphatic — forceful.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"empirical\" mean?",
+   "choices": [
+    "observed, firsthand.",
+    "a dabbler; one with superficial knowledge of an area.",
+    "deeply religious or loyal.",
+    "varied."
+   ],
+   "answer": 0,
+   "explanation": "empirical — observed, firsthand.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: observed, firsthand.",
+   "choices": [
+    "ebullient",
+    "empirical",
+    "embroiled",
+    "denigrate"
+   ],
+   "answer": 1,
+   "explanation": "empirical — observed, firsthand.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"encomium\" mean?",
+   "choices": [
+    "deeply religious or loyal.",
+    "forceful.",
+    "praise.",
+    "based on the belief in human equality."
+   ],
+   "answer": 2,
+   "explanation": "encomium — praise.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: praise.",
+   "choices": [
+    "eldritch",
+    "dissemble",
+    "disconcert",
+    "encomium"
+   ],
+   "answer": 3,
+   "explanation": "encomium — praise.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"encompass\" mean?",
+   "choices": [
+    "in a difficult situation.",
+    "a tantrum caused by being offended.",
+    "skill; good coordination.",
+    "to include."
+   ],
+   "answer": 3,
+   "explanation": "encompass — to include.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to include.",
+   "choices": [
+    "dither",
+    "encompass",
+    "dire",
+    "demotic"
+   ],
+   "answer": 1,
+   "explanation": "encompass — to include.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"encroaching\" mean?",
+   "choices": [
+    "moving in different directions.",
+    "skill; good coordination.",
+    "respected, famous, well-known.",
+    "gradually invading one's rights or property."
+   ],
+   "answer": 3,
+   "explanation": "encroaching — gradually invading one's rights or property.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: gradually invading one's rights or property.",
+   "choices": [
+    "encroaching",
+    "deplete",
+    "denizen",
+    "discreet"
+   ],
+   "answer": 0,
+   "explanation": "encroaching — gradually invading one's rights or property.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"enervating\" mean?",
+   "choices": [
+    "tiring.",
+    "to insult or put down.",
+    "to become less advanced over time.",
+    "spread out."
+   ],
+   "answer": 0,
+   "explanation": "enervating — tiring.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: tiring.",
+   "choices": [
+    "enervating",
+    "efficacious",
+    "dichotomy",
+    "descry"
+   ],
+   "answer": 0,
+   "explanation": "enervating — tiring.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"enigmatic\" mean?",
+   "choices": [
+    "tiring.",
+    "mysterious, unpredictable.",
+    "spread out.",
+    "blossoming."
+   ],
+   "answer": 1,
+   "explanation": "enigmatic — mysterious, unpredictable.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: mysterious, unpredictable.",
+   "choices": [
+    "enigmatic",
+    "diabolical",
+    "diaphanous",
+    "discriminate"
+   ],
+   "answer": 0,
+   "explanation": "enigmatic — mysterious, unpredictable.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"enmity\" mean?",
+   "choices": [
+    "lacking originality.",
+    "to worsen over time.",
+    "hatred.",
+    "blossoming."
+   ],
+   "answer": 2,
+   "explanation": "enmity — hatred.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: hatred.",
+   "choices": [
+    "displacing",
+    "enmity",
+    "despoiled",
+    "deteriorate"
+   ],
+   "answer": 1,
+   "explanation": "enmity — hatred.",
+   "source": "GRE Vocab Capacity · D–E",
+   "topic": "D–E",
+   "topic_n": 1
+  }
+ ]
+}

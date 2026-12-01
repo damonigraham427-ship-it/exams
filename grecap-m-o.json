@@ -1,0 +1,2804 @@
+{
+ "questions": [
+  {
+   "question": "What does \"macerate\" mean?",
+   "choices": [
+    "serving as a temporary substitute.",
+    "to weaken, break down, or make soft.",
+    "a harsh reprimand or criticism.",
+    "a wrong or inappropriate name."
+   ],
+   "answer": 1,
+   "explanation": "macerate — to weaken, break down, or make soft.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to weaken, break down, or make soft.",
+   "choices": [
+    "magisterial",
+    "nettle",
+    "macerate",
+    "miasma"
+   ],
+   "answer": 2,
+   "explanation": "macerate — to weaken, break down, or make soft.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"machination\" mean?",
+   "choices": [
+    "too eager to help or obey.",
+    "to irritate.",
+    "prescribing a standard or model.",
+    "a crafty scheme."
+   ],
+   "answer": 3,
+   "explanation": "machination — a crafty scheme.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a crafty scheme.",
+   "choices": [
+    "maudlin",
+    "morass",
+    "machination",
+    "non"
+   ],
+   "answer": 2,
+   "explanation": "machination — a crafty scheme.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"maelstrom\" mean?",
+   "choices": [
+    "very limited.",
+    "something violently powerful; a whirlpool.",
+    "to weaken, break down, or make soft.",
+    "strict; secluded; austere."
+   ],
+   "answer": 1,
+   "explanation": "maelstrom — something violently powerful; a whirlpool.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: something violently powerful; a whirlpool.",
+   "choices": [
+    "maelstrom",
+    "myriad",
+    "objurgation",
+    "nostrum"
+   ],
+   "answer": 0,
+   "explanation": "maelstrom — something violently powerful; a whirlpool.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"magisterial\" mean?",
+   "choices": [
+    "famous for being bad.",
+    "an order or command.",
+    "having strong authority; kingly.",
+    "unfairly hiring family."
+   ],
+   "answer": 2,
+   "explanation": "magisterial — having strong authority; kingly.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: having strong authority; kingly.",
+   "choices": [
+    "multifaceted",
+    "novel",
+    "magisterial",
+    "morass"
+   ],
+   "answer": 2,
+   "explanation": "magisterial — having strong authority; kingly.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"magnanimous\" mean?",
+   "choices": [
+    "an unhealthy atmosphere.",
+    "generous.",
+    "a gesture to show respect.",
+    "not unimportant."
+   ],
+   "answer": 1,
+   "explanation": "magnanimous — generous.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: generous.",
+   "choices": [
+    "motile",
+    "mawkish",
+    "nuance",
+    "magnanimous"
+   ],
+   "answer": 3,
+   "explanation": "magnanimous — generous.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"magnate\" mean?",
+   "choices": [
+    "a powerful or influential person.",
+    "too eager to help or obey.",
+    "stingy or cheap with money.",
+    "plain."
+   ],
+   "answer": 0,
+   "explanation": "magnate — a powerful or influential person.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a powerful or influential person.",
+   "choices": [
+    "obsequious",
+    "magnate",
+    "manifold",
+    "mercurial"
+   ],
+   "answer": 1,
+   "explanation": "magnate — a powerful or influential person.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"makeshift\" mean?",
+   "choices": [
+    "a beginner.",
+    "a gesture to show respect.",
+    "serving as a temporary substitute.",
+    "a person who behaves badly or in a way that breaks the law."
+   ],
+   "answer": 2,
+   "explanation": "makeshift — serving as a temporary substitute.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: serving as a temporary substitute.",
+   "choices": [
+    "mercenary",
+    "makeshift",
+    "myopic",
+    "newfangled"
+   ],
+   "answer": 1,
+   "explanation": "makeshift — serving as a temporary substitute.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"malevolent\" mean?",
+   "choices": [
+    "a beggar.",
+    "a task suitable to a servant.",
+    "evil.",
+    "generous or giving."
+   ],
+   "answer": 2,
+   "explanation": "malevolent — evil.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: evil.",
+   "choices": [
+    "milieu",
+    "mellifluous",
+    "malevolent",
+    "magnanimous"
+   ],
+   "answer": 2,
+   "explanation": "malevolent — evil.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"malfeasance\" mean?",
+   "choices": [
+    "something that imitates or mimics.",
+    "stinky.",
+    "misdeed, violation.",
+    "able to be shaped."
+   ],
+   "answer": 2,
+   "explanation": "malfeasance — misdeed, violation.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: misdeed, violation.",
+   "choices": [
+    "obeisance",
+    "malfeasance",
+    "nugatory",
+    "nonplussed"
+   ],
+   "answer": 1,
+   "explanation": "malfeasance — misdeed, violation.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"malign\" mean?",
+   "choices": [
+    "to speak evil of.",
+    "a beginner.",
+    "lack of experience, wisdom or judgement.",
+    "stubbornly resistant to control; noisy."
+   ],
+   "answer": 0,
+   "explanation": "malign — to speak evil of.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to speak evil of.",
+   "choices": [
+    "munificent",
+    "obeisance",
+    "malign",
+    "mundane"
+   ],
+   "answer": 2,
+   "explanation": "malign — to speak evil of.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"malinger\" mean?",
+   "choices": [
+    "stingy or cheap with money.",
+    "to speak evil of.",
+    "vague.",
+    "to fake sickness to avoid working."
+   ],
+   "answer": 3,
+   "explanation": "malinger — to fake sickness to avoid working.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to fake sickness to avoid working.",
+   "choices": [
+    "mores",
+    "munificent",
+    "malinger",
+    "normative"
+   ],
+   "answer": 2,
+   "explanation": "malinger — to fake sickness to avoid working.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"malleable\" mean?",
+   "choices": [
+    "a powerful or influential person.",
+    "to speak evil of.",
+    "unimportant.",
+    "able to be shaped."
+   ],
+   "answer": 3,
+   "explanation": "malleable — able to be shaped.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: able to be shaped.",
+   "choices": [
+    "neophyte",
+    "malleable",
+    "mellifluous",
+    "milquetoast"
+   ],
+   "answer": 1,
+   "explanation": "malleable — able to be shaped.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"manacle\" mean?",
+   "choices": [
+    "unfairly hiring family.",
+    "commonplace.",
+    "to restrain.",
+    "a questionable medicine or remedy."
+   ],
+   "answer": 2,
+   "explanation": "manacle — to restrain.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to restrain.",
+   "choices": [
+    "magnanimous",
+    "manacle",
+    "nuance",
+    "mores"
+   ],
+   "answer": 1,
+   "explanation": "manacle — to restrain.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"mandate\" mean?",
+   "choices": [
+    "something violently powerful; a whirlpool.",
+    "able to be shaped.",
+    "unimportant.",
+    "an order or command."
+   ],
+   "answer": 3,
+   "explanation": "mandate — an order or command.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: an order or command.",
+   "choices": [
+    "morass",
+    "mandate",
+    "mordant",
+    "meddle"
+   ],
+   "answer": 1,
+   "explanation": "mandate — an order or command.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"manifold\" mean?",
+   "choices": [
+    "diverse; varied.",
+    "overly dramatic.",
+    "very small; inadequate.",
+    "closed up; blocked."
+   ],
+   "answer": 0,
+   "explanation": "manifold — diverse; varied.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: diverse; varied.",
+   "choices": [
+    "manifold",
+    "macerate",
+    "meddle",
+    "objectionable"
+   ],
+   "answer": 0,
+   "explanation": "manifold — diverse; varied.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"marginal\" mean?",
+   "choices": [
+    "having rapidly changing moods.",
+    "evil.",
+    "the lowest point.",
+    "very limited."
+   ],
+   "answer": 3,
+   "explanation": "marginal — very limited.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: very limited.",
+   "choices": [
+    "nondescript",
+    "marginal",
+    "malleable",
+    "magnate"
+   ],
+   "answer": 1,
+   "explanation": "marginal — very limited.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"marshal\" mean?",
+   "choices": [
+    "made unclear.",
+    "to gather and organize.",
+    "a large number.",
+    "to fake sickness to avoid working."
+   ],
+   "answer": 1,
+   "explanation": "marshal — to gather and organize.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to gather and organize.",
+   "choices": [
+    "nepotism",
+    "marshal",
+    "malinger",
+    "meddle"
+   ],
+   "answer": 1,
+   "explanation": "marshal — to gather and organize.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"maudlin\" mean?",
+   "choices": [
+    "overly sentimental.",
+    "famous for being bad.",
+    "to speak evil of.",
+    "unimportant."
+   ],
+   "answer": 0,
+   "explanation": "maudlin — overly sentimental.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: overly sentimental.",
+   "choices": [
+    "maudlin",
+    "naïveté",
+    "nugatory",
+    "novel"
+   ],
+   "answer": 0,
+   "explanation": "maudlin — overly sentimental.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"mawkish\" mean?",
+   "choices": [
+    "a crafty scheme.",
+    "overly sentimental.",
+    "setting or environment.",
+    "diverse; varied."
+   ],
+   "answer": 1,
+   "explanation": "mawkish — overly sentimental.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: overly sentimental.",
+   "choices": [
+    "mawkish",
+    "mercurial",
+    "miserly",
+    "nonplussed"
+   ],
+   "answer": 0,
+   "explanation": "mawkish — overly sentimental.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"meager\" mean?",
+   "choices": [
+    "overly sentimental.",
+    "acting casual or disinterested.",
+    "a beginner.",
+    "very small; inadequate."
+   ],
+   "answer": 3,
+   "explanation": "meager — very small; inadequate.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: very small; inadequate.",
+   "choices": [
+    "meager",
+    "mordant",
+    "mettle",
+    "obstinate"
+   ],
+   "answer": 0,
+   "explanation": "meager — very small; inadequate.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"meddle\" mean?",
+   "choices": [
+    "having a sweet, smooth, rich flow.",
+    "very limited.",
+    "to become involved with another’s affairs.",
+    "a task suitable to a servant."
+   ],
+   "answer": 2,
+   "explanation": "meddle — to become involved with another’s affairs.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to become involved with another’s affairs.",
+   "choices": [
+    "naïveté",
+    "macerate",
+    "meterological",
+    "meddle"
+   ],
+   "answer": 3,
+   "explanation": "meddle — to become involved with another’s affairs.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"meld\" mean?",
+   "choices": [
+    "arousing or deserving hatred.",
+    "strikingly new.",
+    "a servant; a follower.",
+    "to merge; to blend."
+   ],
+   "answer": 3,
+   "explanation": "meld — to merge; to blend.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to merge; to blend.",
+   "choices": [
+    "minatory",
+    "nontrivial",
+    "manacle",
+    "meld"
+   ],
+   "answer": 3,
+   "explanation": "meld — to merge; to blend.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"mellifluous\" mean?",
+   "choices": [
+    "to lessen or make less severe.",
+    "stingy or cheap with money.",
+    "having a sweet, smooth, rich flow.",
+    "having the ability to move."
+   ],
+   "answer": 2,
+   "explanation": "mellifluous — having a sweet, smooth, rich flow.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: having a sweet, smooth, rich flow.",
+   "choices": [
+    "macerate",
+    "mellifluous",
+    "makeshift",
+    "meretricious"
+   ],
+   "answer": 1,
+   "explanation": "mellifluous — having a sweet, smooth, rich flow.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"melodramatic\" mean?",
+   "choices": [
+    "overly dramatic.",
+    "a subtle or slight distinction.",
+    "acting casual or disinterested.",
+    "very small; inadequate."
+   ],
+   "answer": 0,
+   "explanation": "melodramatic — overly dramatic.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: overly dramatic.",
+   "choices": [
+    "melodramatic",
+    "malign",
+    "nettle",
+    "neophyte"
+   ],
+   "answer": 0,
+   "explanation": "melodramatic — overly dramatic.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"mendacity\" mean?",
+   "choices": [
+    "dishonesty.",
+    "one who hates people.",
+    "sequitur (n): something unrelated.",
+    "made unclear."
+   ],
+   "answer": 0,
+   "explanation": "mendacity — dishonesty.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: dishonesty.",
+   "choices": [
+    "myopic",
+    "meddle",
+    "mendacity",
+    "normative"
+   ],
+   "answer": 2,
+   "explanation": "mendacity — dishonesty.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"mendicant\" mean?",
+   "choices": [
+    "not influenced by personal perspective.",
+    "to lessen or make less severe.",
+    "a beggar.",
+    "misdeed, violation."
+   ],
+   "answer": 2,
+   "explanation": "mendicant — a beggar.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a beggar.",
+   "choices": [
+    "milquetoast",
+    "mendicant",
+    "motile",
+    "nettle"
+   ],
+   "answer": 1,
+   "explanation": "mendicant — a beggar.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"menial\" mean?",
+   "choices": [
+    "overly sentimental.",
+    "a task suitable to a servant.",
+    "shortsighted.",
+    "a powerful or influential person."
+   ],
+   "answer": 1,
+   "explanation": "menial — a task suitable to a servant.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a task suitable to a servant.",
+   "choices": [
+    "menial",
+    "minatory",
+    "meticulous",
+    "meld"
+   ],
+   "answer": 0,
+   "explanation": "menial — a task suitable to a servant.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"mephitic\" mean?",
+   "choices": [
+    "overly sentimental.",
+    "having many aspects or parts.",
+    "foul-smelling.",
+    "having rapidly changing moods."
+   ],
+   "answer": 2,
+   "explanation": "mephitic — foul-smelling.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: foul-smelling.",
+   "choices": [
+    "miserly",
+    "mephitic",
+    "noxious",
+    "motley"
+   ],
+   "answer": 1,
+   "explanation": "mephitic — foul-smelling.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"mercenary\" mean?",
+   "choices": [
+    "motivated by money.",
+    "hardened; stubbornly persistent.",
+    "having many aspects or parts.",
+    "lack of experience, wisdom or judgement."
+   ],
+   "answer": 0,
+   "explanation": "mercenary — motivated by money.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: motivated by money.",
+   "choices": [
+    "motley",
+    "mercenary",
+    "obfuscated",
+    "nebulous"
+   ],
+   "answer": 1,
+   "explanation": "mercenary — motivated by money.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"mercurial\" mean?",
+   "choices": [
+    "coming into existence; new.",
+    "to speak evil of.",
+    "having rapidly changing moods.",
+    "made unclear."
+   ],
+   "answer": 2,
+   "explanation": "mercurial — having rapidly changing moods.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: having rapidly changing moods.",
+   "choices": [
+    "nascent",
+    "mercurial",
+    "malfeasance",
+    "miscreant"
+   ],
+   "answer": 1,
+   "explanation": "mercurial — having rapidly changing moods.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"meretricious\" mean?",
+   "choices": [
+    "generous or giving.",
+    "having many aspects or parts.",
+    "falsely attractive.",
+    "not unimportant."
+   ],
+   "answer": 2,
+   "explanation": "meretricious — falsely attractive.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: falsely attractive.",
+   "choices": [
+    "mercurial",
+    "manifold",
+    "meterological",
+    "meretricious"
+   ],
+   "answer": 3,
+   "explanation": "meretricious — falsely attractive.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"meterological\" mean?",
+   "choices": [
+    "acting casual or disinterested.",
+    "pertaining to weather patters.",
+    "to become involved with another’s affairs.",
+    "an order or command."
+   ],
+   "answer": 1,
+   "explanation": "meterological — pertaining to weather patters.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: pertaining to weather patters.",
+   "choices": [
+    "mordant",
+    "multifaceted",
+    "meterological",
+    "novel"
+   ],
+   "answer": 2,
+   "explanation": "meterological — pertaining to weather patters.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"meticulous\" mean?",
+   "choices": [
+    "to irritate.",
+    "stubborn.",
+    "unimportant.",
+    "extremely detail-conscious."
+   ],
+   "answer": 3,
+   "explanation": "meticulous — extremely detail-conscious.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: extremely detail-conscious.",
+   "choices": [
+    "meticulous",
+    "motley",
+    "modicum",
+    "multifaceted"
+   ],
+   "answer": 0,
+   "explanation": "meticulous — extremely detail-conscious.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"mettle\" mean?",
+   "choices": [
+    "generous.",
+    "strength; stamina.",
+    "customary rules and standards.",
+    "acting casual or disinterested."
+   ],
+   "answer": 1,
+   "explanation": "mettle — strength; stamina.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: strength; stamina.",
+   "choices": [
+    "mettle",
+    "mendacity",
+    "meretricious",
+    "mawkish"
+   ],
+   "answer": 0,
+   "explanation": "mettle — strength; stamina.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"miasma\" mean?",
+   "choices": [
+    "a large number.",
+    "an unhealthy atmosphere.",
+    "made unclear.",
+    "bewildered or confused."
+   ],
+   "answer": 1,
+   "explanation": "miasma — an unhealthy atmosphere.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: an unhealthy atmosphere.",
+   "choices": [
+    "mordant",
+    "mendacity",
+    "miasma",
+    "morose"
+   ],
+   "answer": 2,
+   "explanation": "miasma — an unhealthy atmosphere.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"microcosm\" mean?",
+   "choices": [
+    "new, often needlessly so.",
+    "bossy.",
+    "made up of several different parts.",
+    "a small thing representing a larger thing."
+   ],
+   "answer": 3,
+   "explanation": "microcosm — a small thing representing a larger thing.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a small thing representing a larger thing.",
+   "choices": [
+    "mordant",
+    "microcosm",
+    "marginal",
+    "occluded"
+   ],
+   "answer": 1,
+   "explanation": "microcosm — a small thing representing a larger thing.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"milieu\" mean?",
+   "choices": [
+    "bitingly harsh, often in a funny way.",
+    "the lowest point.",
+    "setting or environment.",
+    "strikingly new."
+   ],
+   "answer": 2,
+   "explanation": "milieu — setting or environment.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: setting or environment.",
+   "choices": [
+    "malinger",
+    "mordant",
+    "milieu",
+    "nugatory"
+   ],
+   "answer": 2,
+   "explanation": "milieu — setting or environment.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"milquetoast\" mean?",
+   "choices": [
+    "a timid person.",
+    "the lowest point.",
+    "a beginner.",
+    "one who hates people."
+   ],
+   "answer": 0,
+   "explanation": "milquetoast — a timid person.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a timid person.",
+   "choices": [
+    "meld",
+    "milquetoast",
+    "malign",
+    "morass"
+   ],
+   "answer": 1,
+   "explanation": "milquetoast — a timid person.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"mimetic\" mean?",
+   "choices": [
+    "something that imitates or mimics.",
+    "foul-smelling.",
+    "lack of experience, wisdom or judgement.",
+    "to gather and organize."
+   ],
+   "answer": 0,
+   "explanation": "mimetic — something that imitates or mimics.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: something that imitates or mimics.",
+   "choices": [
+    "mimetic",
+    "mercenary",
+    "manacle",
+    "objurgation"
+   ],
+   "answer": 0,
+   "explanation": "mimetic — something that imitates or mimics.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"minatory\" mean?",
+   "choices": [
+    "a harsh reprimand or criticism.",
+    "famous for being bad.",
+    "threatening.",
+    "setting or environment."
+   ],
+   "answer": 2,
+   "explanation": "minatory — threatening.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: threatening.",
+   "choices": [
+    "nebulous",
+    "minatory",
+    "novitiate",
+    "monastic"
+   ],
+   "answer": 1,
+   "explanation": "minatory — threatening.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"minion\" mean?",
+   "choices": [
+    "a servant; a follower.",
+    "overly dramatic.",
+    "to merge; to blend.",
+    "a harsh reprimand or criticism."
+   ],
+   "answer": 0,
+   "explanation": "minion — a servant; a follower.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a servant; a follower.",
+   "choices": [
+    "minion",
+    "non",
+    "mawkish",
+    "milquetoast"
+   ],
+   "answer": 0,
+   "explanation": "minion — a servant; a follower.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"misanthrope\" mean?",
+   "choices": [
+    "to lessen or make less severe.",
+    "one who hates people.",
+    "an unhealthy atmosphere.",
+    "lack of experience, wisdom or judgement."
+   ],
+   "answer": 1,
+   "explanation": "misanthrope — one who hates people.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: one who hates people.",
+   "choices": [
+    "nostrum",
+    "misanthrope",
+    "modicum",
+    "miasma"
+   ],
+   "answer": 1,
+   "explanation": "misanthrope — one who hates people.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"miscreant\" mean?",
+   "choices": [
+    "stingy or cheap with money.",
+    "bewildered or confused.",
+    "a person who behaves badly or in a way that breaks the law.",
+    "something that imitates or mimics."
+   ],
+   "answer": 2,
+   "explanation": "miscreant — a person who behaves badly or in a way that breaks the law.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a person who behaves badly or in a way that breaks the law.",
+   "choices": [
+    "obfuscated",
+    "miscreant",
+    "marginal",
+    "nonplussed"
+   ],
+   "answer": 1,
+   "explanation": "miscreant — a person who behaves badly or in a way that breaks the law.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"miserly\" mean?",
+   "choices": [
+    "harshly critical statements; being discredited.",
+    "bossy.",
+    "hardened; stubbornly persistent.",
+    "stingy or cheap with money."
+   ],
+   "answer": 3,
+   "explanation": "miserly — stingy or cheap with money.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: stingy or cheap with money.",
+   "choices": [
+    "maelstrom",
+    "miserly",
+    "magnate",
+    "meretricious"
+   ],
+   "answer": 1,
+   "explanation": "miserly — stingy or cheap with money.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"misnomer\" mean?",
+   "choices": [
+    "bitingly harsh, often in a funny way.",
+    "a wrong or inappropriate name.",
+    "a small thing representing a larger thing.",
+    "overly sentimental."
+   ],
+   "answer": 1,
+   "explanation": "misnomer — a wrong or inappropriate name.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a wrong or inappropriate name.",
+   "choices": [
+    "misnomer",
+    "myriad",
+    "mitigate",
+    "nascent"
+   ],
+   "answer": 0,
+   "explanation": "misnomer — a wrong or inappropriate name.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"mitigate\" mean?",
+   "choices": [
+    "a subtle or slight distinction.",
+    "arousing or deserving hatred.",
+    "to lessen or make less severe.",
+    "extremely detail-conscious."
+   ],
+   "answer": 2,
+   "explanation": "mitigate — to lessen or make less severe.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to lessen or make less severe.",
+   "choices": [
+    "mawkish",
+    "marginal",
+    "normative",
+    "mitigate"
+   ],
+   "answer": 3,
+   "explanation": "mitigate — to lessen or make less severe.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"modicum\" mean?",
+   "choices": [
+    "to speak evil of.",
+    "coming into existence; new.",
+    "bitingly harsh, often in a funny way.",
+    "a small amount."
+   ],
+   "answer": 3,
+   "explanation": "modicum — a small amount.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a small amount.",
+   "choices": [
+    "motley",
+    "modicum",
+    "nontrivial",
+    "mendacity"
+   ],
+   "answer": 1,
+   "explanation": "modicum — a small amount.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"modish\" mean?",
+   "choices": [
+    "to speak evil of.",
+    "having strong authority; kingly.",
+    "fashionable.",
+    "made up of several different parts."
+   ],
+   "answer": 2,
+   "explanation": "modish — fashionable.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: fashionable.",
+   "choices": [
+    "mendacity",
+    "odious",
+    "modish",
+    "malevolent"
+   ],
+   "answer": 2,
+   "explanation": "modish — fashionable.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"monastic\" mean?",
+   "choices": [
+    "harshly critical statements; being discredited.",
+    "coming into existence; new.",
+    "strict; secluded; austere.",
+    "very small; inadequate."
+   ],
+   "answer": 2,
+   "explanation": "monastic — strict; secluded; austere.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: strict; secluded; austere.",
+   "choices": [
+    "minion",
+    "modicum",
+    "monastic",
+    "obeisance"
+   ],
+   "answer": 2,
+   "explanation": "monastic — strict; secluded; austere.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"morass\" mean?",
+   "choices": [
+    "a large number.",
+    "foul-smelling.",
+    "a situation that makes you stuck.",
+    "very limited."
+   ],
+   "answer": 2,
+   "explanation": "morass — a situation that makes you stuck.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a situation that makes you stuck.",
+   "choices": [
+    "magnanimous",
+    "morass",
+    "nettle",
+    "monastic"
+   ],
+   "answer": 1,
+   "explanation": "morass — a situation that makes you stuck.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"morbid\" mean?",
+   "choices": [
+    "plain.",
+    "obsessed with or overly focused on death.",
+    "threatening.",
+    "gloomy."
+   ],
+   "answer": 1,
+   "explanation": "morbid — obsessed with or overly focused on death.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: obsessed with or overly focused on death.",
+   "choices": [
+    "occluded",
+    "modicum",
+    "morbid",
+    "milieu"
+   ],
+   "answer": 2,
+   "explanation": "morbid — obsessed with or overly focused on death.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"mordant\" mean?",
+   "choices": [
+    "noticeable in an unwelcome way.",
+    "an unhealthy atmosphere.",
+    "bitingly harsh, often in a funny way.",
+    "a small amount."
+   ],
+   "answer": 2,
+   "explanation": "mordant — bitingly harsh, often in a funny way.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: bitingly harsh, often in a funny way.",
+   "choices": [
+    "milieu",
+    "meddle",
+    "objurgation",
+    "mordant"
+   ],
+   "answer": 3,
+   "explanation": "mordant — bitingly harsh, often in a funny way.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"mores\" mean?",
+   "choices": [
+    "foul-smelling.",
+    "customary rules and standards.",
+    "strict; secluded; austere.",
+    "something that imitates or mimics."
+   ],
+   "answer": 1,
+   "explanation": "mores — customary rules and standards.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: customary rules and standards.",
+   "choices": [
+    "mores",
+    "neophyte",
+    "obstreperous",
+    "meddle"
+   ],
+   "answer": 0,
+   "explanation": "mores — customary rules and standards.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"moribund\" mean?",
+   "choices": [
+    "dying.",
+    "misdeed, violation.",
+    "arousing or deserving hatred.",
+    "to lessen or make less severe."
+   ],
+   "answer": 0,
+   "explanation": "moribund — dying.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: dying.",
+   "choices": [
+    "mores",
+    "mellifluous",
+    "moribund",
+    "monastic"
+   ],
+   "answer": 2,
+   "explanation": "moribund — dying.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"morose\" mean?",
+   "choices": [
+    "gloomy.",
+    "foul-smelling.",
+    "prescribing a standard or model.",
+    "fashionable."
+   ],
+   "answer": 0,
+   "explanation": "morose — gloomy.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: gloomy.",
+   "choices": [
+    "morose",
+    "macerate",
+    "nadir",
+    "magnanimous"
+   ],
+   "answer": 0,
+   "explanation": "morose — gloomy.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"motile\" mean?",
+   "choices": [
+    "harmful.",
+    "acting casual or disinterested.",
+    "a person who behaves badly or in a way that breaks the law.",
+    "having the ability to move."
+   ],
+   "answer": 3,
+   "explanation": "motile — having the ability to move.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: having the ability to move.",
+   "choices": [
+    "makeshift",
+    "maelstrom",
+    "multifaceted",
+    "motile"
+   ],
+   "answer": 3,
+   "explanation": "motile — having the ability to move.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"motley\" mean?",
+   "choices": [
+    "a harsh reprimand or criticism.",
+    "to gather and organize.",
+    "very limited.",
+    "made up of several different parts."
+   ],
+   "answer": 3,
+   "explanation": "motley — made up of several different parts.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: made up of several different parts.",
+   "choices": [
+    "notorious",
+    "motley",
+    "malinger",
+    "mitigate"
+   ],
+   "answer": 1,
+   "explanation": "motley — made up of several different parts.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"multifaceted\" mean?",
+   "choices": [
+    "stinky.",
+    "not unimportant.",
+    "having many aspects or parts.",
+    "a wrong or inappropriate name."
+   ],
+   "answer": 2,
+   "explanation": "multifaceted — having many aspects or parts.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: having many aspects or parts.",
+   "choices": [
+    "meld",
+    "odious",
+    "marshal",
+    "multifaceted"
+   ],
+   "answer": 3,
+   "explanation": "multifaceted — having many aspects or parts.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"mundane\" mean?",
+   "choices": [
+    "noticeable in an unwelcome way.",
+    "unimportant.",
+    "commonplace.",
+    "to speak evil of."
+   ],
+   "answer": 2,
+   "explanation": "mundane — commonplace.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: commonplace.",
+   "choices": [
+    "mundane",
+    "mendacity",
+    "mimetic",
+    "nonpareil"
+   ],
+   "answer": 0,
+   "explanation": "mundane — commonplace.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"munificent\" mean?",
+   "choices": [
+    "coming into existence; new.",
+    "to merge; to blend.",
+    "undesirable; offensive.",
+    "generous or giving."
+   ],
+   "answer": 3,
+   "explanation": "munificent — generous or giving.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: generous or giving.",
+   "choices": [
+    "mendicant",
+    "marginal",
+    "munificent",
+    "nuance"
+   ],
+   "answer": 2,
+   "explanation": "munificent — generous or giving.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"myopic\" mean?",
+   "choices": [
+    "a beggar.",
+    "setting or environment.",
+    "a gesture to show respect.",
+    "shortsighted."
+   ],
+   "answer": 3,
+   "explanation": "myopic — shortsighted.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: shortsighted.",
+   "choices": [
+    "nebulous",
+    "officious",
+    "meterological",
+    "myopic"
+   ],
+   "answer": 3,
+   "explanation": "myopic — shortsighted.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"myriad\" mean?",
+   "choices": [
+    "strikingly new.",
+    "able to be shaped.",
+    "to weaken, break down, or make soft.",
+    "a large number."
+   ],
+   "answer": 3,
+   "explanation": "myriad — a large number.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a large number.",
+   "choices": [
+    "obtrusive",
+    "odious",
+    "myriad",
+    "morass"
+   ],
+   "answer": 2,
+   "explanation": "myriad — a large number.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"nadir\" mean?",
+   "choices": [
+    "stubborn.",
+    "a person who behaves badly or in a way that breaks the law.",
+    "the lowest point.",
+    "unfairly hiring family."
+   ],
+   "answer": 2,
+   "explanation": "nadir — the lowest point.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: the lowest point.",
+   "choices": [
+    "mordant",
+    "malfeasance",
+    "normative",
+    "nadir"
+   ],
+   "answer": 3,
+   "explanation": "nadir — the lowest point.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"naïveté\" mean?",
+   "choices": [
+    "to irritate.",
+    "lack of experience, wisdom or judgement.",
+    "dying.",
+    "a subtle or slight distinction."
+   ],
+   "answer": 1,
+   "explanation": "naïveté — lack of experience, wisdom or judgement.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: lack of experience, wisdom or judgement.",
+   "choices": [
+    "normative",
+    "mitigate",
+    "macerate",
+    "naïveté"
+   ],
+   "answer": 3,
+   "explanation": "naïveté — lack of experience, wisdom or judgement.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"nascent\" mean?",
+   "choices": [
+    "to irritate.",
+    "harshly critical statements; being discredited.",
+    "coming into existence; new.",
+    "unfairly hiring family."
+   ],
+   "answer": 2,
+   "explanation": "nascent — coming into existence; new.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: coming into existence; new.",
+   "choices": [
+    "objectionable",
+    "nascent",
+    "newfangled",
+    "mimetic"
+   ],
+   "answer": 1,
+   "explanation": "nascent — coming into existence; new.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"nebulous\" mean?",
+   "choices": [
+    "vague.",
+    "a crafty scheme.",
+    "very limited.",
+    "strict; secluded; austere."
+   ],
+   "answer": 0,
+   "explanation": "nebulous — vague.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: vague.",
+   "choices": [
+    "mundane",
+    "morbid",
+    "nebulous",
+    "maudlin"
+   ],
+   "answer": 2,
+   "explanation": "nebulous — vague.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"neophyte\" mean?",
+   "choices": [
+    "a beginner.",
+    "overly sentimental.",
+    "a small amount.",
+    "not unimportant."
+   ],
+   "answer": 0,
+   "explanation": "neophyte — a beginner.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a beginner.",
+   "choices": [
+    "normative",
+    "monastic",
+    "neophyte",
+    "obfuscated"
+   ],
+   "answer": 2,
+   "explanation": "neophyte — a beginner.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"nepotism\" mean?",
+   "choices": [
+    "a timid person.",
+    "unfairly hiring family.",
+    "to weaken, break down, or make soft.",
+    "dying."
+   ],
+   "answer": 1,
+   "explanation": "nepotism — unfairly hiring family.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: unfairly hiring family.",
+   "choices": [
+    "nondescript",
+    "nepotism",
+    "obsequious",
+    "nonplussed"
+   ],
+   "answer": 1,
+   "explanation": "nepotism — unfairly hiring family.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"nettle\" mean?",
+   "choices": [
+    "to become involved with another’s affairs.",
+    "lack of experience, wisdom or judgement.",
+    "to irritate.",
+    "to gather and organize."
+   ],
+   "answer": 2,
+   "explanation": "nettle — to irritate.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to irritate.",
+   "choices": [
+    "nugatory",
+    "maelstrom",
+    "nettle",
+    "misnomer"
+   ],
+   "answer": 2,
+   "explanation": "nettle — to irritate.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"newfangled\" mean?",
+   "choices": [
+    "new, often needlessly so.",
+    "obsessed with or overly focused on death.",
+    "having a sweet, smooth, rich flow.",
+    "bitingly harsh, often in a funny way."
+   ],
+   "answer": 0,
+   "explanation": "newfangled — new, often needlessly so.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: new, often needlessly so.",
+   "choices": [
+    "newfangled",
+    "nostalgia",
+    "neophyte",
+    "minatory"
+   ],
+   "answer": 0,
+   "explanation": "newfangled — new, often needlessly so.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"noisome\" mean?",
+   "choices": [
+    "stinky.",
+    "the lowest point.",
+    "generous or giving.",
+    "falsely attractive."
+   ],
+   "answer": 0,
+   "explanation": "noisome — stinky.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: stinky.",
+   "choices": [
+    "mores",
+    "noisome",
+    "mimetic",
+    "modish"
+   ],
+   "answer": 1,
+   "explanation": "noisome — stinky.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"non\" mean?",
+   "choices": [
+    "serving as a temporary substitute.",
+    "foul-smelling.",
+    "to restrain.",
+    "sequitur (n): something unrelated."
+   ],
+   "answer": 3,
+   "explanation": "non — sequitur (n): something unrelated.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: sequitur (n): something unrelated.",
+   "choices": [
+    "mendacity",
+    "microcosm",
+    "mawkish",
+    "non"
+   ],
+   "answer": 3,
+   "explanation": "non — sequitur (n): something unrelated.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"nonchalant\" mean?",
+   "choices": [
+    "hardened; stubbornly persistent.",
+    "a beginner.",
+    "acting casual or disinterested.",
+    "having rapidly changing moods."
+   ],
+   "answer": 2,
+   "explanation": "nonchalant — acting casual or disinterested.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: acting casual or disinterested.",
+   "choices": [
+    "nuance",
+    "multifaceted",
+    "nonchalant",
+    "mendicant"
+   ],
+   "answer": 2,
+   "explanation": "nonchalant — acting casual or disinterested.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"nondescript\" mean?",
+   "choices": [
+    "to become involved with another’s affairs.",
+    "prescribing a standard or model.",
+    "plain.",
+    "setting or environment."
+   ],
+   "answer": 2,
+   "explanation": "nondescript — plain.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: plain.",
+   "choices": [
+    "mundane",
+    "meld",
+    "morbid",
+    "nondescript"
+   ],
+   "answer": 3,
+   "explanation": "nondescript — plain.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"nonpareil\" mean?",
+   "choices": [
+    "having no equal.",
+    "customary rules and standards.",
+    "shortsighted.",
+    "extremely detail-conscious."
+   ],
+   "answer": 0,
+   "explanation": "nonpareil — having no equal.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: having no equal.",
+   "choices": [
+    "melodramatic",
+    "nadir",
+    "malleable",
+    "nonpareil"
+   ],
+   "answer": 3,
+   "explanation": "nonpareil — having no equal.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"nonplussed\" mean?",
+   "choices": [
+    "a task suitable to a servant.",
+    "having no equal.",
+    "bewildered or confused.",
+    "a gesture to show respect."
+   ],
+   "answer": 2,
+   "explanation": "nonplussed — bewildered or confused.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: bewildered or confused.",
+   "choices": [
+    "mephitic",
+    "nuance",
+    "magisterial",
+    "nonplussed"
+   ],
+   "answer": 3,
+   "explanation": "nonplussed — bewildered or confused.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"nontrivial\" mean?",
+   "choices": [
+    "an unhealthy atmosphere.",
+    "coming into existence; new.",
+    "not unimportant.",
+    "a small thing representing a larger thing."
+   ],
+   "answer": 2,
+   "explanation": "nontrivial — not unimportant.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: not unimportant.",
+   "choices": [
+    "neophyte",
+    "nonchalant",
+    "nontrivial",
+    "modish"
+   ],
+   "answer": 2,
+   "explanation": "nontrivial — not unimportant.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"normative\" mean?",
+   "choices": [
+    "prescribing a standard or model.",
+    "something that imitates or mimics.",
+    "a wrong or inappropriate name.",
+    "new, often needlessly so."
+   ],
+   "answer": 0,
+   "explanation": "normative — prescribing a standard or model.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: prescribing a standard or model.",
+   "choices": [
+    "non",
+    "mendicant",
+    "normative",
+    "occluded"
+   ],
+   "answer": 2,
+   "explanation": "normative — prescribing a standard or model.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"nostalgia\" mean?",
+   "choices": [
+    "a beginner.",
+    "the lowest point.",
+    "a bittersweet longing for the past.",
+    "able to be shaped."
+   ],
+   "answer": 2,
+   "explanation": "nostalgia — a bittersweet longing for the past.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a bittersweet longing for the past.",
+   "choices": [
+    "meld",
+    "noxious",
+    "nostalgia",
+    "meterological"
+   ],
+   "answer": 2,
+   "explanation": "nostalgia — a bittersweet longing for the past.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"nostrum\" mean?",
+   "choices": [
+    "threatening.",
+    "having many aspects or parts.",
+    "a questionable medicine or remedy.",
+    "harmful."
+   ],
+   "answer": 2,
+   "explanation": "nostrum — a questionable medicine or remedy.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a questionable medicine or remedy.",
+   "choices": [
+    "morose",
+    "malevolent",
+    "obstinate",
+    "nostrum"
+   ],
+   "answer": 3,
+   "explanation": "nostrum — a questionable medicine or remedy.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"notorious\" mean?",
+   "choices": [
+    "falsely attractive.",
+    "famous for being bad.",
+    "to weaken, break down, or make soft.",
+    "strength; stamina."
+   ],
+   "answer": 1,
+   "explanation": "notorious — famous for being bad.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: famous for being bad.",
+   "choices": [
+    "monastic",
+    "obdurate",
+    "mores",
+    "notorious"
+   ],
+   "answer": 3,
+   "explanation": "notorious — famous for being bad.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"novel\" mean?",
+   "choices": [
+    "strikingly new.",
+    "a questionable medicine or remedy.",
+    "an unhealthy atmosphere.",
+    "undesirable; offensive."
+   ],
+   "answer": 0,
+   "explanation": "novel — strikingly new.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: strikingly new.",
+   "choices": [
+    "nascent",
+    "noisome",
+    "novel",
+    "mimetic"
+   ],
+   "answer": 2,
+   "explanation": "novel — strikingly new.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"novitiate\" mean?",
+   "choices": [
+    "to lessen or make less severe.",
+    "plain.",
+    "having many aspects or parts.",
+    "a beginner."
+   ],
+   "answer": 3,
+   "explanation": "novitiate — a beginner.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a beginner.",
+   "choices": [
+    "moribund",
+    "marginal",
+    "morose",
+    "novitiate"
+   ],
+   "answer": 3,
+   "explanation": "novitiate — a beginner.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"noxious\" mean?",
+   "choices": [
+    "harmful.",
+    "motivated by money.",
+    "noticeable in an unwelcome way.",
+    "having rapidly changing moods."
+   ],
+   "answer": 0,
+   "explanation": "noxious — harmful.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: harmful.",
+   "choices": [
+    "meterological",
+    "melodramatic",
+    "noxious",
+    "menial"
+   ],
+   "answer": 2,
+   "explanation": "noxious — harmful.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"nuance\" mean?",
+   "choices": [
+    "to speak evil of.",
+    "to lessen or make less severe.",
+    "a subtle or slight distinction.",
+    "made up of several different parts."
+   ],
+   "answer": 2,
+   "explanation": "nuance — a subtle or slight distinction.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a subtle or slight distinction.",
+   "choices": [
+    "mendacity",
+    "nontrivial",
+    "meretricious",
+    "nuance"
+   ],
+   "answer": 3,
+   "explanation": "nuance — a subtle or slight distinction.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"nugatory\" mean?",
+   "choices": [
+    "stubborn.",
+    "undesirable; offensive.",
+    "a task suitable to a servant.",
+    "unimportant."
+   ],
+   "answer": 3,
+   "explanation": "nugatory — unimportant.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: unimportant.",
+   "choices": [
+    "mundane",
+    "nugatory",
+    "minatory",
+    "nostrum"
+   ],
+   "answer": 1,
+   "explanation": "nugatory — unimportant.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"obdurate\" mean?",
+   "choices": [
+    "motivated by money.",
+    "serving as a temporary substitute.",
+    "threatening.",
+    "hardened; stubbornly persistent."
+   ],
+   "answer": 3,
+   "explanation": "obdurate — hardened; stubbornly persistent.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: hardened; stubbornly persistent.",
+   "choices": [
+    "obstinate",
+    "meld",
+    "non",
+    "obdurate"
+   ],
+   "answer": 3,
+   "explanation": "obdurate — hardened; stubbornly persistent.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"obeisance\" mean?",
+   "choices": [
+    "a bittersweet longing for the past.",
+    "not influenced by personal perspective.",
+    "a gesture to show respect.",
+    "hardened; stubbornly persistent."
+   ],
+   "answer": 2,
+   "explanation": "obeisance — a gesture to show respect.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a gesture to show respect.",
+   "choices": [
+    "minion",
+    "obeisance",
+    "occluded",
+    "objective"
+   ],
+   "answer": 1,
+   "explanation": "obeisance — a gesture to show respect.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"obfuscated\" mean?",
+   "choices": [
+    "arousing or deserving hatred.",
+    "made unclear.",
+    "stingy or cheap with money.",
+    "plain."
+   ],
+   "answer": 1,
+   "explanation": "obfuscated — made unclear.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: made unclear.",
+   "choices": [
+    "manifold",
+    "obfuscated",
+    "novel",
+    "nuance"
+   ],
+   "answer": 1,
+   "explanation": "obfuscated — made unclear.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"objectionable\" mean?",
+   "choices": [
+    "diverse; varied.",
+    "pertaining to weather patters.",
+    "sequitur (n): something unrelated.",
+    "undesirable; offensive."
+   ],
+   "answer": 3,
+   "explanation": "objectionable — undesirable; offensive.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: undesirable; offensive.",
+   "choices": [
+    "microcosm",
+    "malevolent",
+    "meticulous",
+    "objectionable"
+   ],
+   "answer": 3,
+   "explanation": "objectionable — undesirable; offensive.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"objective\" mean?",
+   "choices": [
+    "not influenced by personal perspective.",
+    "a harsh reprimand or criticism.",
+    "shortsighted.",
+    "an unhealthy atmosphere."
+   ],
+   "answer": 0,
+   "explanation": "objective — not influenced by personal perspective.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: not influenced by personal perspective.",
+   "choices": [
+    "marshal",
+    "miserly",
+    "obloquy",
+    "objective"
+   ],
+   "answer": 3,
+   "explanation": "objective — not influenced by personal perspective.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"objurgation\" mean?",
+   "choices": [
+    "generous.",
+    "coming into existence; new.",
+    "a harsh reprimand or criticism.",
+    "a small amount."
+   ],
+   "answer": 2,
+   "explanation": "objurgation — a harsh reprimand or criticism.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a harsh reprimand or criticism.",
+   "choices": [
+    "objurgation",
+    "minion",
+    "non",
+    "moribund"
+   ],
+   "answer": 0,
+   "explanation": "objurgation — a harsh reprimand or criticism.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"obloquy\" mean?",
+   "choices": [
+    "harshly critical statements; being discredited.",
+    "to fake sickness to avoid working.",
+    "bitingly harsh, often in a funny way.",
+    "bossy."
+   ],
+   "answer": 0,
+   "explanation": "obloquy — harshly critical statements; being discredited.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: harshly critical statements; being discredited.",
+   "choices": [
+    "multifaceted",
+    "obloquy",
+    "mordant",
+    "maudlin"
+   ],
+   "answer": 1,
+   "explanation": "obloquy — harshly critical statements; being discredited.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"obsequious\" mean?",
+   "choices": [
+    "a bittersweet longing for the past.",
+    "too eager to help or obey.",
+    "a wrong or inappropriate name.",
+    "strikingly new."
+   ],
+   "answer": 1,
+   "explanation": "obsequious — too eager to help or obey.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: too eager to help or obey.",
+   "choices": [
+    "mawkish",
+    "obsequious",
+    "morass",
+    "meager"
+   ],
+   "answer": 1,
+   "explanation": "obsequious — too eager to help or obey.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"obstinate\" mean?",
+   "choices": [
+    "a beginner.",
+    "stubborn.",
+    "gloomy.",
+    "stingy or cheap with money."
+   ],
+   "answer": 1,
+   "explanation": "obstinate — stubborn.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: stubborn.",
+   "choices": [
+    "maudlin",
+    "obstinate",
+    "morass",
+    "nonplussed"
+   ],
+   "answer": 1,
+   "explanation": "obstinate — stubborn.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"obstreperous\" mean?",
+   "choices": [
+    "bossy.",
+    "having strong authority; kingly.",
+    "stubbornly resistant to control; noisy.",
+    "a beggar."
+   ],
+   "answer": 2,
+   "explanation": "obstreperous — stubbornly resistant to control; noisy.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: stubbornly resistant to control; noisy.",
+   "choices": [
+    "obstreperous",
+    "mendacity",
+    "menial",
+    "myopic"
+   ],
+   "answer": 0,
+   "explanation": "obstreperous — stubbornly resistant to control; noisy.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"obtrusive\" mean?",
+   "choices": [
+    "famous for being bad.",
+    "a bittersweet longing for the past.",
+    "noticeable in an unwelcome way.",
+    "sequitur (n): something unrelated."
+   ],
+   "answer": 2,
+   "explanation": "obtrusive — noticeable in an unwelcome way.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: noticeable in an unwelcome way.",
+   "choices": [
+    "mercurial",
+    "obtrusive",
+    "noisome",
+    "nonchalant"
+   ],
+   "answer": 1,
+   "explanation": "obtrusive — noticeable in an unwelcome way.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"occluded\" mean?",
+   "choices": [
+    "closed up; blocked.",
+    "made unclear.",
+    "setting or environment.",
+    "sequitur (n): something unrelated."
+   ],
+   "answer": 0,
+   "explanation": "occluded — closed up; blocked.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: closed up; blocked.",
+   "choices": [
+    "mimetic",
+    "nettle",
+    "occluded",
+    "naïveté"
+   ],
+   "answer": 2,
+   "explanation": "occluded — closed up; blocked.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"odious\" mean?",
+   "choices": [
+    "arousing or deserving hatred.",
+    "strict; secluded; austere.",
+    "something violently powerful; a whirlpool.",
+    "fashionable."
+   ],
+   "answer": 0,
+   "explanation": "odious — arousing or deserving hatred.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: arousing or deserving hatred.",
+   "choices": [
+    "moribund",
+    "mendicant",
+    "odious",
+    "milieu"
+   ],
+   "answer": 2,
+   "explanation": "odious — arousing or deserving hatred.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"officious\" mean?",
+   "choices": [
+    "a large number.",
+    "bossy.",
+    "arousing or deserving hatred.",
+    "stinky."
+   ],
+   "answer": 1,
+   "explanation": "officious — bossy.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: bossy.",
+   "choices": [
+    "officious",
+    "nonpareil",
+    "nondescript",
+    "newfangled"
+   ],
+   "answer": 0,
+   "explanation": "officious — bossy.",
+   "source": "GRE Vocab Capacity · M–O",
+   "topic": "M–O",
+   "topic_n": 1
+  }
+ ]
+}

@@ -1,0 +1,2804 @@
+{
+ "questions": [
+  {
+   "question": "What does \"refracted\" mean?",
+   "choices": [
+    "mocking (in a mean way).",
+    "to avoid a duty.",
+    "distorted or changed from an initial direction.",
+    "submissive."
+   ],
+   "answer": 2,
+   "explanation": "refracted — distorted or changed from an initial direction.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: distorted or changed from an initial direction.",
+   "choices": [
+    "secretes",
+    "replete",
+    "riposte",
+    "refracted"
+   ],
+   "answer": 3,
+   "explanation": "refracted — distorted or changed from an initial direction.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"refractory\" mean?",
+   "choices": [
+    "forms and gives off.",
+    "enjoyment from others' troubles.",
+    "round; full; plump.",
+    "stubborn; unmanageable."
+   ],
+   "answer": 3,
+   "explanation": "refractory — stubborn; unmanageable.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: stubborn; unmanageable.",
+   "choices": [
+    "remedial",
+    "refractory",
+    "resolute",
+    "sere"
+   ],
+   "answer": 1,
+   "explanation": "refractory — stubborn; unmanageable.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"refulgent\" mean?",
+   "choices": [
+    "brightly shining.",
+    "to give up to or return to.",
+    "to put aside or postpone.",
+    "optimistic."
+   ],
+   "answer": 0,
+   "explanation": "refulgent — brightly shining.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: brightly shining.",
+   "choices": [
+    "refulgent",
+    "semblance",
+    "saccharine",
+    "scuffle"
+   ],
+   "answer": 0,
+   "explanation": "refulgent — brightly shining.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"refute\" mean?",
+   "choices": [
+    "to speak against or disprove.",
+    "weak.",
+    "sharply critical.",
+    "mocking (in a mean way)."
+   ],
+   "answer": 0,
+   "explanation": "refute — to speak against or disprove.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to speak against or disprove.",
+   "choices": [
+    "sapid",
+    "schism",
+    "refute",
+    "salutary"
+   ],
+   "answer": 2,
+   "explanation": "refute — to speak against or disprove.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"rejuvenated\" mean?",
+   "choices": [
+    "having integrity, or being exact.",
+    "basic; primitive.",
+    "gave new life to.",
+    "something that imitates another's idea."
+   ],
+   "answer": 2,
+   "explanation": "rejuvenated — gave new life to.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: gave new life to.",
+   "choices": [
+    "resurgence",
+    "rejuvenated",
+    "sentient",
+    "shard"
+   ],
+   "answer": 1,
+   "explanation": "rejuvenated — gave new life to.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"relinquish\" mean?",
+   "choices": [
+    "a break or split.",
+    "famous in a good way.",
+    "to give up to or return to.",
+    "the act of thinking about the past."
+   ],
+   "answer": 2,
+   "explanation": "relinquish — to give up to or return to.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to give up to or return to.",
+   "choices": [
+    "rift",
+    "relinquish",
+    "resonant",
+    "resigned"
+   ],
+   "answer": 1,
+   "explanation": "relinquish — to give up to or return to.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"relish\" mean?",
+   "choices": [
+    "satisfied.",
+    "a comeback.",
+    "to enjoy; to savor.",
+    "to put aside or postpone."
+   ],
+   "answer": 2,
+   "explanation": "relish — to enjoy; to savor.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to enjoy; to savor.",
+   "choices": [
+    "reverent",
+    "scapegoat",
+    "relish",
+    "revile"
+   ],
+   "answer": 2,
+   "explanation": "relish — to enjoy; to savor.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"remedial\" mean?",
+   "choices": [
+    "similar to, evoking.",
+    "a brief fight.",
+    "intended to correct at a basic level.",
+    "good for your health."
+   ],
+   "answer": 2,
+   "explanation": "remedial — intended to correct at a basic level.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: intended to correct at a basic level.",
+   "choices": [
+    "remedial",
+    "shelve",
+    "refulgent",
+    "renowned"
+   ],
+   "answer": 0,
+   "explanation": "remedial — intended to correct at a basic level.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"reminiscent\" mean?",
+   "choices": [
+    "gave new life to.",
+    "to put a sudden end to; to injure.",
+    "similar to, evoking.",
+    "creating sonic vibrations (literal), connecting on a deep level (metaphorical)."
+   ],
+   "answer": 2,
+   "explanation": "reminiscent — similar to, evoking.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: similar to, evoking.",
+   "choices": [
+    "sangfroid",
+    "scuttle",
+    "scrutinize",
+    "reminiscent"
+   ],
+   "answer": 3,
+   "explanation": "reminiscent — similar to, evoking.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"remiss\" mean?",
+   "choices": [
+    "careless.",
+    "to put aside or postpone.",
+    "full.",
+    "sparkling; brilliant."
+   ],
+   "answer": 0,
+   "explanation": "remiss — careless.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: careless.",
+   "choices": [
+    "remiss",
+    "sacrosanct",
+    "sere",
+    "scuffle"
+   ],
+   "answer": 0,
+   "explanation": "remiss — careless.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"remunerated\" mean?",
+   "choices": [
+    "an outward appearance; an image.",
+    "compensated or paid for.",
+    "having sense perception; conscious.",
+    "to enthusiastically praise."
+   ],
+   "answer": 1,
+   "explanation": "remunerated — compensated or paid for.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: compensated or paid for.",
+   "choices": [
+    "ruffian",
+    "retrenchment",
+    "remunerated",
+    "scrupulous"
+   ],
+   "answer": 2,
+   "explanation": "remunerated — compensated or paid for.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"renowned\" mean?",
+   "choices": [
+    "to enjoy; to savor.",
+    "holy.",
+    "famous in a good way.",
+    "a disagreement."
+   ],
+   "answer": 2,
+   "explanation": "renowned — famous in a good way.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: famous in a good way.",
+   "choices": [
+    "reminiscent",
+    "renowned",
+    "resurgence",
+    "resolute"
+   ],
+   "answer": 1,
+   "explanation": "renowned — famous in a good way.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"repertoire\" mean?",
+   "choices": [
+    "“bag of tricks,” canon.",
+    "sweet in a fake way.",
+    "full.",
+    "firmly determined."
+   ],
+   "answer": 0,
+   "explanation": "repertoire — “bag of tricks,” canon.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: “bag of tricks,” canon.",
+   "choices": [
+    "salacious",
+    "respite",
+    "repertoire",
+    "sanguine"
+   ],
+   "answer": 2,
+   "explanation": "repertoire — “bag of tricks,” canon.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"replete\" mean?",
+   "choices": [
+    "full.",
+    "something that imitates another's idea.",
+    "brightly shining.",
+    "careful; hardworking; diligent."
+   ],
+   "answer": 0,
+   "explanation": "replete — full.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: full.",
+   "choices": [
+    "refracted",
+    "retrenchment",
+    "replete",
+    "scathing"
+   ],
+   "answer": 2,
+   "explanation": "replete — full.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"reprehensible\" mean?",
+   "choices": [
+    "funny; inclined to laugh.",
+    "shy.",
+    "deserving blame.",
+    "forms and gives off."
+   ],
+   "answer": 2,
+   "explanation": "reprehensible — deserving blame.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: deserving blame.",
+   "choices": [
+    "reverberate",
+    "repudiate",
+    "reprehensible",
+    "scanty"
+   ],
+   "answer": 2,
+   "explanation": "reprehensible — deserving blame.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"reprobate\" mean?",
+   "choices": [
+    "evil.",
+    "to revise, improve, or make over.",
+    "something that imitates another's idea.",
+    "to destroy; to scrap."
+   ],
+   "answer": 0,
+   "explanation": "reprobate — evil.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: evil.",
+   "choices": [
+    "reprehensible",
+    "scofflaw",
+    "saccharine",
+    "reprobate"
+   ],
+   "answer": 3,
+   "explanation": "reprobate — evil.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"reprove\" mean?",
+   "choices": [
+    "a reduction.",
+    "an outward appearance; an image.",
+    "to destroy; to scrap.",
+    "to gently criticize or correct."
+   ],
+   "answer": 3,
+   "explanation": "reprove — to gently criticize or correct.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to gently criticize or correct.",
+   "choices": [
+    "rickety",
+    "reprove",
+    "schadenfreude",
+    "refractory"
+   ],
+   "answer": 1,
+   "explanation": "reprove — to gently criticize or correct.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"repudiate\" mean?",
+   "choices": [
+    "satisfied.",
+    "reserved; quiet.",
+    "to refuse to accept; to reject.",
+    "basic; primitive."
+   ],
+   "answer": 2,
+   "explanation": "repudiate — to refuse to accept; to reject.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to refuse to accept; to reject.",
+   "choices": [
+    "sanguine",
+    "repudiate",
+    "scintillating",
+    "scrutinize"
+   ],
+   "answer": 1,
+   "explanation": "repudiate — to refuse to accept; to reject.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"repugnant\" mean?",
+   "choices": [
+    "gross.",
+    "an outward appearance; an image.",
+    "rigid; reluctant to adapt or compromise.",
+    "appealing to sexual desire."
+   ],
+   "answer": 0,
+   "explanation": "repugnant — gross.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: gross.",
+   "choices": [
+    "scuttle",
+    "risible",
+    "repugnant",
+    "relinquish"
+   ],
+   "answer": 2,
+   "explanation": "repugnant — gross.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"requisite\" mean?",
+   "choices": [
+    "the act of thinking about the past.",
+    "using quotable or preachy sayings.",
+    "necessary.",
+    "one that takes the blame."
+   ],
+   "answer": 2,
+   "explanation": "requisite — necessary.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: necessary.",
+   "choices": [
+    "sententious",
+    "repugnant",
+    "restitution",
+    "requisite"
+   ],
+   "answer": 3,
+   "explanation": "requisite — necessary.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"resigned\" mean?",
+   "choices": [
+    "reluctantly accepting of a bad situation.",
+    "a broken piece of something fragile.",
+    "self-proclaimed.",
+    "a brutal person."
+   ],
+   "answer": 0,
+   "explanation": "resigned — reluctantly accepting of a bad situation.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: reluctantly accepting of a bad situation.",
+   "choices": [
+    "resolute",
+    "sham",
+    "scanty",
+    "resigned"
+   ],
+   "answer": 3,
+   "explanation": "resigned — reluctantly accepting of a bad situation.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"resilient\" mean?",
+   "choices": [
+    "basic; primitive.",
+    "to enjoy; to savor.",
+    "a short rest.",
+    "sturdy; flexible."
+   ],
+   "answer": 3,
+   "explanation": "resilient — sturdy; flexible.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: sturdy; flexible.",
+   "choices": [
+    "resilient",
+    "roborant",
+    "secular",
+    "robust"
+   ],
+   "answer": 0,
+   "explanation": "resilient — sturdy; flexible.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"resolute\" mean?",
+   "choices": [
+    "to gently criticize or correct.",
+    "round; full; plump.",
+    "firmly determined.",
+    "to speak against or disprove."
+   ],
+   "answer": 2,
+   "explanation": "resolute — firmly determined.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: firmly determined.",
+   "choices": [
+    "scofflaw",
+    "rudimentary",
+    "resolute",
+    "risque"
+   ],
+   "answer": 2,
+   "explanation": "resolute — firmly determined.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"resonant\" mean?",
+   "choices": [
+    "luck.",
+    "intended to correct at a basic level.",
+    "basic; primitive.",
+    "creating sonic vibrations (literal), connecting on a deep level (metaphorical)."
+   ],
+   "answer": 3,
+   "explanation": "resonant — creating sonic vibrations (literal), connecting on a deep level (metaphorical).",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: creating sonic vibrations (literal), connecting on a deep level (metaphorical).",
+   "choices": [
+    "sardonic",
+    "resonant",
+    "respite",
+    "restitution"
+   ],
+   "answer": 1,
+   "explanation": "resonant — creating sonic vibrations (literal), connecting on a deep level (metaphorical).",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"respite\" mean?",
+   "choices": [
+    "compensated or paid for.",
+    "coolness and composure.",
+    "a short rest.",
+    "creating sonic vibrations (literal), connecting on a deep level (metaphorical)."
+   ],
+   "answer": 2,
+   "explanation": "respite — a short rest.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a short rest.",
+   "choices": [
+    "respite",
+    "rotund",
+    "rudimentary",
+    "refulgent"
+   ],
+   "answer": 0,
+   "explanation": "respite — a short rest.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"resplendent\" mean?",
+   "choices": [
+    "sharply critical.",
+    "shining brilliantly.",
+    "sweet in a fake way.",
+    "sparkling; brilliant."
+   ],
+   "answer": 1,
+   "explanation": "resplendent — shining brilliantly.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: shining brilliantly.",
+   "choices": [
+    "resplendent",
+    "revulsion",
+    "sapid",
+    "revanche"
+   ],
+   "answer": 0,
+   "explanation": "resplendent — shining brilliantly.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"restitution\" mean?",
+   "choices": [
+    "narrow-minded.",
+    "a comeback.",
+    "weak.",
+    "the act of making up for something bad."
+   ],
+   "answer": 3,
+   "explanation": "restitution — the act of making up for something bad.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: the act of making up for something bad.",
+   "choices": [
+    "semblance",
+    "self-styled",
+    "restitution",
+    "schism"
+   ],
+   "answer": 2,
+   "explanation": "restitution — the act of making up for something bad.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"restive\" mean?",
+   "choices": [
+    "restless; fidgety.",
+    "the act of thinking about the past.",
+    "evil.",
+    "to revise, improve, or make over."
+   ],
+   "answer": 0,
+   "explanation": "restive — restless; fidgety.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: restless; fidgety.",
+   "choices": [
+    "sapient",
+    "robust",
+    "remiss",
+    "restive"
+   ],
+   "answer": 3,
+   "explanation": "restive — restless; fidgety.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"resurgence\" mean?",
+   "choices": [
+    "luck.",
+    "to put aside or postpone.",
+    "a comeback.",
+    "careful; hardworking; diligent."
+   ],
+   "answer": 2,
+   "explanation": "resurgence — a comeback.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a comeback.",
+   "choices": [
+    "scathing",
+    "resurgence",
+    "refractory",
+    "salacious"
+   ],
+   "answer": 1,
+   "explanation": "resurgence — a comeback.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"reticent\" mean?",
+   "choices": [
+    "something that imitates another's idea.",
+    "healthy; strong; rich; full.",
+    "submissive.",
+    "reserved; quiet."
+   ],
+   "answer": 3,
+   "explanation": "reticent — reserved; quiet.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: reserved; quiet.",
+   "choices": [
+    "riposte",
+    "scotch",
+    "reticent",
+    "rickety"
+   ],
+   "answer": 2,
+   "explanation": "reticent — reserved; quiet.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"retiring\" mean?",
+   "choices": [
+    "to enjoy; to savor.",
+    "shy.",
+    "inactive; lazy.",
+    "to put a sudden end to; to injure."
+   ],
+   "answer": 1,
+   "explanation": "retiring — shy.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: shy.",
+   "choices": [
+    "semblance",
+    "retiring",
+    "resilient",
+    "ruminate"
+   ],
+   "answer": 1,
+   "explanation": "retiring — shy.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"retrenchment\" mean?",
+   "choices": [
+    "a reduction.",
+    "not related to the spiritual or religious.",
+    "forms and gives off.",
+    "beneficial."
+   ],
+   "answer": 0,
+   "explanation": "retrenchment — a reduction.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a reduction.",
+   "choices": [
+    "retrenchment",
+    "ruffian",
+    "sanguine",
+    "resigned"
+   ],
+   "answer": 0,
+   "explanation": "retrenchment — a reduction.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"retrospection\" mean?",
+   "choices": [
+    "to enjoy; to savor.",
+    "optimistic.",
+    "enjoyment from others' troubles.",
+    "the act of thinking about the past."
+   ],
+   "answer": 3,
+   "explanation": "retrospection — the act of thinking about the past.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: the act of thinking about the past.",
+   "choices": [
+    "retrospection",
+    "shirk",
+    "sedentary",
+    "salient"
+   ],
+   "answer": 0,
+   "explanation": "retrospection — the act of thinking about the past.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"revamp\" mean?",
+   "choices": [
+    "to gently criticize or correct.",
+    "a comeback.",
+    "coolness and composure.",
+    "to revise, improve, or make over."
+   ],
+   "answer": 3,
+   "explanation": "revamp — to revise, improve, or make over.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to revise, improve, or make over.",
+   "choices": [
+    "scofflaw",
+    "reticent",
+    "revamp",
+    "serendipity"
+   ],
+   "answer": 2,
+   "explanation": "revamp — to revise, improve, or make over.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"revanche\" mean?",
+   "choices": [
+    "sharply critical.",
+    "to avoid a duty.",
+    "revenge.",
+    "the act of thinking about the past."
+   ],
+   "answer": 2,
+   "explanation": "revanche — revenge.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: revenge.",
+   "choices": [
+    "refute",
+    "resonant",
+    "resolute",
+    "revanche"
+   ],
+   "answer": 3,
+   "explanation": "revanche — revenge.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"reverberate\" mean?",
+   "choices": [
+    "narrow-minded.",
+    "a brief fight.",
+    "sweet in a fake way.",
+    "to echo."
+   ],
+   "answer": 3,
+   "explanation": "reverberate — to echo.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to echo.",
+   "choices": [
+    "reverberate",
+    "scintillating",
+    "revulsion",
+    "revile"
+   ],
+   "answer": 0,
+   "explanation": "reverberate — to echo.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"reverent\" mean?",
+   "choices": [
+    "to put a sudden end to; to injure.",
+    "mocking (in a mean way).",
+    "having deep respect for.",
+    "distorted or changed from an initial direction."
+   ],
+   "answer": 2,
+   "explanation": "reverent — having deep respect for.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: having deep respect for.",
+   "choices": [
+    "reverent",
+    "repertoire",
+    "resonant",
+    "repugnant"
+   ],
+   "answer": 0,
+   "explanation": "reverent — having deep respect for.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"revile\" mean?",
+   "choices": [
+    "barely sufficient; minimal.",
+    "an invigorating drug.",
+    "forms and gives off.",
+    "to abuse verbally."
+   ],
+   "answer": 3,
+   "explanation": "revile — to abuse verbally.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to abuse verbally.",
+   "choices": [
+    "sentient",
+    "scrupulous",
+    "revile",
+    "salient"
+   ],
+   "answer": 2,
+   "explanation": "revile — to abuse verbally.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"revulsion\" mean?",
+   "choices": [
+    "the act of thinking about the past.",
+    "luck.",
+    "a brief fight.",
+    "disgust."
+   ],
+   "answer": 3,
+   "explanation": "revulsion — disgust.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: disgust.",
+   "choices": [
+    "rift",
+    "reticent",
+    "revulsion",
+    "sapient"
+   ],
+   "answer": 2,
+   "explanation": "revulsion — disgust.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"rhapsodize\" mean?",
+   "choices": [
+    "full.",
+    "gave new life to.",
+    "to enthusiastically praise.",
+    "gross."
+   ],
+   "answer": 2,
+   "explanation": "rhapsodize — to enthusiastically praise.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to enthusiastically praise.",
+   "choices": [
+    "sashayed",
+    "reprobate",
+    "salient",
+    "rhapsodize"
+   ],
+   "answer": 3,
+   "explanation": "rhapsodize — to enthusiastically praise.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"rhetorical\" mean?",
+   "choices": [
+    "hypothetical, related to rhetoric (communication style).",
+    "having deep respect for.",
+    "a break or split.",
+    "revenge."
+   ],
+   "answer": 0,
+   "explanation": "rhetorical — hypothetical, related to rhetoric (communication style).",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: hypothetical, related to rhetoric (communication style).",
+   "choices": [
+    "rhetorical",
+    "scintillating",
+    "row",
+    "repertoire"
+   ],
+   "answer": 0,
+   "explanation": "rhetorical — hypothetical, related to rhetoric (communication style).",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"rickety\" mean?",
+   "choices": [
+    "sturdy; flexible.",
+    "weak.",
+    "basic; primitive.",
+    "almost improper or indecent."
+   ],
+   "answer": 1,
+   "explanation": "rickety — weak.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: weak.",
+   "choices": [
+    "rickety",
+    "self-styled",
+    "salutary",
+    "scathing"
+   ],
+   "answer": 0,
+   "explanation": "rickety — weak.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"rift\" mean?",
+   "choices": [
+    "careful; hardworking; diligent.",
+    "a break or split.",
+    "appealing to sexual desire.",
+    "not related to the spiritual or religious."
+   ],
+   "answer": 1,
+   "explanation": "rift — a break or split.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a break or split.",
+   "choices": [
+    "revamp",
+    "repugnant",
+    "sedentary",
+    "rift"
+   ],
+   "answer": 3,
+   "explanation": "rift — a break or split.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"riposte\" mean?",
+   "choices": [
+    "careful; hardworking; diligent.",
+    "the act of thinking about the past.",
+    "a comeback.",
+    "disgust."
+   ],
+   "answer": 2,
+   "explanation": "riposte — a comeback.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a comeback.",
+   "choices": [
+    "rhetorical",
+    "sapient",
+    "reticent",
+    "riposte"
+   ],
+   "answer": 3,
+   "explanation": "riposte — a comeback.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"risible\" mean?",
+   "choices": [
+    "using quotable or preachy sayings.",
+    "a brutal person.",
+    "famous in a good way.",
+    "funny; inclined to laugh."
+   ],
+   "answer": 3,
+   "explanation": "risible — funny; inclined to laugh.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: funny; inclined to laugh.",
+   "choices": [
+    "risible",
+    "rift",
+    "sapid",
+    "salubrious"
+   ],
+   "answer": 0,
+   "explanation": "risible — funny; inclined to laugh.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"risque\" mean?",
+   "choices": [
+    "barely sufficient; minimal.",
+    "almost improper or indecent.",
+    "revenge.",
+    "flavorful."
+   ],
+   "answer": 1,
+   "explanation": "risque — almost improper or indecent.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: almost improper or indecent.",
+   "choices": [
+    "scuffle",
+    "restive",
+    "risque",
+    "resplendent"
+   ],
+   "answer": 2,
+   "explanation": "risque — almost improper or indecent.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"roborant\" mean?",
+   "choices": [
+    "famous in a good way.",
+    "a trick that deceives.",
+    "an invigorating drug.",
+    "distorted or changed from an initial direction."
+   ],
+   "answer": 2,
+   "explanation": "roborant — an invigorating drug.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: an invigorating drug.",
+   "choices": [
+    "schism",
+    "scuttle",
+    "roborant",
+    "reprobate"
+   ],
+   "answer": 2,
+   "explanation": "roborant — an invigorating drug.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"robust\" mean?",
+   "choices": [
+    "a brutal person.",
+    "to give up to or return to.",
+    "careful; hardworking; diligent.",
+    "healthy; strong; rich; full."
+   ],
+   "answer": 3,
+   "explanation": "robust — healthy; strong; rich; full.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: healthy; strong; rich; full.",
+   "choices": [
+    "shard",
+    "robust",
+    "sclerotic",
+    "rift"
+   ],
+   "answer": 1,
+   "explanation": "robust — healthy; strong; rich; full.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"rotund\" mean?",
+   "choices": [
+    "gross.",
+    "round; full; plump.",
+    "to abuse verbally.",
+    "dried; withered."
+   ],
+   "answer": 1,
+   "explanation": "rotund — round; full; plump.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: round; full; plump.",
+   "choices": [
+    "rotund",
+    "semblance",
+    "sapid",
+    "shirk"
+   ],
+   "answer": 0,
+   "explanation": "rotund — round; full; plump.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"row\" mean?",
+   "choices": [
+    "the act of thinking about the past.",
+    "reluctantly accepting of a bad situation.",
+    "using quotable or preachy sayings.",
+    "a disagreement."
+   ],
+   "answer": 3,
+   "explanation": "row — a disagreement.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a disagreement.",
+   "choices": [
+    "sapient",
+    "relinquish",
+    "row",
+    "salutary"
+   ],
+   "answer": 2,
+   "explanation": "row — a disagreement.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"rudimentary\" mean?",
+   "choices": [
+    "gave new life to.",
+    "to put aside or postpone.",
+    "coolness and composure.",
+    "basic; primitive."
+   ],
+   "answer": 3,
+   "explanation": "rudimentary — basic; primitive.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: basic; primitive.",
+   "choices": [
+    "schadenfreude",
+    "rudimentary",
+    "resilient",
+    "repugnant"
+   ],
+   "answer": 1,
+   "explanation": "rudimentary — basic; primitive.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"ruffian\" mean?",
+   "choices": [
+    "inactive; lazy.",
+    "a brutal person.",
+    "evil.",
+    "one that takes the blame."
+   ],
+   "answer": 1,
+   "explanation": "ruffian — a brutal person.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a brutal person.",
+   "choices": [
+    "rickety",
+    "sedulous",
+    "ruffian",
+    "sentient"
+   ],
+   "answer": 2,
+   "explanation": "ruffian — a brutal person.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"ruminate\" mean?",
+   "choices": [
+    "sturdy; flexible.",
+    "to carefully reflect on.",
+    "gross.",
+    "having integrity, or being exact."
+   ],
+   "answer": 1,
+   "explanation": "ruminate — to carefully reflect on.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to carefully reflect on.",
+   "choices": [
+    "sap",
+    "semblance",
+    "ruminate",
+    "resurgence"
+   ],
+   "answer": 2,
+   "explanation": "ruminate — to carefully reflect on.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"saccharine\" mean?",
+   "choices": [
+    "revenge.",
+    "necessary.",
+    "having deep respect for.",
+    "sweet in a fake way."
+   ],
+   "answer": 3,
+   "explanation": "saccharine — sweet in a fake way.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: sweet in a fake way.",
+   "choices": [
+    "saccharine",
+    "remiss",
+    "renowned",
+    "retiring"
+   ],
+   "answer": 0,
+   "explanation": "saccharine — sweet in a fake way.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sacrosanct\" mean?",
+   "choices": [
+    "careful; hardworking; diligent.",
+    "sharply critical.",
+    "famous in a good way.",
+    "holy."
+   ],
+   "answer": 3,
+   "explanation": "sacrosanct — holy.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: holy.",
+   "choices": [
+    "scurrilous",
+    "respite",
+    "sacrosanct",
+    "resilient"
+   ],
+   "answer": 2,
+   "explanation": "sacrosanct — holy.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"salacious\" mean?",
+   "choices": [
+    "round; full; plump.",
+    "good for your health.",
+    "important; original.",
+    "appealing to sexual desire."
+   ],
+   "answer": 3,
+   "explanation": "salacious — appealing to sexual desire.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: appealing to sexual desire.",
+   "choices": [
+    "scathing",
+    "reticent",
+    "salacious",
+    "resigned"
+   ],
+   "answer": 2,
+   "explanation": "salacious — appealing to sexual desire.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"salient\" mean?",
+   "choices": [
+    "to abuse verbally.",
+    "very important or noticeable.",
+    "an invigorating drug.",
+    "using quotable or preachy sayings."
+   ],
+   "answer": 1,
+   "explanation": "salient — very important or noticeable.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: very important or noticeable.",
+   "choices": [
+    "sangfroid",
+    "resigned",
+    "robust",
+    "salient"
+   ],
+   "answer": 3,
+   "explanation": "salient — very important or noticeable.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"salubrious\" mean?",
+   "choices": [
+    "good for your health.",
+    "similar to, evoking.",
+    "compensated or paid for.",
+    "sharply critical."
+   ],
+   "answer": 0,
+   "explanation": "salubrious — good for your health.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: good for your health.",
+   "choices": [
+    "scanty",
+    "resplendent",
+    "sham",
+    "salubrious"
+   ],
+   "answer": 3,
+   "explanation": "salubrious — good for your health.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"salutary\" mean?",
+   "choices": [
+    "beneficial.",
+    "a short rest.",
+    "having integrity, or being exact.",
+    "shy."
+   ],
+   "answer": 0,
+   "explanation": "salutary — beneficial.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: beneficial.",
+   "choices": [
+    "restive",
+    "scuffle",
+    "scrupulous",
+    "salutary"
+   ],
+   "answer": 3,
+   "explanation": "salutary — beneficial.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sangfroid\" mean?",
+   "choices": [
+    "creating sonic vibrations (literal), connecting on a deep level (metaphorical).",
+    "not related to the spiritual or religious.",
+    "coolness and composure.",
+    "satisfied."
+   ],
+   "answer": 2,
+   "explanation": "sangfroid — coolness and composure.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: coolness and composure.",
+   "choices": [
+    "sangfroid",
+    "renowned",
+    "resonant",
+    "reprove"
+   ],
+   "answer": 0,
+   "explanation": "sangfroid — coolness and composure.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sanguine\" mean?",
+   "choices": [
+    "flavorful.",
+    "intended to correct at a basic level.",
+    "optimistic.",
+    "good for your health."
+   ],
+   "answer": 2,
+   "explanation": "sanguine — optimistic.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: optimistic.",
+   "choices": [
+    "scrupulous",
+    "sanguine",
+    "seminal",
+    "rickety"
+   ],
+   "answer": 1,
+   "explanation": "sanguine — optimistic.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sap\" mean?",
+   "choices": [
+    "to give up to or return to.",
+    "to weaken.",
+    "to avoid a duty.",
+    "satisfied."
+   ],
+   "answer": 1,
+   "explanation": "sap — to weaken.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to weaken.",
+   "choices": [
+    "remiss",
+    "servile",
+    "sentient",
+    "sap"
+   ],
+   "answer": 3,
+   "explanation": "sap — to weaken.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sapid\" mean?",
+   "choices": [
+    "dried; withered.",
+    "reluctantly accepting of a bad situation.",
+    "flavorful.",
+    "round; full; plump."
+   ],
+   "answer": 2,
+   "explanation": "sapid — flavorful.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: flavorful.",
+   "choices": [
+    "scuttle",
+    "sangfroid",
+    "refractory",
+    "sapid"
+   ],
+   "answer": 3,
+   "explanation": "sapid — flavorful.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sapient\" mean?",
+   "choices": [
+    "famous in a good way.",
+    "wise.",
+    "not related to the spiritual or religious.",
+    "a disagreement."
+   ],
+   "answer": 1,
+   "explanation": "sapient — wise.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: wise.",
+   "choices": [
+    "sapient",
+    "revile",
+    "scrutinize",
+    "resurgence"
+   ],
+   "answer": 0,
+   "explanation": "sapient — wise.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sardonic\" mean?",
+   "choices": [
+    "to refuse to accept; to reject.",
+    "an invigorating drug.",
+    "an outward appearance; an image.",
+    "mocking (in a mean way)."
+   ],
+   "answer": 3,
+   "explanation": "sardonic — mocking (in a mean way).",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: mocking (in a mean way).",
+   "choices": [
+    "requisite",
+    "secretes",
+    "sardonic",
+    "sedulous"
+   ],
+   "answer": 2,
+   "explanation": "sardonic — mocking (in a mean way).",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sashayed\" mean?",
+   "choices": [
+    "strutted or walked in a showy or flashy way.",
+    "stubborn; unmanageable.",
+    "flavorful.",
+    "to give up to or return to."
+   ],
+   "answer": 0,
+   "explanation": "sashayed — strutted or walked in a showy or flashy way.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: strutted or walked in a showy or flashy way.",
+   "choices": [
+    "reticent",
+    "revamp",
+    "sashayed",
+    "rudimentary"
+   ],
+   "answer": 2,
+   "explanation": "sashayed — strutted or walked in a showy or flashy way.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"satiated\" mean?",
+   "choices": [
+    "brightly shining.",
+    "flavorful.",
+    "satisfied.",
+    "a reduction."
+   ],
+   "answer": 2,
+   "explanation": "satiated — satisfied.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: satisfied.",
+   "choices": [
+    "sectarian",
+    "secular",
+    "repugnant",
+    "satiated"
+   ],
+   "answer": 3,
+   "explanation": "satiated — satisfied.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"scanty\" mean?",
+   "choices": [
+    "shining brilliantly.",
+    "a reduction.",
+    "having sense perception; conscious.",
+    "barely sufficient; minimal."
+   ],
+   "answer": 3,
+   "explanation": "scanty — barely sufficient; minimal.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: barely sufficient; minimal.",
+   "choices": [
+    "rhetorical",
+    "serendipity",
+    "scrupulous",
+    "scanty"
+   ],
+   "answer": 3,
+   "explanation": "scanty — barely sufficient; minimal.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"scapegoat\" mean?",
+   "choices": [
+    "one that takes the blame.",
+    "to avoid a duty.",
+    "famous in a good way.",
+    "a break or split."
+   ],
+   "answer": 0,
+   "explanation": "scapegoat — one that takes the blame.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: one that takes the blame.",
+   "choices": [
+    "secretes",
+    "rift",
+    "refractory",
+    "scapegoat"
+   ],
+   "answer": 3,
+   "explanation": "scapegoat — one that takes the blame.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"scathing\" mean?",
+   "choices": [
+    "gave new life to.",
+    "having integrity, or being exact.",
+    "sharply critical.",
+    "full."
+   ],
+   "answer": 2,
+   "explanation": "scathing — sharply critical.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: sharply critical.",
+   "choices": [
+    "revamp",
+    "scathing",
+    "revulsion",
+    "roborant"
+   ],
+   "answer": 1,
+   "explanation": "scathing — sharply critical.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"schadenfreude\" mean?",
+   "choices": [
+    "obscenely abusive.",
+    "enjoyment from others' troubles.",
+    "an outward appearance; an image.",
+    "a brief fight."
+   ],
+   "answer": 1,
+   "explanation": "schadenfreude — enjoyment from others' troubles.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: enjoyment from others' troubles.",
+   "choices": [
+    "scapegoat",
+    "sham",
+    "schadenfreude",
+    "sanguine"
+   ],
+   "answer": 2,
+   "explanation": "schadenfreude — enjoyment from others' troubles.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"schism\" mean?",
+   "choices": [
+    "careless.",
+    "a separation into opposing groups; a divide.",
+    "creating sonic vibrations (literal), connecting on a deep level (metaphorical).",
+    "stubborn; unmanageable."
+   ],
+   "answer": 1,
+   "explanation": "schism — a separation into opposing groups; a divide.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a separation into opposing groups; a divide.",
+   "choices": [
+    "revamp",
+    "refute",
+    "seminal",
+    "schism"
+   ],
+   "answer": 3,
+   "explanation": "schism — a separation into opposing groups; a divide.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"scintillating\" mean?",
+   "choices": [
+    "distorted or changed from an initial direction.",
+    "forms and gives off.",
+    "satisfied.",
+    "sparkling; brilliant."
+   ],
+   "answer": 3,
+   "explanation": "scintillating — sparkling; brilliant.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: sparkling; brilliant.",
+   "choices": [
+    "scintillating",
+    "seminal",
+    "scathing",
+    "sham"
+   ],
+   "answer": 0,
+   "explanation": "scintillating — sparkling; brilliant.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sclerotic\" mean?",
+   "choices": [
+    "coolness and composure.",
+    "to abuse verbally.",
+    "rigid; reluctant to adapt or compromise.",
+    "to revise, improve, or make over."
+   ],
+   "answer": 2,
+   "explanation": "sclerotic — rigid; reluctant to adapt or compromise.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: rigid; reluctant to adapt or compromise.",
+   "choices": [
+    "sclerotic",
+    "riposte",
+    "semblance",
+    "reprobate"
+   ],
+   "answer": 0,
+   "explanation": "sclerotic — rigid; reluctant to adapt or compromise.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"scofflaw\" mean?",
+   "choices": [
+    "to give up to or return to.",
+    "submissive.",
+    "a contemptuous law-breaker.",
+    "enjoyment from others' troubles."
+   ],
+   "answer": 2,
+   "explanation": "scofflaw — a contemptuous law-breaker.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a contemptuous law-breaker.",
+   "choices": [
+    "resilient",
+    "scofflaw",
+    "secular",
+    "reverent"
+   ],
+   "answer": 1,
+   "explanation": "scofflaw — a contemptuous law-breaker.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"scotch\" mean?",
+   "choices": [
+    "a contemptuous law-breaker.",
+    "sturdy; flexible.",
+    "to put a sudden end to; to injure.",
+    "basic; primitive."
+   ],
+   "answer": 2,
+   "explanation": "scotch — to put a sudden end to; to injure.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to put a sudden end to; to injure.",
+   "choices": [
+    "scrutinize",
+    "scrupulous",
+    "scotch",
+    "row"
+   ],
+   "answer": 2,
+   "explanation": "scotch — to put a sudden end to; to injure.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"scrupulous\" mean?",
+   "choices": [
+    "a trick that deceives.",
+    "“bag of tricks,” canon.",
+    "having integrity, or being exact.",
+    "luck."
+   ],
+   "answer": 2,
+   "explanation": "scrupulous — having integrity, or being exact.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: having integrity, or being exact.",
+   "choices": [
+    "relinquish",
+    "sashayed",
+    "renowned",
+    "scrupulous"
+   ],
+   "answer": 3,
+   "explanation": "scrupulous — having integrity, or being exact.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"scrutinize\" mean?",
+   "choices": [
+    "dried; withered.",
+    "to examine carefully.",
+    "sparkling; brilliant.",
+    "narrow-minded."
+   ],
+   "answer": 1,
+   "explanation": "scrutinize — to examine carefully.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to examine carefully.",
+   "choices": [
+    "segue",
+    "scrutinize",
+    "refracted",
+    "refute"
+   ],
+   "answer": 1,
+   "explanation": "scrutinize — to examine carefully.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"scuffle\" mean?",
+   "choices": [
+    "appealing to sexual desire.",
+    "a brief fight.",
+    "round; full; plump.",
+    "a transition."
+   ],
+   "answer": 1,
+   "explanation": "scuffle — a brief fight.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a brief fight.",
+   "choices": [
+    "scuffle",
+    "shelve",
+    "reprehensible",
+    "resurgence"
+   ],
+   "answer": 0,
+   "explanation": "scuffle — a brief fight.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"scurrilous\" mean?",
+   "choices": [
+    "to give up to or return to.",
+    "obscenely abusive.",
+    "a comeback.",
+    "to enthusiastically praise."
+   ],
+   "answer": 1,
+   "explanation": "scurrilous — obscenely abusive.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: obscenely abusive.",
+   "choices": [
+    "sardonic",
+    "scurrilous",
+    "relinquish",
+    "seminal"
+   ],
+   "answer": 1,
+   "explanation": "scurrilous — obscenely abusive.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"scuttle\" mean?",
+   "choices": [
+    "forms and gives off.",
+    "to gently criticize or correct.",
+    "a reduction.",
+    "to destroy; to scrap."
+   ],
+   "answer": 3,
+   "explanation": "scuttle — to destroy; to scrap.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to destroy; to scrap.",
+   "choices": [
+    "refracted",
+    "scuttle",
+    "replete",
+    "scofflaw"
+   ],
+   "answer": 1,
+   "explanation": "scuttle — to destroy; to scrap.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"secretes\" mean?",
+   "choices": [
+    "good for your health.",
+    "forms and gives off.",
+    "the act of thinking about the past.",
+    "a broken piece of something fragile."
+   ],
+   "answer": 1,
+   "explanation": "secretes — forms and gives off.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: forms and gives off.",
+   "choices": [
+    "robust",
+    "sashayed",
+    "risque",
+    "secretes"
+   ],
+   "answer": 3,
+   "explanation": "secretes — forms and gives off.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sectarian\" mean?",
+   "choices": [
+    "shy.",
+    "narrow-minded.",
+    "brightly shining.",
+    "to enthusiastically praise."
+   ],
+   "answer": 1,
+   "explanation": "sectarian — narrow-minded.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: narrow-minded.",
+   "choices": [
+    "rift",
+    "resolute",
+    "sectarian",
+    "sedentary"
+   ],
+   "answer": 2,
+   "explanation": "sectarian — narrow-minded.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"secular\" mean?",
+   "choices": [
+    "not related to the spiritual or religious.",
+    "optimistic.",
+    "self-proclaimed.",
+    "holy."
+   ],
+   "answer": 0,
+   "explanation": "secular — not related to the spiritual or religious.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: not related to the spiritual or religious.",
+   "choices": [
+    "salubrious",
+    "scrupulous",
+    "remedial",
+    "secular"
+   ],
+   "answer": 3,
+   "explanation": "secular — not related to the spiritual or religious.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sedentary\" mean?",
+   "choices": [
+    "inactive; lazy.",
+    "the act of making up for something bad.",
+    "the act of thinking about the past.",
+    "to enjoy; to savor."
+   ],
+   "answer": 0,
+   "explanation": "sedentary — inactive; lazy.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: inactive; lazy.",
+   "choices": [
+    "sedentary",
+    "repudiate",
+    "scuttle",
+    "scrupulous"
+   ],
+   "answer": 0,
+   "explanation": "sedentary — inactive; lazy.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sedulous\" mean?",
+   "choices": [
+    "careful; hardworking; diligent.",
+    "reserved; quiet.",
+    "the act of thinking about the past.",
+    "flavorful."
+   ],
+   "answer": 0,
+   "explanation": "sedulous — careful; hardworking; diligent.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: careful; hardworking; diligent.",
+   "choices": [
+    "sapid",
+    "sedulous",
+    "ruminate",
+    "revulsion"
+   ],
+   "answer": 1,
+   "explanation": "sedulous — careful; hardworking; diligent.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"segue\" mean?",
+   "choices": [
+    "a transition.",
+    "to speak against or disprove.",
+    "stubborn; unmanageable.",
+    "forms and gives off."
+   ],
+   "answer": 0,
+   "explanation": "segue — a transition.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a transition.",
+   "choices": [
+    "remunerated",
+    "sedentary",
+    "reticent",
+    "segue"
+   ],
+   "answer": 3,
+   "explanation": "segue — a transition.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"self-styled\" mean?",
+   "choices": [
+    "reluctantly accepting of a bad situation.",
+    "a comeback.",
+    "disgust.",
+    "self-proclaimed."
+   ],
+   "answer": 3,
+   "explanation": "self-styled — self-proclaimed.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: self-proclaimed.",
+   "choices": [
+    "scurrilous",
+    "revile",
+    "self-styled",
+    "salient"
+   ],
+   "answer": 2,
+   "explanation": "self-styled — self-proclaimed.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"semblance\" mean?",
+   "choices": [
+    "flavorful.",
+    "an outward appearance; an image.",
+    "to enthusiastically praise.",
+    "basic; primitive."
+   ],
+   "answer": 1,
+   "explanation": "semblance — an outward appearance; an image.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: an outward appearance; an image.",
+   "choices": [
+    "refracted",
+    "semblance",
+    "scurrilous",
+    "repertoire"
+   ],
+   "answer": 1,
+   "explanation": "semblance — an outward appearance; an image.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"seminal\" mean?",
+   "choices": [
+    "“bag of tricks,” canon.",
+    "important; original.",
+    "round; full; plump.",
+    "deserving blame."
+   ],
+   "answer": 1,
+   "explanation": "seminal — important; original.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: important; original.",
+   "choices": [
+    "seminal",
+    "scuffle",
+    "schism",
+    "repertoire"
+   ],
+   "answer": 0,
+   "explanation": "seminal — important; original.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sententious\" mean?",
+   "choices": [
+    "to destroy; to scrap.",
+    "a broken piece of something fragile.",
+    "to put a sudden end to; to injure.",
+    "using quotable or preachy sayings."
+   ],
+   "answer": 3,
+   "explanation": "sententious — using quotable or preachy sayings.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: using quotable or preachy sayings.",
+   "choices": [
+    "scurrilous",
+    "scrupulous",
+    "sententious",
+    "revulsion"
+   ],
+   "answer": 2,
+   "explanation": "sententious — using quotable or preachy sayings.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sentient\" mean?",
+   "choices": [
+    "a transition.",
+    "having sense perception; conscious.",
+    "funny; inclined to laugh.",
+    "sturdy; flexible."
+   ],
+   "answer": 1,
+   "explanation": "sentient — having sense perception; conscious.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: having sense perception; conscious.",
+   "choices": [
+    "seminal",
+    "scotch",
+    "saccharine",
+    "sentient"
+   ],
+   "answer": 3,
+   "explanation": "sentient — having sense perception; conscious.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sequacious\" mean?",
+   "choices": [
+    "one that takes the blame.",
+    "a brutal person.",
+    "forms and gives off.",
+    "something that imitates another's idea."
+   ],
+   "answer": 3,
+   "explanation": "sequacious — something that imitates another's idea.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: something that imitates another's idea.",
+   "choices": [
+    "risible",
+    "sequacious",
+    "sedentary",
+    "scuffle"
+   ],
+   "answer": 1,
+   "explanation": "sequacious — something that imitates another's idea.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sere\" mean?",
+   "choices": [
+    "to refuse to accept; to reject.",
+    "to avoid a duty.",
+    "hypothetical, related to rhetoric (communication style).",
+    "dried; withered."
+   ],
+   "answer": 3,
+   "explanation": "sere — dried; withered.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: dried; withered.",
+   "choices": [
+    "revulsion",
+    "sere",
+    "scanty",
+    "scrutinize"
+   ],
+   "answer": 1,
+   "explanation": "sere — dried; withered.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"serendipity\" mean?",
+   "choices": [
+    "a transition.",
+    "gross.",
+    "luck.",
+    "the act of making up for something bad."
+   ],
+   "answer": 2,
+   "explanation": "serendipity — luck.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: luck.",
+   "choices": [
+    "refute",
+    "serendipity",
+    "repugnant",
+    "scuffle"
+   ],
+   "answer": 1,
+   "explanation": "serendipity — luck.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"servile\" mean?",
+   "choices": [
+    "a trick that deceives.",
+    "brightly shining.",
+    "to weaken.",
+    "submissive."
+   ],
+   "answer": 3,
+   "explanation": "servile — submissive.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: submissive.",
+   "choices": [
+    "servile",
+    "salacious",
+    "revile",
+    "shirk"
+   ],
+   "answer": 0,
+   "explanation": "servile — submissive.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sham\" mean?",
+   "choices": [
+    "appealing to sexual desire.",
+    "a trick that deceives.",
+    "full.",
+    "sparkling; brilliant."
+   ],
+   "answer": 1,
+   "explanation": "sham — a trick that deceives.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a trick that deceives.",
+   "choices": [
+    "sham",
+    "sclerotic",
+    "sacrosanct",
+    "sapient"
+   ],
+   "answer": 0,
+   "explanation": "sham — a trick that deceives.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"shard\" mean?",
+   "choices": [
+    "shining brilliantly.",
+    "gross.",
+    "a short rest.",
+    "a broken piece of something fragile."
+   ],
+   "answer": 3,
+   "explanation": "shard — a broken piece of something fragile.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a broken piece of something fragile.",
+   "choices": [
+    "saccharine",
+    "segue",
+    "secretes",
+    "shard"
+   ],
+   "answer": 3,
+   "explanation": "shard — a broken piece of something fragile.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"shelve\" mean?",
+   "choices": [
+    "to gently criticize or correct.",
+    "to put aside or postpone.",
+    "a break or split.",
+    "forms and gives off."
+   ],
+   "answer": 1,
+   "explanation": "shelve — to put aside or postpone.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to put aside or postpone.",
+   "choices": [
+    "secretes",
+    "sententious",
+    "shelve",
+    "revamp"
+   ],
+   "answer": 2,
+   "explanation": "shelve — to put aside or postpone.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"shirk\" mean?",
+   "choices": [
+    "“bag of tricks,” canon.",
+    "to enthusiastically praise.",
+    "to avoid a duty.",
+    "to examine carefully."
+   ],
+   "answer": 2,
+   "explanation": "shirk — to avoid a duty.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to avoid a duty.",
+   "choices": [
+    "resolute",
+    "repudiate",
+    "ruminate",
+    "shirk"
+   ],
+   "answer": 3,
+   "explanation": "shirk — to avoid a duty.",
+   "source": "GRE Vocab Capacity · R–S",
+   "topic": "R–S",
+   "topic_n": 1
+  }
+ ]
+}

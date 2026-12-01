@@ -1,0 +1,229 @@
+{
+ "questions": [
+  {
+   "question": "For decades, oceanographers assumed that the iron limiting phytoplankton growth across vast stretches of the surface ocean arrived almost exclusively from above: windblown dust settling out of the atmosphere. Hydrothermal vents on the seafloor were known to discharge enormous quantities of iron-rich fluid, but the iron was presumed to precipitate out within meters of the vent orifices, locked into sulfide minerals long before it could rise thousands of meters to the sunlit surface. Recent tracer studies have overturned this assumption. Using naturally occurring helium isotopes to fingerprint vent-derived water, researchers have tracked hydrothermal iron more than 4,000 kilometers from its source, persisting in dissolved form at concentrations sufficient to fertilize phytoplankton blooms downstream. The iron survives its journey, it appears, because much of it is bound to organic molecules and microscopic particles that shield it from precipitation — a stabilization no laboratory model had predicted. The finding matters beyond chemical oceanography. The biological pump, by which phytoplankton draw carbon dioxide from the atmosphere and export a fraction of it to the deep ocean when they die, is partly governed by iron availability; if vents supply substantially more iron than dust alone in some regions, models of how the ocean absorbs anthropogenic carbon may systematically underestimate that uptake. Such revisions remain tentative, however: vent output fluctuates over geological time, and the fraction of stabilized iron that is biologically usable is still poorly constrained.\n\nThe passage is primarily concerned with",
+   "choices": [
+    "explaining why phytoplankton require iron in order to grow",
+    "describing evidence that revises a long-held assumption about an oceanic process and noting the revision's broader significance",
+    "arguing that hydrothermal vents are the principal source of iron for the surface ocean worldwide",
+    "proposing a new method for increasing the ocean's uptake of atmospheric carbon dioxide",
+    "questioning the reliability of helium isotopes as tracers of deep-ocean water"
+   ],
+   "answer": 1,
+   "explanation": "The passage overturns the assumption that vent iron precipitates near its source, presents tracer evidence that it travels thousands of kilometers, and then notes the significance for models of ocean carbon uptake. It never claims vents are the principal source worldwide — only that they may supply more than dust 'in some regions.'",
+   "source": "GRE General Test — Verbal Reasoning, Section 2",
+   "topic": "Reading Comprehension",
+   "topic_n": 1
+  },
+  {
+   "question": "For decades, oceanographers assumed that the iron limiting phytoplankton growth across vast stretches of the surface ocean arrived almost exclusively from above: windblown dust settling out of the atmosphere. Hydrothermal vents on the seafloor were known to discharge enormous quantities of iron-rich fluid, but the iron was presumed to precipitate out within meters of the vent orifices, locked into sulfide minerals long before it could rise thousands of meters to the sunlit surface. Recent tracer studies have overturned this assumption. Using naturally occurring helium isotopes to fingerprint vent-derived water, researchers have tracked hydrothermal iron more than 4,000 kilometers from its source, persisting in dissolved form at concentrations sufficient to fertilize phytoplankton blooms downstream. The iron survives its journey, it appears, because much of it is bound to organic molecules and microscopic particles that shield it from precipitation — a stabilization no laboratory model had predicted. The finding matters beyond chemical oceanography. The biological pump, by which phytoplankton draw carbon dioxide from the atmosphere and export a fraction of it to the deep ocean when they die, is partly governed by iron availability; if vents supply substantially more iron than dust alone in some regions, models of how the ocean absorbs anthropogenic carbon may systematically underestimate that uptake. Such revisions remain tentative, however: vent output fluctuates over geological time, and the fraction of stabilized iron that is biologically usable is still poorly constrained.\n\nIt can be inferred from the passage that the tracer studies were significant in part because they",
+   "choices": [
+    "demonstrated that iron precipitates within meters of hydrothermal vent orifices",
+    "measured how hydrothermal vent output has fluctuated over geological time",
+    "made it possible to distinguish vent-derived iron from iron originating elsewhere",
+    "showed that windblown dust contributes no iron to phytoplankton growth",
+    "determined what fraction of stabilized iron phytoplankton can use"
+   ],
+   "answer": 2,
+   "explanation": "The helium isotopes let researchers 'fingerprint vent-derived water' and track that specific iron over 4,000 kilometers — i.e., distinguish it from iron from other sources. The passage explicitly leaves the biologically usable fraction 'poorly constrained' and says vent output fluctuates without claiming the studies measured that fluctuation.",
+   "source": "GRE General Test — Verbal Reasoning, Section 2",
+   "topic": "Reading Comprehension",
+   "topic_n": 1
+  },
+  {
+   "question": "For decades, oceanographers assumed that the iron limiting phytoplankton growth across vast stretches of the surface ocean arrived almost exclusively from above: windblown dust settling out of the atmosphere. Hydrothermal vents on the seafloor were known to discharge enormous quantities of iron-rich fluid, but the iron was presumed to precipitate out within meters of the vent orifices, locked into sulfide minerals long before it could rise thousands of meters to the sunlit surface. Recent tracer studies have overturned this assumption. Using naturally occurring helium isotopes to fingerprint vent-derived water, researchers have tracked hydrothermal iron more than 4,000 kilometers from its source, persisting in dissolved form at concentrations sufficient to fertilize phytoplankton blooms downstream. The iron survives its journey, it appears, because much of it is bound to organic molecules and microscopic particles that shield it from precipitation — a stabilization no laboratory model had predicted. The finding matters beyond chemical oceanography. The biological pump, by which phytoplankton draw carbon dioxide from the atmosphere and export a fraction of it to the deep ocean when they die, is partly governed by iron availability; if vents supply substantially more iron than dust alone in some regions, models of how the ocean absorbs anthropogenic carbon may systematically underestimate that uptake. Such revisions remain tentative, however: vent output fluctuates over geological time, and the fraction of stabilized iron that is biologically usable is still poorly constrained.\n\nWhich of the following, if true, would most weaken the suggestion that current models may underestimate the ocean's uptake of anthropogenic carbon?",
+   "choices": [
+    "Hydrothermal vent output was considerably greater in the geological past than it is today.",
+    "Windblown dust deposition over the ocean has declined over the past century.",
+    "Most of the vent iron stabilized by organic molecules is in a chemical form that phytoplankton cannot absorb.",
+    "Phytoplankton blooms have been observed downstream of several major vent fields.",
+    "The helium-isotope signature of vent water can be detected at great distances from its source."
+   ],
+   "answer": 2,
+   "explanation": "The underestimate claim depends on vent iron actually fertilizing phytoplankton. If most stabilized vent iron is biologically unusable, the extra iron would not increase growth or carbon export, undercutting the claim. The passage itself flags this fraction as the key uncertainty.",
+   "source": "GRE General Test — Verbal Reasoning, Section 2",
+   "topic": "Reading Comprehension",
+   "topic_n": 1
+  },
+  {
+   "question": "For decades, oceanographers assumed that the iron limiting phytoplankton growth across vast stretches of the surface ocean arrived almost exclusively from above: windblown dust settling out of the atmosphere. Hydrothermal vents on the seafloor were known to discharge enormous quantities of iron-rich fluid, but the iron was presumed to precipitate out within meters of the vent orifices, locked into sulfide minerals long before it could rise thousands of meters to the sunlit surface. Recent tracer studies have overturned this assumption. Using naturally occurring helium isotopes to fingerprint vent-derived water, researchers have tracked hydrothermal iron more than 4,000 kilometers from its source, persisting in dissolved form at concentrations sufficient to fertilize phytoplankton blooms downstream. The iron survives its journey, it appears, because much of it is bound to organic molecules and microscopic particles that shield it from precipitation — a stabilization no laboratory model had predicted. The finding matters beyond chemical oceanography. The biological pump, by which phytoplankton draw carbon dioxide from the atmosphere and export a fraction of it to the deep ocean when they die, is partly governed by iron availability; if vents supply substantially more iron than dust alone in some regions, models of how the ocean absorbs anthropogenic carbon may systematically underestimate that uptake. Such revisions remain tentative, however: vent output fluctuates over geological time, and the fraction of stabilized iron that is biologically usable is still poorly constrained.\n\nThe author mentions that the stabilization of vent iron was one 'no laboratory model had predicted' most probably in order to",
+   "choices": [
+    "suggest that laboratory models of iron chemistry should be abandoned",
+    "emphasize that the persistence of dissolved vent iron was unexpected given existing understanding",
+    "explain why tracer studies had not been attempted earlier",
+    "cast doubt on the accuracy of the tracer studies' measurements",
+    "indicate that organic molecules are rare in deep-ocean water"
+   ],
+   "answer": 1,
+   "explanation": "The remark underscores surprise: the iron's survival contradicted what models led scientists to expect, which is why the old assumption (precipitation near the vent) had gone unchallenged. It does not call for abandoning models or doubt the new measurements.",
+   "source": "GRE General Test — Verbal Reasoning, Section 2",
+   "topic": "Reading Comprehension",
+   "topic_n": 1
+  },
+  {
+   "question": "Mid-twentieth-century literary histories routinely dismissed the sentimental novels that had dominated nineteenth-century American fiction, treating their enormous popularity as evidence of artistic mediocrity and their largely female readership as a mark against them. The dismissal, however, said more about the critics than about the books. The criteria by which the histories judged fiction — formal economy, ironic detachment, psychological ambiguity — were themselves products of a modernist aesthetics that the sentimental novelists had never aspired to share. Judged instead by the aims the genre actually pursued — the cultivation of sympathy, the dramatization of moral choice within domestic life — many of these novels display considerable structural sophistication, orchestrating coincidence and reversals not carelessly but as deliberate instruments of emotional instruction. This reassessment does not require claiming that every sentimental bestseller was a masterpiece. It requires only recognizing that a canon formed by excluding a genre on principle will mistake its own premises for verdicts of quality.\n\nThe passage is primarily concerned with",
+   "choices": [
+    "arguing that a work's popularity is reliable evidence of its artistic quality",
+    "demonstrating that the most popular sentimental novels were masterpieces",
+    "tracing the development of modernist aesthetics in the twentieth century",
+    "explaining why nineteenth-century readers preferred sentimental fiction",
+    "arguing that the critical dismissal of a literary genre rested on standards foreign to that genre's own aims"
+   ],
+   "answer": 4,
+   "explanation": "The passage contends that mid-century critics judged sentimental novels by modernist criteria the novelists never shared, and that judged by their own aims the novels show sophistication. The final paragraph explicitly disavows the claim that every such novel was a masterpiece.",
+   "source": "GRE General Test — Verbal Reasoning, Section 2",
+   "topic": "Reading Comprehension",
+   "topic_n": 1
+  },
+  {
+   "question": "Mid-twentieth-century literary histories routinely dismissed the sentimental novels that had dominated nineteenth-century American fiction, treating their enormous popularity as evidence of artistic mediocrity and their largely female readership as a mark against them. The dismissal, however, said more about the critics than about the books. The criteria by which the histories judged fiction — formal economy, ironic detachment, psychological ambiguity — were themselves products of a modernist aesthetics that the sentimental novelists had never aspired to share. Judged instead by the aims the genre actually pursued — the cultivation of sympathy, the dramatization of moral choice within domestic life — many of these novels display considerable structural sophistication, orchestrating coincidence and reversals not carelessly but as deliberate instruments of emotional instruction. This reassessment does not require claiming that every sentimental bestseller was a masterpiece. It requires only recognizing that a canon formed by excluding a genre on principle will mistake its own premises for verdicts of quality.\n\nThe author mentions 'formal economy, ironic detachment, psychological ambiguity' primarily in order to",
+   "choices": [
+    "identify qualities that the best sentimental novels exemplify",
+    "concede that sentimental novels are deficient by any standard of judgment",
+    "show that the standards used to dismiss sentimental novels were historically specific rather than neutral measures of quality",
+    "summarize the aims that the sentimental novelists themselves pursued",
+    "explain why modernist fiction appealed to mid-century critics"
+   ],
+   "answer": 2,
+   "explanation": "The list names the critics' criteria, which the passage immediately attributes to 'a modernist aesthetics' — a particular, historically situated outlook — rather than to timeless standards. The genre's own aims are listed separately: sympathy and moral choice in domestic life.",
+   "source": "GRE General Test — Verbal Reasoning, Section 2",
+   "topic": "Reading Comprehension",
+   "topic_n": 1
+  },
+  {
+   "question": "Mid-twentieth-century literary histories routinely dismissed the sentimental novels that had dominated nineteenth-century American fiction, treating their enormous popularity as evidence of artistic mediocrity and their largely female readership as a mark against them. The dismissal, however, said more about the critics than about the books. The criteria by which the histories judged fiction — formal economy, ironic detachment, psychological ambiguity — were themselves products of a modernist aesthetics that the sentimental novelists had never aspired to share. Judged instead by the aims the genre actually pursued — the cultivation of sympathy, the dramatization of moral choice within domestic life — many of these novels display considerable structural sophistication, orchestrating coincidence and reversals not carelessly but as deliberate instruments of emotional instruction. This reassessment does not require claiming that every sentimental bestseller was a masterpiece. It requires only recognizing that a canon formed by excluding a genre on principle will mistake its own premises for verdicts of quality.\n\nIt can be inferred that the mid-twentieth-century critics discussed in the passage would most likely have regarded the sentimental novelists' use of coincidence and reversals as",
+   "choices": [
+    "deliberate instruments of emotional instruction",
+    "evidence of considerable structural sophistication",
+    "a mark of careless construction",
+    "an unfortunate consequence of the novels' popularity",
+    "a challenge to modernist aesthetics"
+   ],
+   "answer": 2,
+   "explanation": "The passage says the novelists orchestrated coincidence 'not carelessly but as deliberate instruments' — the reassessment's view, framed against the critics' implied judgment that such devices were careless. The critics, who treated the genre as mediocre, would have seen the plotting as careless construction.",
+   "source": "GRE General Test — Verbal Reasoning, Section 2",
+   "topic": "Reading Comprehension",
+   "topic_n": 1
+  },
+  {
+   "question": "The biographer, far from offering the _____ tribute her subject's admirers had expected, produced a portrait so unsparing that even the subject's detractors found its harshness excessive.",
+   "choices": [
+    "perfunctory",
+    "ambivalent",
+    "laudatory",
+    "meticulous",
+    "vitriolic"
+   ],
+   "answer": 2,
+   "explanation": "Admirers would expect a praising tribute, and 'far from' sets that expectation against the unsparing portrait actually delivered; 'laudatory' (praise-filled) fits. 'Vitriolic' is the trap — it describes the portrait produced, not the tribute expected.",
+   "source": "GRE General Test — Verbal Reasoning, Section 2",
+   "topic": "Text Completion",
+   "topic_n": 2
+  },
+  {
+   "question": "The novel's plot is so _____ that even attentive readers, upon reaching the final chapter, found themselves rereading earlier passages simply to reconstruct the sequence of events.",
+   "choices": [
+    "convoluted",
+    "tedious",
+    "elliptical",
+    "plausible",
+    "derivative"
+   ],
+   "answer": 0,
+   "explanation": "Readers must reread 'simply to reconstruct the sequence of events' — the plot's structure is tangled, i.e., convoluted. 'Elliptical' (omitting material) is tempting, but omission alone would leave gaps rather than a sequence that must be laboriously reconstructed; 'tedious' explains boredom, not rereading for orientation.",
+   "source": "GRE General Test — Verbal Reasoning, Section 2",
+   "topic": "Text Completion",
+   "topic_n": 2
+  },
+  {
+   "question": "Once dismissed as merely (i)_____, the architect's late buildings are now prized for their (ii)_____: what looked like arbitrary quirks resolve, on sustained attention, into a rigorous internal logic.",
+   "choices": [
+    "(i) idiosyncratic; (ii) novelty",
+    "(i) derivative; (ii) coherence",
+    "(i) perfunctory; (ii) coherence",
+    "(i) painstaking; (ii) restraint",
+    "(i) idiosyncratic; (ii) coherence"
+   ],
+   "answer": 4,
+   "explanation": "The buildings were written off as quirky ('idiosyncratic'), matching the 'arbitrary quirks' later mentioned; the reappraisal prizes the 'rigorous internal logic' the quirks resolve into — coherence. 'Novelty' fails blank (ii) because the point is logical resolution, not newness; 'derivative' and 'perfunctory' do not describe quirks, and 'painstaking' is praise, not a dismissal.",
+   "source": "GRE General Test — Verbal Reasoning, Section 2",
+   "topic": "Text Completion",
+   "topic_n": 2
+  },
+  {
+   "question": "The memoir is (i)_____ about its author's failures and (ii)_____ about her triumphs; this asymmetry, far from diminishing the book, lends it (iii)_____ — readers trust a narrator who refuses to flatter herself.",
+   "choices": [
+    "(i) remorseful; (ii) reticent; (iii) credibility",
+    "(i) candid; (ii) boastful; (iii) credibility",
+    "(i) evasive; (ii) reticent; (iii) credibility",
+    "(i) candid; (ii) reticent; (iii) credibility",
+    "(i) candid; (ii) reticent; (iii) detachment"
+   ],
+   "answer": 3,
+   "explanation": "The closing clue — a narrator who 'refuses to flatter herself' — requires frankness about failures ('candid'), reserve about triumphs ('reticent'), and the trust that asymmetry earns ('credibility'). 'Evasive' about failures would itself be self-flattery; 'remorseful' names an emotion rather than the candor the sentence's parallel structure and final clause demand.",
+   "source": "GRE General Test — Verbal Reasoning, Section 2",
+   "topic": "Text Completion",
+   "topic_n": 2
+  },
+  {
+   "question": "Even her admirers concede that the senator's speeches, though invariably well-researched, are often _____: she circles her point so many times that listeners lose the thread long before she reaches it.",
+   "choices": [
+    "equivocal and ambiguous",
+    "laconic and taciturn",
+    "prolix and verbose",
+    "erudite and recondite",
+    "inflammatory and incendiary"
+   ],
+   "answer": 2,
+   "explanation": "'Circles her point so many times' defines wordiness, and 'prolix' and 'verbose' are true synonyms producing the same meaning. 'Laconic and taciturn' form a synonymous pair but reverse the sense; 'equivocal and ambiguous' describe unclarity, not repetitious length.",
+   "source": "GRE General Test — Verbal Reasoning, Section 2",
+   "topic": "Sentence Equivalence",
+   "topic_n": 3
+  },
+  {
+   "question": "The dean's memorandum was _____ in the extreme: in three short sentences it managed to dismiss the proposal, reject the appeal, and close the matter entirely.",
+   "choices": [
+    "curt and brusque",
+    "equivocal and evasive",
+    "laconic and succinct",
+    "verbose and prolix",
+    "magisterial and imperious"
+   ],
+   "answer": 2,
+   "explanation": "Three short sentences accomplishing three tasks is economy of expression — 'laconic' and 'succinct' are equivalent and fit. 'Curt and brusque' form a tempting synonymous pair, but they describe rudeness of tone, and nothing in the sentence suggests discourtesy; brevity, not abruptness, is what 'in the extreme' amplifies.",
+   "source": "GRE General Test — Verbal Reasoning, Section 2",
+   "topic": "Sentence Equivalence",
+   "topic_n": 3
+  },
+  {
+   "question": "Whatever one thinks of his conclusions, the historian's argument is nothing if not _____: every premise is documented, every inference drawn with care, and every obvious objection anticipated and answered.",
+   "choices": [
+    "sweeping and grandiose",
+    "meticulous and scrupulous",
+    "dogmatic and doctrinaire",
+    "specious and fallacious",
+    "tentative and provisional"
+   ],
+   "answer": 1,
+   "explanation": "Documented premises, careful inferences, and anticipated objections define thorough exactness; 'meticulous' and 'scrupulous' (in its sense of exact, conscientious care) produce the same meaning. 'Dogmatic and doctrinaire' are a synonymous pair but denote rigid adherence to doctrine, the opposite of the care described.",
+   "source": "GRE General Test — Verbal Reasoning, Section 2",
+   "topic": "Sentence Equivalence",
+   "topic_n": 3
+  },
+  {
+   "question": "The negotiations had been expected to produce at most a grudging truce; instead, the two leaders emerged _____ — praising each other's flexibility and jointly announcing a framework neither side had thought attainable a week earlier.",
+   "choices": [
+    "triumphant and vindicated",
+    "exhausted and enervated",
+    "ebullient and effusive",
+    "guarded and circumspect",
+    "conciliatory and mollified"
+   ],
+   "answer": 2,
+   "explanation": "Against the expectation of a 'grudging truce,' the leaders' mutual praise and joint announcement show exuberant warmth — 'ebullient' and 'effusive' are equivalent and fit. 'Guarded and circumspect' form a synonymous pair but match the expected truce, not the outcome; 'conciliatory and mollified' are not synonyms (willing to reconcile vs. appeased), so they cannot produce equivalent sentences.",
+   "source": "GRE General Test — Verbal Reasoning, Section 2",
+   "topic": "Sentence Equivalence",
+   "topic_n": 3
+  }
+ ]
+}

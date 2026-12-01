@@ -128,11 +128,13 @@ function renderCategories() {
       }));
       return;
     }
-    if (c === 'Vocabulary') {
-      // Vocabulary spawned to its own site (Damoni, Nov 24, 2026); this
-      // card is the way into it.
-      wrap.appendChild(navCard(c, 'its own site \u00B7 11 sets', PALETTE[i % PALETTE.length], () => {
-        location.href = 'https://damonigraham427-ship-it.github.io/vocabulary/';
+    if (c === 'Language Arts') {
+      // Language Arts portal (Damoni, Nov 24, 2026 structure; built
+      // Dec 1, 2026): the Vocabulary sets meshed with the GRE exams
+      // (GRE Power Vocab + GRE Vocab Capacity) in one vocabulary space.
+      // The Vocabulary door leaves the top level; this is the way in.
+      wrap.appendChild(navCard(c, 'its own site \u00B7 vocabulary + GRE', PALETTE[i % PALETTE.length], () => {
+        location.href = 'https://damonigraham427-ship-it.github.io/language-arts/';
       }));
       return;
     }

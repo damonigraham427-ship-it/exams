@@ -1,0 +1,5166 @@
+{
+ "questions": [
+  {
+   "question": "Which two words are most similar in meaning? (Words: philistine, boor, martinet)",
+   "choices": [
+    "boor and martinet",
+    "picaresque and laud",
+    "philistine and boor",
+    "philistine and martinet"
+   ],
+   "answer": 2,
+   "explanation": "philistine and boor",
+   "source": "GRE Power Vocab · Final Exam Drill #1, Q1",
+   "topic": "Final Exam Drill #1",
+   "topic_n": 1
+  },
+  {
+   "question": "Which two words are most similar in meaning? (Words: lachrymose, punctilious, melancholy)",
+   "choices": [
+    "elegy and acumen",
+    "lachrymose and punctilious",
+    "punctilious and melancholy",
+    "lachrymose and melancholy"
+   ],
+   "answer": 3,
+   "explanation": "lachrymose and melancholy",
+   "source": "GRE Power Vocab · Final Exam Drill #1, Q2",
+   "topic": "Final Exam Drill #1",
+   "topic_n": 1
+  },
+  {
+   "question": "Which two words are most similar in meaning? (Words: insipid, jejune, tawdry)",
+   "choices": [
+    "jejune and tawdry",
+    "insipid and jejune",
+    "insipid and tawdry",
+    "assuage and venal"
+   ],
+   "answer": 1,
+   "explanation": "insipid and jejune",
+   "source": "GRE Power Vocab · Final Exam Drill #1, Q3",
+   "topic": "Final Exam Drill #1",
+   "topic_n": 1
+  },
+  {
+   "question": "Which two words are most similar in meaning? (Words: subpoena, laud, aggrandize)",
+   "choices": [
+    "soporific and reverent",
+    "subpoena and laud",
+    "subpoena and aggrandize",
+    "laud and aggrandize"
+   ],
+   "answer": 3,
+   "explanation": "laud and aggrandize",
+   "source": "GRE Power Vocab · Final Exam Drill #1, Q4",
+   "topic": "Final Exam Drill #1",
+   "topic_n": 1
+  },
+  {
+   "question": "Which two words are most similar in meaning? (Words: obsequious, soporific, reverent)",
+   "choices": [
+    "obsequious and reverent",
+    "obsequious and soporific",
+    "venal and lachrymose",
+    "soporific and reverent"
+   ],
+   "answer": 0,
+   "explanation": "obsequious and reverent",
+   "source": "GRE Power Vocab · Final Exam Drill #1, Q5",
+   "topic": "Final Exam Drill #1",
+   "topic_n": 1
+  },
+  {
+   "question": "Which two words are most similar in meaning? (Words: picaresque, acumen, perspicacity)",
+   "choices": [
+    "picaresque and perspicacity",
+    "picaresque and acumen",
+    "mitigate and tirade",
+    "acumen and perspicacity"
+   ],
+   "answer": 3,
+   "explanation": "acumen and perspicacity",
+   "source": "GRE Power Vocab · Final Exam Drill #1, Q6",
+   "topic": "Final Exam Drill #1",
+   "topic_n": 1
+  },
+  {
+   "question": "Which two words are most similar in meaning? (Words: paean, elegy, tirade)",
+   "choices": [
+    "elegy and tirade",
+    "paean and tirade",
+    "paean and elegy",
+    "obsequious and soporific"
+   ],
+   "answer": 2,
+   "explanation": "paean and elegy",
+   "source": "GRE Power Vocab · Final Exam Drill #1, Q7",
+   "topic": "Final Exam Drill #1",
+   "topic_n": 1
+  },
+  {
+   "question": "Which two words are most similar in meaning? (Words: aver, assuage, mitigate)",
+   "choices": [
+    "aver and assuage",
+    "soporific and lachrymose",
+    "assuage and mitigate",
+    "aver and mitigate"
+   ],
+   "answer": 2,
+   "explanation": "assuage and mitigate",
+   "source": "GRE Power Vocab · Final Exam Drill #1, Q8",
+   "topic": "Final Exam Drill #1",
+   "topic_n": 1
+  },
+  {
+   "question": "Which two words are most similar in meaning? (Words: chic, natty, venal)",
+   "choices": [
+    "natty and venal",
+    "chic and venal",
+    "chic and natty",
+    "oscillate and martinet"
+   ],
+   "answer": 2,
+   "explanation": "chic and natty",
+   "source": "GRE Power Vocab · Final Exam Drill #1, Q9",
+   "topic": "Final Exam Drill #1",
+   "topic_n": 1
+  },
+  {
+   "question": "Which two words are most similar in meaning? (Words: oscillate, recapitulate, waffle)",
+   "choices": [
+    "oscillate and waffle",
+    "martinet and tawdry",
+    "oscillate and recapitulate",
+    "recapitulate and waffle"
+   ],
+   "answer": 0,
+   "explanation": "oscillate and waffle",
+   "source": "GRE Power Vocab · Final Exam Drill #1, Q10",
+   "topic": "Final Exam Drill #1",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"illusion\"?",
+   "choices": [
+    "indolent",
+    "rapacious",
+    "chimera",
+    "errant"
+   ],
+   "answer": 2,
+   "explanation": "illusion — chimera",
+   "source": "GRE Power Vocab · Final Exam Drill #2, Q1",
+   "topic": "Final Exam Drill #2",
+   "topic_n": 2
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"blithe\"?",
+   "choices": [
+    "insouciant",
+    "obdurate",
+    "chimera",
+    "plastic"
+   ],
+   "answer": 0,
+   "explanation": "blithe — insouciant",
+   "source": "GRE Power Vocab · Final Exam Drill #2, Q2",
+   "topic": "Final Exam Drill #2",
+   "topic_n": 2
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"malleable\"?",
+   "choices": [
+    "insouciant",
+    "omen",
+    "plastic",
+    "rapacious"
+   ],
+   "answer": 2,
+   "explanation": "malleable — plastic",
+   "source": "GRE Power Vocab · Final Exam Drill #2, Q3",
+   "topic": "Final Exam Drill #2",
+   "topic_n": 2
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"pluck\"?",
+   "choices": [
+    "indolent",
+    "omen",
+    "plastic",
+    "courage"
+   ],
+   "answer": 3,
+   "explanation": "pluck — courage",
+   "source": "GRE Power Vocab · Final Exam Drill #2, Q4",
+   "topic": "Final Exam Drill #2",
+   "topic_n": 2
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"supine\"?",
+   "choices": [
+    "indolent",
+    "errant",
+    "chimera",
+    "insouciant"
+   ],
+   "answer": 0,
+   "explanation": "supine — indolent",
+   "source": "GRE Power Vocab · Final Exam Drill #2, Q5",
+   "topic": "Final Exam Drill #2",
+   "topic_n": 2
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"augury\"?",
+   "choices": [
+    "indolent",
+    "omen",
+    "courage",
+    "plastic"
+   ],
+   "answer": 1,
+   "explanation": "augury — omen",
+   "source": "GRE Power Vocab · Final Exam Drill #2, Q6",
+   "topic": "Final Exam Drill #2",
+   "topic_n": 2
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"voracious\"?",
+   "choices": [
+    "obdurate",
+    "indolent",
+    "chimera",
+    "rapacious"
+   ],
+   "answer": 3,
+   "explanation": "voracious — rapacious",
+   "source": "GRE Power Vocab · Final Exam Drill #2, Q7",
+   "topic": "Final Exam Drill #2",
+   "topic_n": 2
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"intractable\"?",
+   "choices": [
+    "rapacious",
+    "indolent",
+    "insouciant",
+    "obdurate"
+   ],
+   "answer": 3,
+   "explanation": "intractable — obdurate",
+   "source": "GRE Power Vocab · Final Exam Drill #2, Q8",
+   "topic": "Final Exam Drill #2",
+   "topic_n": 2
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"axiomatic\"?",
+   "choices": [
+    "indolent",
+    "self-evident",
+    "courage",
+    "chimera"
+   ],
+   "answer": 1,
+   "explanation": "axiomatic — self-evident",
+   "source": "GRE Power Vocab · Final Exam Drill #2, Q9",
+   "topic": "Final Exam Drill #2",
+   "topic_n": 2
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"itinerant\"?",
+   "choices": [
+    "indolent",
+    "rapacious",
+    "obdurate",
+    "errant"
+   ],
+   "answer": 3,
+   "explanation": "itinerant — errant",
+   "source": "GRE Power Vocab · Final Exam Drill #2, Q10",
+   "topic": "Final Exam Drill #2",
+   "topic_n": 2
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"distrait\"?",
+   "choices": [
+    "attentive",
+    "craven",
+    "bounty",
+    "active"
+   ],
+   "answer": 0,
+   "explanation": "distrait — attentive",
+   "source": "GRE Power Vocab · Final Exam Drill #3, Q1",
+   "topic": "Final Exam Drill #3",
+   "topic_n": 3
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"dearth\"?",
+   "choices": [
+    "conceal",
+    "castigation",
+    "bounty",
+    "agreeable"
+   ],
+   "answer": 2,
+   "explanation": "dearth — bounty",
+   "source": "GRE Power Vocab · Final Exam Drill #3, Q2",
+   "topic": "Final Exam Drill #3",
+   "topic_n": 3
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"audacious\"?",
+   "choices": [
+    "agreeable",
+    "castigation",
+    "craven",
+    "bounty"
+   ],
+   "answer": 2,
+   "explanation": "audacious — craven",
+   "source": "GRE Power Vocab · Final Exam Drill #3, Q3",
+   "topic": "Final Exam Drill #3",
+   "topic_n": 3
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"aberrant\"?",
+   "choices": [
+    "conforming",
+    "active",
+    "conceal",
+    "bounty"
+   ],
+   "answer": 0,
+   "explanation": "aberrant — conforming",
+   "source": "GRE Power Vocab · Final Exam Drill #3, Q4",
+   "topic": "Final Exam Drill #3",
+   "topic_n": 3
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"fallow\"?",
+   "choices": [
+    "clumsy",
+    "castigation",
+    "active",
+    "agree"
+   ],
+   "answer": 2,
+   "explanation": "fallow — active",
+   "source": "GRE Power Vocab · Final Exam Drill #3, Q5",
+   "topic": "Final Exam Drill #3",
+   "topic_n": 3
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"demur\"?",
+   "choices": [
+    "conceal",
+    "castigation",
+    "agree",
+    "conforming"
+   ],
+   "answer": 2,
+   "explanation": "demur — agree",
+   "source": "GRE Power Vocab · Final Exam Drill #3, Q6",
+   "topic": "Final Exam Drill #3",
+   "topic_n": 3
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"divulge\"?",
+   "choices": [
+    "agreeable",
+    "agree",
+    "clumsy",
+    "conceal"
+   ],
+   "answer": 3,
+   "explanation": "divulge — conceal",
+   "source": "GRE Power Vocab · Final Exam Drill #3, Q7",
+   "topic": "Final Exam Drill #3",
+   "topic_n": 3
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"contentious\"?",
+   "choices": [
+    "bounty",
+    "agree",
+    "conceal",
+    "agreeable"
+   ],
+   "answer": 3,
+   "explanation": "contentious — agreeable",
+   "source": "GRE Power Vocab · Final Exam Drill #3, Q8",
+   "topic": "Final Exam Drill #3",
+   "topic_n": 3
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"adroit\"?",
+   "choices": [
+    "castigation",
+    "conceal",
+    "clumsy",
+    "active"
+   ],
+   "answer": 2,
+   "explanation": "adroit — clumsy",
+   "source": "GRE Power Vocab · Final Exam Drill #3, Q9",
+   "topic": "Final Exam Drill #3",
+   "topic_n": 3
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"accolade\"?",
+   "choices": [
+    "castigation",
+    "bounty",
+    "agree",
+    "conceal"
+   ],
+   "answer": 0,
+   "explanation": "accolade — castigation",
+   "source": "GRE Power Vocab · Final Exam Drill #3, Q10",
+   "topic": "Final Exam Drill #3",
+   "topic_n": 3
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"milk\"?",
+   "choices": [
+    "exploit",
+    "peerless",
+    "habitual",
+    "silly"
+   ],
+   "answer": 0,
+   "explanation": "milk — exploit",
+   "source": "GRE Power Vocab · Final Exam Drill #4, Q1",
+   "topic": "Final Exam Drill #4",
+   "topic_n": 4
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"grouse\"?",
+   "choices": [
+    "torment",
+    "silly",
+    "renounce",
+    "complain"
+   ],
+   "answer": 3,
+   "explanation": "grouse — complain",
+   "source": "GRE Power Vocab · Final Exam Drill #4, Q2",
+   "topic": "Final Exam Drill #4",
+   "topic_n": 4
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"inveterate\"?",
+   "choices": [
+    "habitual",
+    "torment",
+    "peerless",
+    "renounce"
+   ],
+   "answer": 0,
+   "explanation": "inveterate — habitual",
+   "source": "GRE Power Vocab · Final Exam Drill #4, Q3",
+   "topic": "Final Exam Drill #4",
+   "topic_n": 4
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"homily\"?",
+   "choices": [
+    "renounce",
+    "exploit",
+    "sermon",
+    "supercede"
+   ],
+   "answer": 2,
+   "explanation": "homily — sermon",
+   "source": "GRE Power Vocab · Final Exam Drill #4, Q4",
+   "topic": "Final Exam Drill #4",
+   "topic_n": 4
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"morose\"?",
+   "choices": [
+    "exploit",
+    "complain",
+    "silly",
+    "splenetic"
+   ],
+   "answer": 3,
+   "explanation": "morose — splenetic",
+   "source": "GRE Power Vocab · Final Exam Drill #4, Q5",
+   "topic": "Final Exam Drill #4",
+   "topic_n": 4
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"harrow\"?",
+   "choices": [
+    "sermon",
+    "habitual",
+    "supercede",
+    "torment"
+   ],
+   "answer": 3,
+   "explanation": "harrow — torment",
+   "source": "GRE Power Vocab · Final Exam Drill #4, Q6",
+   "topic": "Final Exam Drill #4",
+   "topic_n": 4
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"fatuous\"?",
+   "choices": [
+    "supercede",
+    "habitual",
+    "torment",
+    "silly"
+   ],
+   "answer": 3,
+   "explanation": "fatuous — silly",
+   "source": "GRE Power Vocab · Final Exam Drill #4, Q7",
+   "topic": "Final Exam Drill #4",
+   "topic_n": 4
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"supplant\"?",
+   "choices": [
+    "sermon",
+    "supercede",
+    "silly",
+    "exploit"
+   ],
+   "answer": 1,
+   "explanation": "supplant — supercede",
+   "source": "GRE Power Vocab · Final Exam Drill #4, Q8",
+   "topic": "Final Exam Drill #4",
+   "topic_n": 4
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"forswear\"?",
+   "choices": [
+    "supercede",
+    "renounce",
+    "silly",
+    "habitual"
+   ],
+   "answer": 1,
+   "explanation": "forswear — renounce",
+   "source": "GRE Power Vocab · Final Exam Drill #4, Q9",
+   "topic": "Final Exam Drill #4",
+   "topic_n": 4
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"inimitable\"?",
+   "choices": [
+    "supercede",
+    "complain",
+    "peerless",
+    "sermon"
+   ],
+   "answer": 2,
+   "explanation": "inimitable — peerless",
+   "source": "GRE Power Vocab · Final Exam Drill #4, Q10",
+   "topic": "Final Exam Drill #4",
+   "topic_n": 4
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"felicitous\"?",
+   "choices": [
+    "immutable",
+    "innocent",
+    "inappropriate",
+    "impatience"
+   ],
+   "answer": 2,
+   "explanation": "felicitous — inappropriate",
+   "source": "GRE Power Vocab · Final Exam Drill #5, Q1",
+   "topic": "Final Exam Drill #5",
+   "topic_n": 5
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"auspicious\"?",
+   "choices": [
+    "humility",
+    "ill-omened",
+    "exacerbate",
+    "innocent"
+   ],
+   "answer": 1,
+   "explanation": "auspicious — ill-omened",
+   "source": "GRE Power Vocab · Final Exam Drill #5, Q2",
+   "topic": "Final Exam Drill #5",
+   "topic_n": 5
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"chicanery\"?",
+   "choices": [
+    "immutable",
+    "guilelessness",
+    "fragment",
+    "innocent"
+   ],
+   "answer": 1,
+   "explanation": "chicanery — guilelessness",
+   "source": "GRE Power Vocab · Final Exam Drill #5, Q3",
+   "topic": "Final Exam Drill #5",
+   "topic_n": 5
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"labile\"?",
+   "choices": [
+    "inappropriate",
+    "humility",
+    "fragment",
+    "immutable"
+   ],
+   "answer": 3,
+   "explanation": "labile — immutable",
+   "source": "GRE Power Vocab · Final Exam Drill #5, Q4",
+   "topic": "Final Exam Drill #5",
+   "topic_n": 5
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"ameliorate\"?",
+   "choices": [
+    "innocent",
+    "guilelessness",
+    "exacerbate",
+    "humility"
+   ],
+   "answer": 2,
+   "explanation": "ameliorate — exacerbate",
+   "source": "GRE Power Vocab · Final Exam Drill #5, Q5",
+   "topic": "Final Exam Drill #5",
+   "topic_n": 5
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"forbearance\"?",
+   "choices": [
+    "immutable",
+    "exacerbate",
+    "humility",
+    "impatience"
+   ],
+   "answer": 3,
+   "explanation": "forbearance — impatience",
+   "source": "GRE Power Vocab · Final Exam Drill #5, Q6",
+   "topic": "Final Exam Drill #5",
+   "topic_n": 5
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"amalgamate\"?",
+   "choices": [
+    "exacerbate",
+    "ill-omened",
+    "guilelessness",
+    "fragment"
+   ],
+   "answer": 3,
+   "explanation": "amalgamate — fragment",
+   "source": "GRE Power Vocab · Final Exam Drill #5, Q7",
+   "topic": "Final Exam Drill #5",
+   "topic_n": 5
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"culpable\"?",
+   "choices": [
+    "ill-omened",
+    "innocent",
+    "guilelessness",
+    "exacerbate"
+   ],
+   "answer": 1,
+   "explanation": "culpable — innocent",
+   "source": "GRE Power Vocab · Final Exam Drill #5, Q8",
+   "topic": "Final Exam Drill #5",
+   "topic_n": 5
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"derision\"?",
+   "choices": [
+    "immutable",
+    "ill-omened",
+    "humility",
+    "flattery"
+   ],
+   "answer": 3,
+   "explanation": "derision — flattery",
+   "source": "GRE Power Vocab · Final Exam Drill #5, Q9",
+   "topic": "Final Exam Drill #5",
+   "topic_n": 5
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"hubris\"?",
+   "choices": [
+    "innocent",
+    "humility",
+    "exacerbate",
+    "flattery"
+   ],
+   "answer": 1,
+   "explanation": "hubris — humility",
+   "source": "GRE Power Vocab · Final Exam Drill #5, Q10",
+   "topic": "Final Exam Drill #5",
+   "topic_n": 5
+  },
+  {
+   "question": "Although the story was probably __________, many people believed it to be true.",
+   "choices": [
+    "eloquent",
+    "eclectic",
+    "mellifluous",
+    "idolatrous",
+    "apocryphal"
+   ],
+   "answer": 4,
+   "explanation": "apocryphal",
+   "source": "GRE Power Vocab · Final Exam Drill #6, Q1",
+   "topic": "Final Exam Drill #6",
+   "topic_n": 6
+  },
+  {
+   "question": "Since the police had failed to __________ the suspect of his rights, his conviction was overturned in court.",
+   "choices": [
+    "militate",
+    "vilify",
+    "harangue",
+    "apprise",
+    "jibe"
+   ],
+   "answer": 3,
+   "explanation": "apprise",
+   "source": "GRE Power Vocab · Final Exam Drill #6, Q2",
+   "topic": "Final Exam Drill #6",
+   "topic_n": 6
+  },
+  {
+   "question": "The __________ of his remarks was a harsh reminder that he still remembered our previous lapse in judgment.",
+   "choices": [
+    "insouciance",
+    "umbrage",
+    "stint",
+    "asperity",
+    "rent"
+   ],
+   "answer": 3,
+   "explanation": "asperity",
+   "source": "GRE Power Vocab · Final Exam Drill #6, Q3",
+   "topic": "Final Exam Drill #6",
+   "topic_n": 6
+  },
+  {
+   "question": "Thomas had an amazing __________ for learning new languages; it came very easily to him and he enjoyed it tremendously.",
+   "choices": [
+    "paradigm",
+    "chimera",
+    "bent",
+    "dross",
+    "fell"
+   ],
+   "answer": 2,
+   "explanation": "bent",
+   "source": "GRE Power Vocab · Final Exam Drill #6, Q4",
+   "topic": "Final Exam Drill #6",
+   "topic_n": 6
+  },
+  {
+   "question": "Before she received the flowers, Christina was still very angry; afterwards, however, her feelings were somewhat __________.",
+   "choices": [
+    "garnered",
+    "imputed",
+    "groused",
+    "mollified",
+    "remonstrated"
+   ],
+   "answer": 3,
+   "explanation": "mollified",
+   "source": "GRE Power Vocab · Final Exam Drill #6, Q5",
+   "topic": "Final Exam Drill #6",
+   "topic_n": 6
+  },
+  {
+   "question": "The recruiter was impressed by how __________ Franklin’s work experience was, remarking that he had done everything from perform in an orchestra to run his own company.",
+   "choices": [
+    "multifarious",
+    "presumptuous",
+    "turbid",
+    "suppliant",
+    "virulent"
+   ],
+   "answer": 0,
+   "explanation": "multifarious",
+   "source": "GRE Power Vocab · Final Exam Drill #6, Q6",
+   "topic": "Final Exam Drill #6",
+   "topic_n": 6
+  },
+  {
+   "question": "It took three people and a crowbar to __________ the stove out of the ground where it had become wedged during the tornado.",
+   "choices": [
+    "cajole",
+    "milk",
+    "limn",
+    "interdict",
+    "prize"
+   ],
+   "answer": 4,
+   "explanation": "prize",
+   "source": "GRE Power Vocab · Final Exam Drill #6, Q7",
+   "topic": "Final Exam Drill #6",
+   "topic_n": 6
+  },
+  {
+   "question": "Her lack of __________ caused innumerable problems because everyone now knew details of the story that were never meant to be public.",
+   "choices": [
+    "discretion",
+    "grandiloquence",
+    "cynicism",
+    "idyll",
+    "apotheosis"
+   ],
+   "answer": 0,
+   "explanation": "discretion",
+   "source": "GRE Power Vocab · Final Exam Drill #6, Q8",
+   "topic": "Final Exam Drill #6",
+   "topic_n": 6
+  },
+  {
+   "question": "Although he tried to hide his __________ toward his fellow board members, it nonetheless became very obvious that he couldn’t stand them.",
+   "choices": [
+    "antipathy",
+    "query",
+    "tenacity",
+    "turpitude",
+    "platitude"
+   ],
+   "answer": 0,
+   "explanation": "antipathy",
+   "source": "GRE Power Vocab · Final Exam Drill #6, Q9",
+   "topic": "Final Exam Drill #6",
+   "topic_n": 6
+  },
+  {
+   "question": "The __________ problem facing the students was the same one they dealt with every year: how they were going to spend their summer vacation.",
+   "choices": [
+    "polemical",
+    "meretricious",
+    "voracious",
+    "perennial",
+    "officious"
+   ],
+   "answer": 3,
+   "explanation": "perennial",
+   "source": "GRE Power Vocab · Final Exam Drill #6, Q10",
+   "topic": "Final Exam Drill #6",
+   "topic_n": 6
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"assiduous\"?",
+   "choices": [
+    "lazy",
+    "paucity",
+    "minor",
+    "permanent"
+   ],
+   "answer": 0,
+   "explanation": "assiduous — lazy",
+   "source": "GRE Power Vocab · Final Exam Drill #9, Q1",
+   "topic": "Final Exam Drill #9",
+   "topic_n": 9
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"diaphanous\"?",
+   "choices": [
+    "minor",
+    "opaque",
+    "original",
+    "perigee"
+   ],
+   "answer": 1,
+   "explanation": "diaphanous — opaque",
+   "source": "GRE Power Vocab · Final Exam Drill #9, Q2",
+   "topic": "Final Exam Drill #9",
+   "topic_n": 9
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"dissolution\"?",
+   "choices": [
+    "permanent",
+    "integration",
+    "prodigal",
+    "opaque"
+   ],
+   "answer": 1,
+   "explanation": "dissolution — integration",
+   "source": "GRE Power Vocab · Final Exam Drill #9, Q3",
+   "topic": "Final Exam Drill #9",
+   "topic_n": 9
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"derivative\"?",
+   "choices": [
+    "paucity",
+    "minor",
+    "original",
+    "opaque"
+   ],
+   "answer": 2,
+   "explanation": "derivative — original",
+   "source": "GRE Power Vocab · Final Exam Drill #9, Q4",
+   "topic": "Final Exam Drill #9",
+   "topic_n": 9
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"plethora\"?",
+   "choices": [
+    "paucity",
+    "lazy",
+    "permanent",
+    "minor"
+   ],
+   "answer": 0,
+   "explanation": "plethora — paucity",
+   "source": "GRE Power Vocab · Final Exam Drill #9, Q5",
+   "topic": "Final Exam Drill #9",
+   "topic_n": 9
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"dogmatic\"?",
+   "choices": [
+    "open-minded",
+    "paucity",
+    "prodigal",
+    "permanent"
+   ],
+   "answer": 0,
+   "explanation": "dogmatic — open-minded",
+   "source": "GRE Power Vocab · Final Exam Drill #9, Q6",
+   "topic": "Final Exam Drill #9",
+   "topic_n": 9
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"cardinal\"?",
+   "choices": [
+    "opaque",
+    "minor",
+    "open-minded",
+    "permanent"
+   ],
+   "answer": 1,
+   "explanation": "cardinal — minor",
+   "source": "GRE Power Vocab · Final Exam Drill #9, Q7",
+   "topic": "Final Exam Drill #9",
+   "topic_n": 9
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"apogee\"?",
+   "choices": [
+    "minor",
+    "integration",
+    "perigee",
+    "original"
+   ],
+   "answer": 2,
+   "explanation": "apogee — perigee",
+   "source": "GRE Power Vocab · Final Exam Drill #9, Q8",
+   "topic": "Final Exam Drill #9",
+   "topic_n": 9
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"evanescent\"?",
+   "choices": [
+    "opaque",
+    "permanent",
+    "minor",
+    "integration"
+   ],
+   "answer": 1,
+   "explanation": "evanescent — permanent",
+   "source": "GRE Power Vocab · Final Exam Drill #9, Q9",
+   "topic": "Final Exam Drill #9",
+   "topic_n": 9
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"parsimonious\"?",
+   "choices": [
+    "lazy",
+    "integration",
+    "original",
+    "prodigal"
+   ],
+   "answer": 3,
+   "explanation": "parsimonious — prodigal",
+   "source": "GRE Power Vocab · Final Exam Drill #9, Q10",
+   "topic": "Final Exam Drill #9",
+   "topic_n": 9
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"feckless\"?",
+   "choices": [
+    "mild",
+    "disguise",
+    "responsible",
+    "endorse"
+   ],
+   "answer": 2,
+   "explanation": "feckless — responsible",
+   "source": "GRE Power Vocab · Final Exam Drill #11, Q1",
+   "topic": "Final Exam Drill #11",
+   "topic_n": 11
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"ennui\"?",
+   "choices": [
+    "modest",
+    "earnest",
+    "excitement",
+    "disguise"
+   ],
+   "answer": 2,
+   "explanation": "ennui — excitement",
+   "source": "GRE Power Vocab · Final Exam Drill #11, Q2",
+   "topic": "Final Exam Drill #11",
+   "topic_n": 11
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"ebullience\"?",
+   "choices": [
+    "endorse",
+    "apathy",
+    "responsible",
+    "excitement"
+   ],
+   "answer": 1,
+   "explanation": "ebullience — apathy",
+   "source": "GRE Power Vocab · Final Exam Drill #11, Q3",
+   "topic": "Final Exam Drill #11",
+   "topic_n": 11
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"astringent\"?",
+   "choices": [
+    "modest",
+    "endorse",
+    "apathy",
+    "mild"
+   ],
+   "answer": 3,
+   "explanation": "astringent — mild",
+   "source": "GRE Power Vocab · Final Exam Drill #11, Q4",
+   "topic": "Final Exam Drill #11",
+   "topic_n": 11
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"evince\"?",
+   "choices": [
+    "calm",
+    "disguise",
+    "endorse",
+    "serious"
+   ],
+   "answer": 1,
+   "explanation": "evince — disguise",
+   "source": "GRE Power Vocab · Final Exam Drill #11, Q5",
+   "topic": "Final Exam Drill #11",
+   "topic_n": 11
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"facetious\"?",
+   "choices": [
+    "excitement",
+    "responsible",
+    "serious",
+    "apathy"
+   ],
+   "answer": 2,
+   "explanation": "facetious — serious",
+   "source": "GRE Power Vocab · Final Exam Drill #11, Q6",
+   "topic": "Final Exam Drill #11",
+   "topic_n": 11
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"censure\"?",
+   "choices": [
+    "endorse",
+    "calm",
+    "serious",
+    "apathy"
+   ],
+   "answer": 0,
+   "explanation": "censure — endorse",
+   "source": "GRE Power Vocab · Final Exam Drill #11, Q7",
+   "topic": "Final Exam Drill #11",
+   "topic_n": 11
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"foment\"?",
+   "choices": [
+    "endorse",
+    "calm",
+    "apathy",
+    "serious"
+   ],
+   "answer": 1,
+   "explanation": "foment — calm",
+   "source": "GRE Power Vocab · Final Exam Drill #11, Q8",
+   "topic": "Final Exam Drill #11",
+   "topic_n": 11
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"consequential\"?",
+   "choices": [
+    "mild",
+    "modest",
+    "serious",
+    "apathy"
+   ],
+   "answer": 1,
+   "explanation": "consequential — modest",
+   "source": "GRE Power Vocab · Final Exam Drill #11, Q9",
+   "topic": "Final Exam Drill #11",
+   "topic_n": 11
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"flip\"?",
+   "choices": [
+    "earnest",
+    "serious",
+    "excitement",
+    "disguise"
+   ],
+   "answer": 0,
+   "explanation": "flip — earnest",
+   "source": "GRE Power Vocab · Final Exam Drill #11, Q10",
+   "topic": "Final Exam Drill #11",
+   "topic_n": 11
+  },
+  {
+   "question": "Which word is NOT like the others? (Words: heretical, canonical, heterodox, iconoclastic)",
+   "choices": [
+    "heretical",
+    "heterodox",
+    "canonical",
+    "iconoclastic"
+   ],
+   "answer": 2,
+   "explanation": "canonical",
+   "source": "GRE Power Vocab · Final Exam Drill #16, Q1",
+   "topic": "Final Exam Drill #16",
+   "topic_n": 16
+  },
+  {
+   "question": "Which word is NOT like the others? (Words: denigrate, depredate, disparage, deprecate)",
+   "choices": [
+    "deprecate",
+    "depredate",
+    "disparage",
+    "denigrate"
+   ],
+   "answer": 1,
+   "explanation": "depredate",
+   "source": "GRE Power Vocab · Final Exam Drill #16, Q2",
+   "topic": "Final Exam Drill #16",
+   "topic_n": 16
+  },
+  {
+   "question": "Which word is NOT like the others? (Words: archaic, enigmatic, recondite, arcane)",
+   "choices": [
+    "archaic",
+    "recondite",
+    "enigmatic",
+    "arcane"
+   ],
+   "answer": 0,
+   "explanation": "archaic",
+   "source": "GRE Power Vocab · Final Exam Drill #16, Q3",
+   "topic": "Final Exam Drill #16",
+   "topic_n": 16
+  },
+  {
+   "question": "Which word is NOT like the others? (Words: artless, felicitous, credulous, ingenuous)",
+   "choices": [
+    "ingenuous",
+    "credulous",
+    "felicitous",
+    "artless"
+   ],
+   "answer": 2,
+   "explanation": "felicitous",
+   "source": "GRE Power Vocab · Final Exam Drill #16, Q4",
+   "topic": "Final Exam Drill #16",
+   "topic_n": 16
+  },
+  {
+   "question": "Which word is NOT like the others? (Words: toady, fawn, blandish, excoriate)",
+   "choices": [
+    "toady",
+    "fawn",
+    "blandish",
+    "excoriate"
+   ],
+   "answer": 3,
+   "explanation": "excoriate",
+   "source": "GRE Power Vocab · Final Exam Drill #16, Q5",
+   "topic": "Final Exam Drill #16",
+   "topic_n": 16
+  },
+  {
+   "question": "Which word is NOT like the others? (Words: seminal, irascible, bellicose, pugnacious)",
+   "choices": [
+    "bellicose",
+    "pugnacious",
+    "seminal",
+    "irascible"
+   ],
+   "answer": 2,
+   "explanation": "seminal",
+   "source": "GRE Power Vocab · Final Exam Drill #16, Q6",
+   "topic": "Final Exam Drill #16",
+   "topic_n": 16
+  },
+  {
+   "question": "Which word is NOT like the others? (Words: vituperate, inveigh, precipitate, excoriate)",
+   "choices": [
+    "excoriate",
+    "precipitate",
+    "vituperate",
+    "inveigh"
+   ],
+   "answer": 1,
+   "explanation": "precipitate",
+   "source": "GRE Power Vocab · Final Exam Drill #16, Q7",
+   "topic": "Final Exam Drill #16",
+   "topic_n": 16
+  },
+  {
+   "question": "Which word is NOT like the others? (Words: panegyric, encomium, eulogy, satire)",
+   "choices": [
+    "eulogy",
+    "panegyric",
+    "satire",
+    "encomium"
+   ],
+   "answer": 2,
+   "explanation": "satire",
+   "source": "GRE Power Vocab · Final Exam Drill #16, Q8",
+   "topic": "Final Exam Drill #16",
+   "topic_n": 16
+  },
+  {
+   "question": "Which word is NOT like the others? (Words: laconic, loquacious, reticent, terse)",
+   "choices": [
+    "laconic",
+    "loquacious",
+    "terse",
+    "reticent"
+   ],
+   "answer": 1,
+   "explanation": "loquacious",
+   "source": "GRE Power Vocab · Final Exam Drill #16, Q9",
+   "topic": "Final Exam Drill #16",
+   "topic_n": 16
+  },
+  {
+   "question": "Which word is NOT like the others? (Words: admonish, undulate, chasten, upbraid)",
+   "choices": [
+    "chasten",
+    "admonish",
+    "upbraid",
+    "undulate"
+   ],
+   "answer": 3,
+   "explanation": "undulate",
+   "source": "GRE Power Vocab · Final Exam Drill #16, Q10",
+   "topic": "Final Exam Drill #16",
+   "topic_n": 16
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"calumniate\"?",
+   "choices": [
+    "similar",
+    "praise",
+    "straightforward",
+    "planned"
+   ],
+   "answer": 1,
+   "explanation": "calumniate — praise",
+   "source": "GRE Power Vocab · Final Exam Drill #17, Q1",
+   "topic": "Final Exam Drill #17",
+   "topic_n": 17
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"extemporaneous\"?",
+   "choices": [
+    "purify",
+    "straightforward",
+    "praise",
+    "planned"
+   ],
+   "answer": 3,
+   "explanation": "extemporaneous — planned",
+   "source": "GRE Power Vocab · Final Exam Drill #17, Q2",
+   "topic": "Final Exam Drill #17",
+   "topic_n": 17
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"dissemble\"?",
+   "choices": [
+    "reveal",
+    "purify",
+    "restrained",
+    "praise"
+   ],
+   "answer": 0,
+   "explanation": "dissemble — reveal",
+   "source": "GRE Power Vocab · Final Exam Drill #17, Q3",
+   "topic": "Final Exam Drill #17",
+   "topic_n": 17
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"burgeon\"?",
+   "choices": [
+    "similar",
+    "restrained",
+    "wither",
+    "planned"
+   ],
+   "answer": 2,
+   "explanation": "burgeon — wither",
+   "source": "GRE Power Vocab · Final Exam Drill #17, Q4",
+   "topic": "Final Exam Drill #17",
+   "topic_n": 17
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"effusive\"?",
+   "choices": [
+    "purify",
+    "planned",
+    "restrained",
+    "straightforward"
+   ],
+   "answer": 2,
+   "explanation": "effusive — restrained",
+   "source": "GRE Power Vocab · Final Exam Drill #17, Q5",
+   "topic": "Final Exam Drill #17",
+   "topic_n": 17
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"furtive\"?",
+   "choices": [
+    "predictable",
+    "straightforward",
+    "planned",
+    "praise"
+   ],
+   "answer": 1,
+   "explanation": "furtive — straightforward",
+   "source": "GRE Power Vocab · Final Exam Drill #17, Q6",
+   "topic": "Final Exam Drill #17",
+   "topic_n": 17
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"alloy\"?",
+   "choices": [
+    "straightforward",
+    "praise",
+    "purify",
+    "wither"
+   ],
+   "answer": 2,
+   "explanation": "alloy — purify",
+   "source": "GRE Power Vocab · Final Exam Drill #17, Q7",
+   "topic": "Final Exam Drill #17",
+   "topic_n": 17
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"capricious\"?",
+   "choices": [
+    "purify",
+    "praise",
+    "predictable",
+    "wither"
+   ],
+   "answer": 2,
+   "explanation": "capricious — predictable",
+   "source": "GRE Power Vocab · Final Exam Drill #17, Q8",
+   "topic": "Final Exam Drill #17",
+   "topic_n": 17
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"alacrity\"?",
+   "choices": [
+    "reluctance",
+    "predictable",
+    "restrained",
+    "wither"
+   ],
+   "answer": 0,
+   "explanation": "alacrity — reluctance",
+   "source": "GRE Power Vocab · Final Exam Drill #17, Q9",
+   "topic": "Final Exam Drill #17",
+   "topic_n": 17
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"disparate\"?",
+   "choices": [
+    "planned",
+    "praise",
+    "reluctance",
+    "similar"
+   ],
+   "answer": 3,
+   "explanation": "disparate — similar",
+   "source": "GRE Power Vocab · Final Exam Drill #17, Q10",
+   "topic": "Final Exam Drill #17",
+   "topic_n": 17
+  },
+  {
+   "question": "Which two words are most similar in meaning? (Words: fanatical, filibuster, fervent)",
+   "choices": [
+    "malinger and giving succor",
+    "fanatical and filibuster",
+    "fanatical and fervent",
+    "filibuster and fervent"
+   ],
+   "answer": 2,
+   "explanation": "fanatical and fervent",
+   "source": "GRE Power Vocab · Final Exam Drill #18, Q1",
+   "topic": "Final Exam Drill #18",
+   "topic_n": 18
+  },
+  {
+   "question": "Which two words are most similar in meaning? (Words: salubrious, giving succor, glib)",
+   "choices": [
+    "giving succor and glib",
+    "salubrious and giving succor",
+    "rarefy and ostentatious",
+    "salubrious and glib"
+   ],
+   "answer": 1,
+   "explanation": "salubrious and giving succor",
+   "source": "GRE Power Vocab · Final Exam Drill #18, Q2",
+   "topic": "Final Exam Drill #18",
+   "topic_n": 18
+  },
+  {
+   "question": "Which two words are most similar in meaning? (Words: dirge, eulogy, coda)",
+   "choices": [
+    "dirge and coda",
+    "dirge and eulogy",
+    "eulogy and coda",
+    "hermetic and diffident"
+   ],
+   "answer": 1,
+   "explanation": "dirge and eulogy",
+   "source": "GRE Power Vocab · Final Exam Drill #18, Q3",
+   "topic": "Final Exam Drill #18",
+   "topic_n": 18
+  },
+  {
+   "question": "Which two words are most similar in meaning? (Words: obtuse, diffident, timorous)",
+   "choices": [
+    "pirate and inundate",
+    "obtuse and timorous",
+    "obtuse and diffident",
+    "diffident and timorous"
+   ],
+   "answer": 3,
+   "explanation": "diffident and timorous",
+   "source": "GRE Power Vocab · Final Exam Drill #18, Q4",
+   "topic": "Final Exam Drill #18",
+   "topic_n": 18
+  },
+  {
+   "question": "Which two words are most similar in meaning? (Words: didactic, pedagogical, risible)",
+   "choices": [
+    "didactic and risible",
+    "importune and lavish",
+    "didactic and pedagogical",
+    "pedagogical and risible"
+   ],
+   "answer": 2,
+   "explanation": "didactic and pedagogical",
+   "source": "GRE Power Vocab · Final Exam Drill #18, Q5",
+   "topic": "Final Exam Drill #18",
+   "topic_n": 18
+  },
+  {
+   "question": "Which two words are most similar in meaning? (Words: static, hermetic, insular)",
+   "choices": [
+    "static and hermetic",
+    "diffident and attenuate",
+    "static and insular",
+    "hermetic and insular"
+   ],
+   "answer": 3,
+   "explanation": "hermetic and insular",
+   "source": "GRE Power Vocab · Final Exam Drill #18, Q6",
+   "topic": "Final Exam Drill #18",
+   "topic_n": 18
+  },
+  {
+   "question": "Which two words are most similar in meaning? (Words: inundate, malinger, importune)",
+   "choices": [
+    "inundate and importune",
+    "lavish and attenuate",
+    "inundate and malinger",
+    "malinger and importune"
+   ],
+   "answer": 0,
+   "explanation": "inundate and importune",
+   "source": "GRE Power Vocab · Final Exam Drill #18, Q7",
+   "topic": "Final Exam Drill #18",
+   "topic_n": 18
+  },
+  {
+   "question": "Which two words are most similar in meaning? (Words: pirate, attenuate, rarefy)",
+   "choices": [
+    "attenuate and rarefy",
+    "pirate and attenuate",
+    "pirate and rarefy",
+    "obtuse and static"
+   ],
+   "answer": 0,
+   "explanation": "attenuate and rarefy",
+   "source": "GRE Power Vocab · Final Exam Drill #18, Q8",
+   "topic": "Final Exam Drill #18",
+   "topic_n": 18
+  },
+  {
+   "question": "Which two words are most similar in meaning? (Words: lavish, ostentatious, exigent)",
+   "choices": [
+    "lavish and exigent",
+    "lavish and ostentatious",
+    "ostentatious and exigent",
+    "risible and filibuster"
+   ],
+   "answer": 1,
+   "explanation": "lavish and ostentatious",
+   "source": "GRE Power Vocab · Final Exam Drill #18, Q9",
+   "topic": "Final Exam Drill #18",
+   "topic_n": 18
+  },
+  {
+   "question": "Which two words are most similar in meaning? (Words: erudite, imminent, sagacious)",
+   "choices": [
+    "pedagogical and filibuster",
+    "imminent and sagacious",
+    "erudite and sagacious",
+    "erudite and imminent"
+   ],
+   "answer": 2,
+   "explanation": "erudite and sagacious",
+   "source": "GRE Power Vocab · Final Exam Drill #18, Q10",
+   "topic": "Final Exam Drill #18",
+   "topic_n": 18
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"baleful\"?",
+   "choices": [
+    "quotidian",
+    "loud",
+    "malevolent",
+    "noisome"
+   ],
+   "answer": 2,
+   "explanation": "baleful — malevolent",
+   "source": "GRE Power Vocab · Final Exam Drill #19, Q1",
+   "topic": "Final Exam Drill #19",
+   "topic_n": 19
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"exculpate\"?",
+   "choices": [
+    "partisan",
+    "exonerate",
+    "dishonesty",
+    "austere"
+   ],
+   "answer": 1,
+   "explanation": "exculpate — exonerate",
+   "source": "GRE Power Vocab · Final Exam Drill #19, Q2",
+   "topic": "Final Exam Drill #19",
+   "topic_n": 19
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"pedestrian\"?",
+   "choices": [
+    "loud",
+    "exonerate",
+    "quotidian",
+    "malevolent"
+   ],
+   "answer": 2,
+   "explanation": "pedestrian — quotidian",
+   "source": "GRE Power Vocab · Final Exam Drill #19, Q3",
+   "topic": "Final Exam Drill #19",
+   "topic_n": 19
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"indolent\"?",
+   "choices": [
+    "torpid",
+    "quotidian",
+    "loud",
+    "dishonesty"
+   ],
+   "answer": 0,
+   "explanation": "indolent — torpid",
+   "source": "GRE Power Vocab · Final Exam Drill #19, Q4",
+   "topic": "Final Exam Drill #19",
+   "topic_n": 19
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"mendacity\"?",
+   "choices": [
+    "malevolent",
+    "partisan",
+    "dishonesty",
+    "rubbish"
+   ],
+   "answer": 2,
+   "explanation": "mendacity — dishonesty",
+   "source": "GRE Power Vocab · Final Exam Drill #19, Q5",
+   "topic": "Final Exam Drill #19",
+   "topic_n": 19
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"dross\"?",
+   "choices": [
+    "quotidian",
+    "dishonesty",
+    "austere",
+    "rubbish"
+   ],
+   "answer": 3,
+   "explanation": "dross — rubbish",
+   "source": "GRE Power Vocab · Final Exam Drill #19, Q6",
+   "topic": "Final Exam Drill #19",
+   "topic_n": 19
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"fetid\"?",
+   "choices": [
+    "exonerate",
+    "loud",
+    "rubbish",
+    "noisome"
+   ],
+   "answer": 3,
+   "explanation": "fetid — noisome",
+   "source": "GRE Power Vocab · Final Exam Drill #19, Q7",
+   "topic": "Final Exam Drill #19",
+   "topic_n": 19
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"ascetic\"?",
+   "choices": [
+    "exonerate",
+    "torpid",
+    "loud",
+    "austere"
+   ],
+   "answer": 3,
+   "explanation": "ascetic — austere",
+   "source": "GRE Power Vocab · Final Exam Drill #19, Q8",
+   "topic": "Final Exam Drill #19",
+   "topic_n": 19
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"boisterous\"?",
+   "choices": [
+    "loud",
+    "noisome",
+    "austere",
+    "quotidian"
+   ],
+   "answer": 0,
+   "explanation": "boisterous — loud",
+   "source": "GRE Power Vocab · Final Exam Drill #19, Q9",
+   "topic": "Final Exam Drill #19",
+   "topic_n": 19
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"chauvinist\"?",
+   "choices": [
+    "torpid",
+    "dishonesty",
+    "rubbish",
+    "partisan"
+   ],
+   "answer": 3,
+   "explanation": "chauvinist — partisan",
+   "source": "GRE Power Vocab · Final Exam Drill #19, Q10",
+   "topic": "Final Exam Drill #19",
+   "topic_n": 19
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"accretion\"?",
+   "choices": [
+    "taciturn",
+    "unrepentant",
+    "shrinkage",
+    "unconvincing"
+   ],
+   "answer": 2,
+   "explanation": "accretion — shrinkage",
+   "source": "GRE Power Vocab · Final Exam Drill #20, Q1",
+   "topic": "Final Exam Drill #20",
+   "topic_n": 20
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"refulgent\"?",
+   "choices": [
+    "shrinkage",
+    "sweet",
+    "urban",
+    "stygian"
+   ],
+   "answer": 3,
+   "explanation": "refulgent — stygian",
+   "source": "GRE Power Vocab · Final Exam Drill #20, Q2",
+   "topic": "Final Exam Drill #20",
+   "topic_n": 20
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"acerbic\"?",
+   "choices": [
+    "sweet",
+    "stygian",
+    "unconvincing",
+    "stubbornness"
+   ],
+   "answer": 0,
+   "explanation": "acerbic — sweet",
+   "source": "GRE Power Vocab · Final Exam Drill #20, Q3",
+   "topic": "Final Exam Drill #20",
+   "topic_n": 20
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"complaisance\"?",
+   "choices": [
+    "urban",
+    "stubbornness",
+    "unconvincing",
+    "shrinkage"
+   ],
+   "answer": 1,
+   "explanation": "complaisance — stubbornness",
+   "source": "GRE Power Vocab · Final Exam Drill #20, Q4",
+   "topic": "Final Exam Drill #20",
+   "topic_n": 20
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"garrulous\"?",
+   "choices": [
+    "urban",
+    "taciturn",
+    "unrepentant",
+    "unconvincing"
+   ],
+   "answer": 1,
+   "explanation": "garrulous — taciturn",
+   "source": "GRE Power Vocab · Final Exam Drill #20, Q5",
+   "topic": "Final Exam Drill #20",
+   "topic_n": 20
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"debacle\"?",
+   "choices": [
+    "sweet",
+    "unrepentant",
+    "urban",
+    "success"
+   ],
+   "answer": 3,
+   "explanation": "debacle — success",
+   "source": "GRE Power Vocab · Final Exam Drill #20, Q6",
+   "topic": "Final Exam Drill #20",
+   "topic_n": 20
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"bucolic\"?",
+   "choices": [
+    "shrinkage",
+    "unrepentant",
+    "stubbornness",
+    "urban"
+   ],
+   "answer": 3,
+   "explanation": "bucolic — urban",
+   "source": "GRE Power Vocab · Final Exam Drill #20, Q7",
+   "topic": "Final Exam Drill #20",
+   "topic_n": 20
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"estimable\"?",
+   "choices": [
+    "unconvincing",
+    "sweet",
+    "unworthy",
+    "unrepentant"
+   ],
+   "answer": 2,
+   "explanation": "estimable — unworthy",
+   "source": "GRE Power Vocab · Final Exam Drill #20, Q8",
+   "topic": "Final Exam Drill #20",
+   "topic_n": 20
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"cogent\"?",
+   "choices": [
+    "unconvincing",
+    "urban",
+    "stygian",
+    "shrinkage"
+   ],
+   "answer": 0,
+   "explanation": "cogent — unconvincing",
+   "source": "GRE Power Vocab · Final Exam Drill #20, Q9",
+   "topic": "Final Exam Drill #20",
+   "topic_n": 20
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"contrite\"?",
+   "choices": [
+    "sweet",
+    "unconvincing",
+    "unrepentant",
+    "urban"
+   ],
+   "answer": 2,
+   "explanation": "contrite — unrepentant",
+   "source": "GRE Power Vocab · Final Exam Drill #20, Q10",
+   "topic": "Final Exam Drill #20",
+   "topic_n": 20
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"brook\"?",
+   "choices": [
+    "remain",
+    "moisten",
+    "irreparable",
+    "resist"
+   ],
+   "answer": 3,
+   "explanation": "brook — resist",
+   "source": "GRE Power Vocab · Final Exam Drill #21, Q1",
+   "topic": "Final Exam Drill #21",
+   "topic_n": 21
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"coalesce\"?",
+   "choices": [
+    "detraction",
+    "fragment",
+    "curse",
+    "embolden"
+   ],
+   "answer": 1,
+   "explanation": "coalesce — fragment",
+   "source": "GRE Power Vocab · Final Exam Drill #21, Q2",
+   "topic": "Final Exam Drill #21",
+   "topic_n": 21
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"abscond\"?",
+   "choices": [
+    "fragment",
+    "resist",
+    "remain",
+    "irreparable"
+   ],
+   "answer": 2,
+   "explanation": "abscond — remain",
+   "source": "GRE Power Vocab · Final Exam Drill #21, Q3",
+   "topic": "Final Exam Drill #21",
+   "topic_n": 21
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"corrigible\"?",
+   "choices": [
+    "irreparable",
+    "resist",
+    "remain",
+    "embolden"
+   ],
+   "answer": 0,
+   "explanation": "corrigible — irreparable",
+   "source": "GRE Power Vocab · Final Exam Drill #21, Q4",
+   "topic": "Final Exam Drill #21",
+   "topic_n": 21
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"approbation\"?",
+   "choices": [
+    "deceive",
+    "fragment",
+    "detraction",
+    "curse"
+   ],
+   "answer": 2,
+   "explanation": "approbation — detraction",
+   "source": "GRE Power Vocab · Final Exam Drill #21, Q5",
+   "topic": "Final Exam Drill #21",
+   "topic_n": 21
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"beatify\"?",
+   "choices": [
+    "moisten",
+    "detraction",
+    "curse",
+    "remain"
+   ],
+   "answer": 2,
+   "explanation": "beatify — curse",
+   "source": "GRE Power Vocab · Final Exam Drill #21, Q6",
+   "topic": "Final Exam Drill #21",
+   "topic_n": 21
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"desiccate\"?",
+   "choices": [
+    "irreparable",
+    "deceive",
+    "moisten",
+    "simple"
+   ],
+   "answer": 2,
+   "explanation": "desiccate — moisten",
+   "source": "GRE Power Vocab · Final Exam Drill #21, Q7",
+   "topic": "Final Exam Drill #21",
+   "topic_n": 21
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"convoluted\"?",
+   "choices": [
+    "remain",
+    "detraction",
+    "irreparable",
+    "simple"
+   ],
+   "answer": 3,
+   "explanation": "convoluted — simple",
+   "source": "GRE Power Vocab · Final Exam Drill #21, Q8",
+   "topic": "Final Exam Drill #21",
+   "topic_n": 21
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"disabuse\"?",
+   "choices": [
+    "remain",
+    "irreparable",
+    "deceive",
+    "fragment"
+   ],
+   "answer": 2,
+   "explanation": "disabuse — deceive",
+   "source": "GRE Power Vocab · Final Exam Drill #21, Q9",
+   "topic": "Final Exam Drill #21",
+   "topic_n": 21
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"daunt\"?",
+   "choices": [
+    "deceive",
+    "embolden",
+    "remain",
+    "moisten"
+   ],
+   "answer": 1,
+   "explanation": "daunt — embolden",
+   "source": "GRE Power Vocab · Final Exam Drill #21, Q10",
+   "topic": "Final Exam Drill #21",
+   "topic_n": 21
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"puerile\"?",
+   "choices": [
+    "digress",
+    "jejune",
+    "apposite",
+    "obstreperous"
+   ],
+   "answer": 1,
+   "explanation": "puerile — jejune",
+   "source": "GRE Power Vocab · Final Exam Drill #22, Q1",
+   "topic": "Final Exam Drill #22",
+   "topic_n": 22
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"rail\"?",
+   "choices": [
+    "disinterested",
+    "fulminate",
+    "digress",
+    "foreshadow"
+   ],
+   "answer": 1,
+   "explanation": "rail — fulminate",
+   "source": "GRE Power Vocab · Final Exam Drill #22, Q2",
+   "topic": "Final Exam Drill #22",
+   "topic_n": 22
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"inchoate\"?",
+   "choices": [
+    "obstreperous",
+    "nebulous",
+    "jejune",
+    "digress"
+   ],
+   "answer": 1,
+   "explanation": "inchoate — nebulous",
+   "source": "GRE Power Vocab · Final Exam Drill #22, Q3",
+   "topic": "Final Exam Drill #22",
+   "topic_n": 22
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"stentorian\"?",
+   "choices": [
+    "sap",
+    "jejune",
+    "obstreperous",
+    "disinterested"
+   ],
+   "answer": 2,
+   "explanation": "stentorian — obstreperous",
+   "source": "GRE Power Vocab · Final Exam Drill #22, Q4",
+   "topic": "Final Exam Drill #22",
+   "topic_n": 22
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"germane\"?",
+   "choices": [
+    "apposite",
+    "disinterested",
+    "nebulous",
+    "prone"
+   ],
+   "answer": 0,
+   "explanation": "germane — apposite",
+   "source": "GRE Power Vocab · Final Exam Drill #22, Q5",
+   "topic": "Final Exam Drill #22",
+   "topic_n": 22
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"recumbent\"?",
+   "choices": [
+    "prone",
+    "disinterested",
+    "digress",
+    "sap"
+   ],
+   "answer": 0,
+   "explanation": "recumbent — prone",
+   "source": "GRE Power Vocab · Final Exam Drill #22, Q6",
+   "topic": "Final Exam Drill #22",
+   "topic_n": 22
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"maunder\"?",
+   "choices": [
+    "obstreperous",
+    "digress",
+    "fulminate",
+    "prone"
+   ],
+   "answer": 1,
+   "explanation": "maunder — digress",
+   "source": "GRE Power Vocab · Final Exam Drill #22, Q7",
+   "topic": "Final Exam Drill #22",
+   "topic_n": 22
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"indifferent\"?",
+   "choices": [
+    "fulminate",
+    "disinterested",
+    "prone",
+    "jejune"
+   ],
+   "answer": 1,
+   "explanation": "indifferent — disinterested",
+   "source": "GRE Power Vocab · Final Exam Drill #22, Q8",
+   "topic": "Final Exam Drill #22",
+   "topic_n": 22
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"adumbrate\"?",
+   "choices": [
+    "foreshadow",
+    "digress",
+    "obstreperous",
+    "prone"
+   ],
+   "answer": 0,
+   "explanation": "adumbrate — foreshadow",
+   "source": "GRE Power Vocab · Final Exam Drill #22, Q9",
+   "topic": "Final Exam Drill #22",
+   "topic_n": 22
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"enervate\"?",
+   "choices": [
+    "sap",
+    "obstreperous",
+    "prone",
+    "digress"
+   ],
+   "answer": 0,
+   "explanation": "enervate — sap",
+   "source": "GRE Power Vocab · Final Exam Drill #22, Q10",
+   "topic": "Final Exam Drill #22",
+   "topic_n": 22
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"ineluctable\"?",
+   "choices": [
+    "uncertain",
+    "zenith",
+    "criticism",
+    "cowardly"
+   ],
+   "answer": 0,
+   "explanation": "ineluctable — uncertain",
+   "source": "GRE Power Vocab · Final Exam Drill #23, Q1",
+   "topic": "Final Exam Drill #23",
+   "topic_n": 23
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"nadir\"?",
+   "choices": [
+    "goodness",
+    "zenith",
+    "substantial",
+    "active"
+   ],
+   "answer": 1,
+   "explanation": "nadir — zenith",
+   "source": "GRE Power Vocab · Final Exam Drill #23, Q2",
+   "topic": "Final Exam Drill #23",
+   "topic_n": 23
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"inert\"?",
+   "choices": [
+    "cowardly",
+    "active",
+    "criticism",
+    "compliment"
+   ],
+   "answer": 1,
+   "explanation": "inert — active",
+   "source": "GRE Power Vocab · Final Exam Drill #23, Q3",
+   "topic": "Final Exam Drill #23",
+   "topic_n": 23
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"mettlesome\"?",
+   "choices": [
+    "cowardly",
+    "criticism",
+    "respectful",
+    "active"
+   ],
+   "answer": 0,
+   "explanation": "mettlesome — cowardly",
+   "source": "GRE Power Vocab · Final Exam Drill #23, Q4",
+   "topic": "Final Exam Drill #23",
+   "topic_n": 23
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"enormity\"?",
+   "choices": [
+    "substantial",
+    "criticism",
+    "goodness",
+    "zenith"
+   ],
+   "answer": 2,
+   "explanation": "enormity — goodness",
+   "source": "GRE Power Vocab · Final Exam Drill #23, Q5",
+   "topic": "Final Exam Drill #23",
+   "topic_n": 23
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"eccentric\"?",
+   "choices": [
+    "uncertain",
+    "conventional",
+    "active",
+    "zenith"
+   ],
+   "answer": 1,
+   "explanation": "eccentric — conventional",
+   "source": "GRE Power Vocab · Final Exam Drill #23, Q6",
+   "topic": "Final Exam Drill #23",
+   "topic_n": 23
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"arrant\"?",
+   "choices": [
+    "respectful",
+    "cowardly",
+    "compliment",
+    "substantial"
+   ],
+   "answer": 0,
+   "explanation": "arrant — respectful",
+   "source": "GRE Power Vocab · Final Exam Drill #23, Q7",
+   "topic": "Final Exam Drill #23",
+   "topic_n": 23
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"adulation\"?",
+   "choices": [
+    "zenith",
+    "criticism",
+    "uncertain",
+    "cowardly"
+   ],
+   "answer": 1,
+   "explanation": "adulation — criticism",
+   "source": "GRE Power Vocab · Final Exam Drill #23, Q8",
+   "topic": "Final Exam Drill #23",
+   "topic_n": 23
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"gossamer\"?",
+   "choices": [
+    "active",
+    "goodness",
+    "cowardly",
+    "substantial"
+   ],
+   "answer": 3,
+   "explanation": "gossamer — substantial",
+   "source": "GRE Power Vocab · Final Exam Drill #23, Q9",
+   "topic": "Final Exam Drill #23",
+   "topic_n": 23
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"aspersion\"?",
+   "choices": [
+    "compliment",
+    "active",
+    "zenith",
+    "respectful"
+   ],
+   "answer": 0,
+   "explanation": "aspersion — compliment",
+   "source": "GRE Power Vocab · Final Exam Drill #23, Q10",
+   "topic": "Final Exam Drill #23",
+   "topic_n": 23
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"color\"?",
+   "choices": [
+    "prevaricate",
+    "numb",
+    "imply",
+    "incipient"
+   ],
+   "answer": 0,
+   "explanation": "color — prevaricate",
+   "source": "GRE Power Vocab · Final Exam Drill #24, Q1",
+   "topic": "Final Exam Drill #24",
+   "topic_n": 24
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"meticulous\"?",
+   "choices": [
+    "disprove",
+    "thwart",
+    "nice",
+    "numb"
+   ],
+   "answer": 2,
+   "explanation": "meticulous — nice",
+   "source": "GRE Power Vocab · Final Exam Drill #24, Q2",
+   "topic": "Final Exam Drill #24",
+   "topic_n": 24
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"acumen\"?",
+   "choices": [
+    "disprove",
+    "discernment",
+    "prevaricate",
+    "cacophony"
+   ],
+   "answer": 1,
+   "explanation": "acumen — discernment",
+   "source": "GRE Power Vocab · Final Exam Drill #24, Q3",
+   "topic": "Final Exam Drill #24",
+   "topic_n": 24
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"discomfit\"?",
+   "choices": [
+    "prevaricate",
+    "discernment",
+    "thwart",
+    "cacophony"
+   ],
+   "answer": 2,
+   "explanation": "discomfit — thwart",
+   "source": "GRE Power Vocab · Final Exam Drill #24, Q4",
+   "topic": "Final Exam Drill #24",
+   "topic_n": 24
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"din\"?",
+   "choices": [
+    "disprove",
+    "thwart",
+    "cacophony",
+    "prevaricate"
+   ],
+   "answer": 2,
+   "explanation": "din — cacophony",
+   "source": "GRE Power Vocab · Final Exam Drill #24, Q5",
+   "topic": "Final Exam Drill #24",
+   "topic_n": 24
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"nascent\"?",
+   "choices": [
+    "incipient",
+    "prevaricate",
+    "thwart",
+    "entertain"
+   ],
+   "answer": 0,
+   "explanation": "nascent — incipient",
+   "source": "GRE Power Vocab · Final Exam Drill #24, Q6",
+   "topic": "Final Exam Drill #24",
+   "topic_n": 24
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"regale\"?",
+   "choices": [
+    "disprove",
+    "entertain",
+    "imply",
+    "numb"
+   ],
+   "answer": 1,
+   "explanation": "regale — entertain",
+   "source": "GRE Power Vocab · Final Exam Drill #24, Q7",
+   "topic": "Final Exam Drill #24",
+   "topic_n": 24
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"refute\"?",
+   "choices": [
+    "incipient",
+    "entertain",
+    "discernment",
+    "disprove"
+   ],
+   "answer": 3,
+   "explanation": "refute — disprove",
+   "source": "GRE Power Vocab · Final Exam Drill #24, Q8",
+   "topic": "Final Exam Drill #24",
+   "topic_n": 24
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"insensible\"?",
+   "choices": [
+    "imply",
+    "nice",
+    "numb",
+    "discernment"
+   ],
+   "answer": 2,
+   "explanation": "insensible — numb",
+   "source": "GRE Power Vocab · Final Exam Drill #24, Q9",
+   "topic": "Final Exam Drill #24",
+   "topic_n": 24
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"intimate\"?",
+   "choices": [
+    "nice",
+    "discernment",
+    "cacophony",
+    "imply"
+   ],
+   "answer": 3,
+   "explanation": "intimate — imply",
+   "source": "GRE Power Vocab · Final Exam Drill #24, Q10",
+   "topic": "Final Exam Drill #24",
+   "topic_n": 24
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"surfeit\"?",
+   "choices": [
+    "excess",
+    "mendicant",
+    "ascribe",
+    "propitiate"
+   ],
+   "answer": 0,
+   "explanation": "surfeit — excess",
+   "source": "GRE Power Vocab · Final Exam Drill #35, Q1",
+   "topic": "Final Exam Drill #35",
+   "topic_n": 35
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"remonstrate\"?",
+   "choices": [
+    "excess",
+    "object",
+    "mendicant",
+    "avoid"
+   ],
+   "answer": 1,
+   "explanation": "remonstrate — object",
+   "source": "GRE Power Vocab · Final Exam Drill #35, Q2",
+   "topic": "Final Exam Drill #35",
+   "topic_n": 35
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"welter\"?",
+   "choices": [
+    "avoid",
+    "ascribe",
+    "excess",
+    "turmoil"
+   ],
+   "answer": 3,
+   "explanation": "welter — turmoil",
+   "source": "GRE Power Vocab · Final Exam Drill #35, Q3",
+   "topic": "Final Exam Drill #35",
+   "topic_n": 35
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"vitiate\"?",
+   "choices": [
+    "propitiate",
+    "mendicant",
+    "debase",
+    "tyro"
+   ],
+   "answer": 2,
+   "explanation": "vitiate — debase",
+   "source": "GRE Power Vocab · Final Exam Drill #35, Q4",
+   "topic": "Final Exam Drill #35",
+   "topic_n": 35
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"supplicant\"?",
+   "choices": [
+    "ascribe",
+    "excess",
+    "debase",
+    "mendicant"
+   ],
+   "answer": 3,
+   "explanation": "supplicant — mendicant",
+   "source": "GRE Power Vocab · Final Exam Drill #35, Q5",
+   "topic": "Final Exam Drill #35",
+   "topic_n": 35
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"gambol\"?",
+   "choices": [
+    "propitiate",
+    "avoid",
+    "frolic",
+    "tyro"
+   ],
+   "answer": 2,
+   "explanation": "gambol — frolic",
+   "source": "GRE Power Vocab · Final Exam Drill #35, Q6",
+   "topic": "Final Exam Drill #35",
+   "topic_n": 35
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"eschew\"?",
+   "choices": [
+    "debase",
+    "mendicant",
+    "avoid",
+    "frolic"
+   ],
+   "answer": 2,
+   "explanation": "eschew — avoid",
+   "source": "GRE Power Vocab · Final Exam Drill #35, Q7",
+   "topic": "Final Exam Drill #35",
+   "topic_n": 35
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"impute\"?",
+   "choices": [
+    "avoid",
+    "ascribe",
+    "frolic",
+    "turmoil"
+   ],
+   "answer": 1,
+   "explanation": "impute — ascribe",
+   "source": "GRE Power Vocab · Final Exam Drill #35, Q8",
+   "topic": "Final Exam Drill #35",
+   "topic_n": 35
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"neophyte\"?",
+   "choices": [
+    "mendicant",
+    "excess",
+    "debase",
+    "tyro"
+   ],
+   "answer": 3,
+   "explanation": "neophyte — tyro",
+   "source": "GRE Power Vocab · Final Exam Drill #35, Q9",
+   "topic": "Final Exam Drill #35",
+   "topic_n": 35
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"placate\"?",
+   "choices": [
+    "mendicant",
+    "propitiate",
+    "ascribe",
+    "avoid"
+   ],
+   "answer": 1,
+   "explanation": "placate — propitiate",
+   "source": "GRE Power Vocab · Final Exam Drill #35, Q10",
+   "topic": "Final Exam Drill #35",
+   "topic_n": 35
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"ignominious\"?",
+   "choices": [
+    "agree",
+    "honorable",
+    "unfortunate",
+    "virtue"
+   ],
+   "answer": 1,
+   "explanation": "ignominious — honorable",
+   "source": "GRE Power Vocab · Final Exam Drill #36, Q1",
+   "topic": "Final Exam Drill #36",
+   "topic_n": 36
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"gainsay\"?",
+   "choices": [
+    "unfortunate",
+    "honorable",
+    "support",
+    "sap"
+   ],
+   "answer": 2,
+   "explanation": "gainsay — support",
+   "source": "GRE Power Vocab · Final Exam Drill #36, Q2",
+   "topic": "Final Exam Drill #36",
+   "topic_n": 36
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"imbroglio\"?",
+   "choices": [
+    "support",
+    "unfortunate",
+    "serenity",
+    "good-humored"
+   ],
+   "answer": 2,
+   "explanation": "imbroglio — serenity",
+   "source": "GRE Power Vocab · Final Exam Drill #36, Q3",
+   "topic": "Final Exam Drill #36",
+   "topic_n": 36
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"halcyon\"?",
+   "choices": [
+    "support",
+    "submissive",
+    "turbulent",
+    "sap"
+   ],
+   "answer": 2,
+   "explanation": "halcyon — turbulent",
+   "source": "GRE Power Vocab · Final Exam Drill #36, Q4",
+   "topic": "Final Exam Drill #36",
+   "topic_n": 36
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"imperious\"?",
+   "choices": [
+    "support",
+    "submissive",
+    "unfortunate",
+    "virtue"
+   ],
+   "answer": 1,
+   "explanation": "imperious — submissive",
+   "source": "GRE Power Vocab · Final Exam Drill #36, Q5",
+   "topic": "Final Exam Drill #36",
+   "topic_n": 36
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"felicitous\"?",
+   "choices": [
+    "agree",
+    "virtue",
+    "turbulent",
+    "unfortunate"
+   ],
+   "answer": 3,
+   "explanation": "felicitous — unfortunate",
+   "source": "GRE Power Vocab · Final Exam Drill #36, Q6",
+   "topic": "Final Exam Drill #36",
+   "topic_n": 36
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"impugn\"?",
+   "choices": [
+    "virtue",
+    "agree",
+    "support",
+    "turbulent"
+   ],
+   "answer": 1,
+   "explanation": "impugn — agree",
+   "source": "GRE Power Vocab · Final Exam Drill #36, Q7",
+   "topic": "Final Exam Drill #36",
+   "topic_n": 36
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"iniquity\"?",
+   "choices": [
+    "virtue",
+    "turbulent",
+    "sap",
+    "serenity"
+   ],
+   "answer": 0,
+   "explanation": "iniquity — virtue",
+   "source": "GRE Power Vocab · Final Exam Drill #36, Q8",
+   "topic": "Final Exam Drill #36",
+   "topic_n": 36
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"fractious\"?",
+   "choices": [
+    "good-humored",
+    "turbulent",
+    "sap",
+    "agree"
+   ],
+   "answer": 0,
+   "explanation": "fractious — good-humored",
+   "source": "GRE Power Vocab · Final Exam Drill #36, Q9",
+   "topic": "Final Exam Drill #36",
+   "topic_n": 36
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"innervate\"?",
+   "choices": [
+    "virtue",
+    "serenity",
+    "unfortunate",
+    "sap"
+   ],
+   "answer": 3,
+   "explanation": "innervate — sap",
+   "source": "GRE Power Vocab · Final Exam Drill #36, Q10",
+   "topic": "Final Exam Drill #36",
+   "topic_n": 36
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"mendicant\"?",
+   "choices": [
+    "beggar",
+    "ordinary",
+    "waste",
+    "atone"
+   ],
+   "answer": 0,
+   "explanation": "mendicant — beggar",
+   "source": "GRE Power Vocab · Final Exam Drill #37, Q1",
+   "topic": "Final Exam Drill #37",
+   "topic_n": 37
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"florid\"?",
+   "choices": [
+    "comprehensible",
+    "self-righteousness",
+    "ruddy",
+    "link"
+   ],
+   "answer": 2,
+   "explanation": "florid — ruddy",
+   "source": "GRE Power Vocab · Final Exam Drill #37, Q2",
+   "topic": "Final Exam Drill #37",
+   "topic_n": 37
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"nexus\"?",
+   "choices": [
+    "ordinary",
+    "atone",
+    "waste",
+    "link"
+   ],
+   "answer": 3,
+   "explanation": "nexus — link",
+   "source": "GRE Power Vocab · Final Exam Drill #37, Q3",
+   "topic": "Final Exam Drill #37",
+   "topic_n": 37
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"mundane\"?",
+   "choices": [
+    "link",
+    "atone",
+    "waste",
+    "ordinary"
+   ],
+   "answer": 3,
+   "explanation": "mundane — ordinary",
+   "source": "GRE Power Vocab · Final Exam Drill #37, Q4",
+   "topic": "Final Exam Drill #37",
+   "topic_n": 37
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"lucid\"?",
+   "choices": [
+    "waste",
+    "gather",
+    "comprehensible",
+    "ruddy"
+   ],
+   "answer": 2,
+   "explanation": "lucid — comprehensible",
+   "source": "GRE Power Vocab · Final Exam Drill #37, Q5",
+   "topic": "Final Exam Drill #37",
+   "topic_n": 37
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"squander\"?",
+   "choices": [
+    "ruddy",
+    "atone",
+    "beggar",
+    "waste"
+   ],
+   "answer": 3,
+   "explanation": "squander — waste",
+   "source": "GRE Power Vocab · Final Exam Drill #37, Q6",
+   "topic": "Final Exam Drill #37",
+   "topic_n": 37
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"sanctimony\"?",
+   "choices": [
+    "beggar",
+    "comprehensible",
+    "waste",
+    "self-righteousness"
+   ],
+   "answer": 3,
+   "explanation": "sanctimony — self-righteousness",
+   "source": "GRE Power Vocab · Final Exam Drill #37, Q7",
+   "topic": "Final Exam Drill #37",
+   "topic_n": 37
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"garner\"?",
+   "choices": [
+    "gather",
+    "self-righteousness",
+    "comprehensible",
+    "link"
+   ],
+   "answer": 0,
+   "explanation": "garner — gather",
+   "source": "GRE Power Vocab · Final Exam Drill #37, Q8",
+   "topic": "Final Exam Drill #37",
+   "topic_n": 37
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"expiate\"?",
+   "choices": [
+    "ordinary",
+    "waste",
+    "link",
+    "atone"
+   ],
+   "answer": 3,
+   "explanation": "expiate — atone",
+   "source": "GRE Power Vocab · Final Exam Drill #37, Q9",
+   "topic": "Final Exam Drill #37",
+   "topic_n": 37
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"perfidy\"?",
+   "choices": [
+    "unattractive",
+    "fidelity",
+    "exacerbate",
+    "clarify"
+   ],
+   "answer": 1,
+   "explanation": "perfidy — fidelity",
+   "source": "GRE Power Vocab · Final Exam Drill #38, Q1",
+   "topic": "Final Exam Drill #38",
+   "topic_n": 38
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"lassitude\"?",
+   "choices": [
+    "vigor",
+    "clarify",
+    "exacerbate",
+    "unattractive"
+   ],
+   "answer": 0,
+   "explanation": "lassitude — vigor",
+   "source": "GRE Power Vocab · Final Exam Drill #38, Q2",
+   "topic": "Final Exam Drill #38",
+   "topic_n": 38
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"obfuscate\"?",
+   "choices": [
+    "patient",
+    "unattractive",
+    "clarify",
+    "vigor"
+   ],
+   "answer": 2,
+   "explanation": "obfuscate — clarify",
+   "source": "GRE Power Vocab · Final Exam Drill #38, Q3",
+   "topic": "Final Exam Drill #38",
+   "topic_n": 38
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"noxious\"?",
+   "choices": [
+    "thorough",
+    "clarify",
+    "exacerbate",
+    "benign"
+   ],
+   "answer": 3,
+   "explanation": "noxious — benign",
+   "source": "GRE Power Vocab · Final Exam Drill #38, Q4",
+   "topic": "Final Exam Drill #38",
+   "topic_n": 38
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"palliate\"?",
+   "choices": [
+    "patient",
+    "exacerbate",
+    "fidelity",
+    "wealth"
+   ],
+   "answer": 1,
+   "explanation": "palliate — exacerbate",
+   "source": "GRE Power Vocab · Final Exam Drill #38, Q5",
+   "topic": "Final Exam Drill #38",
+   "topic_n": 38
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"personable\"?",
+   "choices": [
+    "benign",
+    "patient",
+    "unattractive",
+    "thorough"
+   ],
+   "answer": 2,
+   "explanation": "personable — unattractive",
+   "source": "GRE Power Vocab · Final Exam Drill #38, Q6",
+   "topic": "Final Exam Drill #38",
+   "topic_n": 38
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"limpid\"?",
+   "choices": [
+    "exacerbate",
+    "opaque",
+    "unattractive",
+    "wealth"
+   ],
+   "answer": 1,
+   "explanation": "limpid — opaque",
+   "source": "GRE Power Vocab · Final Exam Drill #38, Q7",
+   "topic": "Final Exam Drill #38",
+   "topic_n": 38
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"perfunctory\"?",
+   "choices": [
+    "thorough",
+    "clarify",
+    "opaque",
+    "vigor"
+   ],
+   "answer": 0,
+   "explanation": "perfunctory — thorough",
+   "source": "GRE Power Vocab · Final Exam Drill #38, Q8",
+   "topic": "Final Exam Drill #38",
+   "topic_n": 38
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"penury\"?",
+   "choices": [
+    "unattractive",
+    "wealth",
+    "patient",
+    "thorough"
+   ],
+   "answer": 1,
+   "explanation": "penury — wealth",
+   "source": "GRE Power Vocab · Final Exam Drill #38, Q9",
+   "topic": "Final Exam Drill #38",
+   "topic_n": 38
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"petulant\"?",
+   "choices": [
+    "benign",
+    "clarify",
+    "patient",
+    "unattractive"
+   ],
+   "answer": 2,
+   "explanation": "petulant — patient",
+   "source": "GRE Power Vocab · Final Exam Drill #38, Q10",
+   "topic": "Final Exam Drill #38",
+   "topic_n": 38
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"gregarious\"?",
+   "choices": [
+    "impulsive",
+    "affable",
+    "vilify",
+    "contradictory"
+   ],
+   "answer": 1,
+   "explanation": "gregarious — affable",
+   "source": "GRE Power Vocab · Final Exam Drill #39, Q1",
+   "topic": "Final Exam Drill #39",
+   "topic_n": 39
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"squalid\"?",
+   "choices": [
+    "obscene",
+    "consecrate",
+    "sordid",
+    "revoke"
+   ],
+   "answer": 2,
+   "explanation": "squalid — sordid",
+   "source": "GRE Power Vocab · Final Exam Drill #39, Q2",
+   "topic": "Final Exam Drill #39",
+   "topic_n": 39
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"opprobrium\"?",
+   "choices": [
+    "consecrate",
+    "obscene",
+    "scorn",
+    "revoke"
+   ],
+   "answer": 2,
+   "explanation": "opprobrium — scorn",
+   "source": "GRE Power Vocab · Final Exam Drill #39, Q3",
+   "topic": "Final Exam Drill #39",
+   "topic_n": 39
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"antithetical\"?",
+   "choices": [
+    "category",
+    "obscene",
+    "scorn",
+    "contradictory"
+   ],
+   "answer": 3,
+   "explanation": "antithetical — contradictory",
+   "source": "GRE Power Vocab · Final Exam Drill #39, Q4",
+   "topic": "Final Exam Drill #39",
+   "topic_n": 39
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"salacious\"?",
+   "choices": [
+    "contradictory",
+    "impulsive",
+    "obscene",
+    "consecrate"
+   ],
+   "answer": 2,
+   "explanation": "salacious — obscene",
+   "source": "GRE Power Vocab · Final Exam Drill #39, Q5",
+   "topic": "Final Exam Drill #39",
+   "topic_n": 39
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"hallow\"?",
+   "choices": [
+    "sordid",
+    "consecrate",
+    "vilify",
+    "revoke"
+   ],
+   "answer": 1,
+   "explanation": "hallow — consecrate",
+   "source": "GRE Power Vocab · Final Exam Drill #39, Q6",
+   "topic": "Final Exam Drill #39",
+   "topic_n": 39
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"rubric\"?",
+   "choices": [
+    "obscene",
+    "impulsive",
+    "category",
+    "contradictory"
+   ],
+   "answer": 2,
+   "explanation": "rubric — category",
+   "source": "GRE Power Vocab · Final Exam Drill #39, Q7",
+   "topic": "Final Exam Drill #39",
+   "topic_n": 39
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"fulminate\"?",
+   "choices": [
+    "affable",
+    "vilify",
+    "category",
+    "revoke"
+   ],
+   "answer": 1,
+   "explanation": "fulminate — vilify",
+   "source": "GRE Power Vocab · Final Exam Drill #39, Q8",
+   "topic": "Final Exam Drill #39",
+   "topic_n": 39
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"rescind\"?",
+   "choices": [
+    "scorn",
+    "affable",
+    "category",
+    "revoke"
+   ],
+   "answer": 3,
+   "explanation": "rescind — revoke",
+   "source": "GRE Power Vocab · Final Exam Drill #39, Q9",
+   "topic": "Final Exam Drill #39",
+   "topic_n": 39
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"impetuous\"?",
+   "choices": [
+    "contradictory",
+    "revoke",
+    "scorn",
+    "impulsive"
+   ],
+   "answer": 3,
+   "explanation": "impetuous — impulsive",
+   "source": "GRE Power Vocab · Final Exam Drill #39, Q10",
+   "topic": "Final Exam Drill #39",
+   "topic_n": 39
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"discordant\"?",
+   "choices": [
+    "entrance",
+    "dulcet",
+    "embrace",
+    "enduring"
+   ],
+   "answer": 1,
+   "explanation": "discordant — dulcet",
+   "source": "GRE Power Vocab · Final Exam Drill #40, Q1",
+   "topic": "Final Exam Drill #40",
+   "topic_n": 40
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"chary\"?",
+   "choices": [
+    "easy",
+    "entrance",
+    "eager",
+    "enduring"
+   ],
+   "answer": 2,
+   "explanation": "chary — eager",
+   "source": "GRE Power Vocab · Final Exam Drill #40, Q2",
+   "topic": "Final Exam Drill #40",
+   "topic_n": 40
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"extant\"?",
+   "choices": [
+    "easy",
+    "disproportionate",
+    "destroyed",
+    "eager"
+   ],
+   "answer": 2,
+   "explanation": "extant — destroyed",
+   "source": "GRE Power Vocab · Final Exam Drill #40, Q3",
+   "topic": "Final Exam Drill #40",
+   "topic_n": 40
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"egress\"?",
+   "choices": [
+    "disproportionate",
+    "entrance",
+    "eager",
+    "dulcet"
+   ],
+   "answer": 1,
+   "explanation": "egress — entrance",
+   "source": "GRE Power Vocab · Final Exam Drill #40, Q4",
+   "topic": "Final Exam Drill #40",
+   "topic_n": 40
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"ephemeral\"?",
+   "choices": [
+    "entrance",
+    "enduring",
+    "easy",
+    "embrace"
+   ],
+   "answer": 1,
+   "explanation": "ephemeral — enduring",
+   "source": "GRE Power Vocab · Final Exam Drill #40, Q5",
+   "topic": "Final Exam Drill #40",
+   "topic_n": 40
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"connoisseur\"?",
+   "choices": [
+    "destroyed",
+    "dilettante",
+    "embrace",
+    "disproportionate"
+   ],
+   "answer": 1,
+   "explanation": "connoisseur — dilettante",
+   "source": "GRE Power Vocab · Final Exam Drill #40, Q6",
+   "topic": "Final Exam Drill #40",
+   "topic_n": 40
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"commensurate\"?",
+   "choices": [
+    "disproportionate",
+    "destroyed",
+    "enduring",
+    "dilettante"
+   ],
+   "answer": 0,
+   "explanation": "commensurate — disproportionate",
+   "source": "GRE Power Vocab · Final Exam Drill #40, Q7",
+   "topic": "Final Exam Drill #40",
+   "topic_n": 40
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"arduous\"?",
+   "choices": [
+    "easy",
+    "encomium",
+    "eager",
+    "dulcet"
+   ],
+   "answer": 0,
+   "explanation": "arduous — easy",
+   "source": "GRE Power Vocab · Final Exam Drill #40, Q8",
+   "topic": "Final Exam Drill #40",
+   "topic_n": 40
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"abjure\"?",
+   "choices": [
+    "easy",
+    "embrace",
+    "dulcet",
+    "eager"
+   ],
+   "answer": 1,
+   "explanation": "abjure — embrace",
+   "source": "GRE Power Vocab · Final Exam Drill #40, Q9",
+   "topic": "Final Exam Drill #40",
+   "topic_n": 40
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"diatribe\"?",
+   "choices": [
+    "easy",
+    "encomium",
+    "dulcet",
+    "enduring"
+   ],
+   "answer": 1,
+   "explanation": "diatribe — encomium",
+   "source": "GRE Power Vocab · Final Exam Drill #40, Q10",
+   "topic": "Final Exam Drill #40",
+   "topic_n": 40
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"prescience\"?",
+   "choices": [
+    "secure",
+    "hindsight",
+    "excitable",
+    "harmonious"
+   ],
+   "answer": 1,
+   "explanation": "prescience — hindsight",
+   "source": "GRE Power Vocab · Final Exam Drill #41, Q1",
+   "topic": "Final Exam Drill #41",
+   "topic_n": 41
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"plummet\"?",
+   "choices": [
+    "corrupted",
+    "idealistic",
+    "ascent",
+    "hindsight"
+   ],
+   "answer": 2,
+   "explanation": "plummet — ascent",
+   "source": "GRE Power Vocab · Final Exam Drill #41, Q2",
+   "topic": "Final Exam Drill #41",
+   "topic_n": 41
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"precarious\"?",
+   "choices": [
+    "hindsight",
+    "ascent",
+    "harmonious",
+    "secure"
+   ],
+   "answer": 3,
+   "explanation": "precarious — secure",
+   "source": "GRE Power Vocab · Final Exam Drill #41, Q3",
+   "topic": "Final Exam Drill #41",
+   "topic_n": 41
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"phlegmatic\"?",
+   "choices": [
+    "harmonious",
+    "pragmatic",
+    "excitable",
+    "secure"
+   ],
+   "answer": 2,
+   "explanation": "phlegmatic — excitable",
+   "source": "GRE Power Vocab · Final Exam Drill #41, Q4",
+   "topic": "Final Exam Drill #41",
+   "topic_n": 41
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"querulous\"?",
+   "choices": [
+    "ascent",
+    "pragmatic",
+    "excitable",
+    "cheerful"
+   ],
+   "answer": 3,
+   "explanation": "querulous — cheerful",
+   "source": "GRE Power Vocab · Final Exam Drill #41, Q5",
+   "topic": "Final Exam Drill #41",
+   "topic_n": 41
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"pristine\"?",
+   "choices": [
+    "excitable",
+    "cheerful",
+    "corrupted",
+    "secure"
+   ],
+   "answer": 2,
+   "explanation": "pristine — corrupted",
+   "source": "GRE Power Vocab · Final Exam Drill #41, Q6",
+   "topic": "Final Exam Drill #41",
+   "topic_n": 41
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"quixotic\"?",
+   "choices": [
+    "pragmatic",
+    "cheerful",
+    "ascent",
+    "harmonious"
+   ],
+   "answer": 0,
+   "explanation": "quixotic — pragmatic",
+   "source": "GRE Power Vocab · Final Exam Drill #41, Q7",
+   "topic": "Final Exam Drill #41",
+   "topic_n": 41
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"pragmatic\"?",
+   "choices": [
+    "excitable",
+    "pragmatic",
+    "ascent",
+    "idealistic"
+   ],
+   "answer": 3,
+   "explanation": "pragmatic — idealistic",
+   "source": "GRE Power Vocab · Final Exam Drill #41, Q8",
+   "topic": "Final Exam Drill #41",
+   "topic_n": 41
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"profuse\"?",
+   "choices": [
+    "meager",
+    "cheerful",
+    "corrupted",
+    "idealistic"
+   ],
+   "answer": 0,
+   "explanation": "profuse — meager",
+   "source": "GRE Power Vocab · Final Exam Drill #41, Q9",
+   "topic": "Final Exam Drill #41",
+   "topic_n": 41
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"rancorous\"?",
+   "choices": [
+    "meager",
+    "excitable",
+    "hindsight",
+    "harmonious"
+   ],
+   "answer": 3,
+   "explanation": "rancorous — harmonious",
+   "source": "GRE Power Vocab · Final Exam Drill #41, Q10",
+   "topic": "Final Exam Drill #41",
+   "topic_n": 41
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"polemical\"?",
+   "choices": [
+    "generosity",
+    "hidden",
+    "baffled",
+    "controversial"
+   ],
+   "answer": 3,
+   "explanation": "polemical — controversial",
+   "source": "GRE Power Vocab · Final Exam Drill #42, Q1",
+   "topic": "Final Exam Drill #42",
+   "topic_n": 42
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"exemplar\"?",
+   "choices": [
+    "paradigm",
+    "solidified",
+    "prohibit",
+    "generosity"
+   ],
+   "answer": 0,
+   "explanation": "exemplar — paradigm",
+   "source": "GRE Power Vocab · Final Exam Drill #42, Q2",
+   "topic": "Final Exam Drill #42",
+   "topic_n": 42
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"torrid\"?",
+   "choices": [
+    "solidified",
+    "controversial",
+    "prohibit",
+    "ardent"
+   ],
+   "answer": 3,
+   "explanation": "torrid — ardent",
+   "source": "GRE Power Vocab · Final Exam Drill #42, Q3",
+   "topic": "Final Exam Drill #42",
+   "topic_n": 42
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"interdict\"?",
+   "choices": [
+    "prohibit",
+    "generosity",
+    "solidified",
+    "controversial"
+   ],
+   "answer": 0,
+   "explanation": "interdict — prohibit",
+   "source": "GRE Power Vocab · Final Exam Drill #42, Q4",
+   "topic": "Final Exam Drill #42",
+   "topic_n": 42
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"magnanimity\"?",
+   "choices": [
+    "arduous",
+    "generosity",
+    "baffled",
+    "solidified"
+   ],
+   "answer": 1,
+   "explanation": "magnanimity — generosity",
+   "source": "GRE Power Vocab · Final Exam Drill #42, Q5",
+   "topic": "Final Exam Drill #42",
+   "topic_n": 42
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"nonplused\"?",
+   "choices": [
+    "controversial",
+    "baffled",
+    "generosity",
+    "ardent"
+   ],
+   "answer": 1,
+   "explanation": "nonplused — baffled",
+   "source": "GRE Power Vocab · Final Exam Drill #42, Q6",
+   "topic": "Final Exam Drill #42",
+   "topic_n": 42
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"onerous\"?",
+   "choices": [
+    "generosity",
+    "hidden",
+    "arduous",
+    "prohibit"
+   ],
+   "answer": 2,
+   "explanation": "onerous — arduous",
+   "source": "GRE Power Vocab · Final Exam Drill #42, Q7",
+   "topic": "Final Exam Drill #42",
+   "topic_n": 42
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"precursor\"?",
+   "choices": [
+    "harbinger",
+    "ardent",
+    "paradigm",
+    "baffled"
+   ],
+   "answer": 0,
+   "explanation": "precursor — harbinger",
+   "source": "GRE Power Vocab · Final Exam Drill #42, Q8",
+   "topic": "Final Exam Drill #42",
+   "topic_n": 42
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"ossified\"?",
+   "choices": [
+    "solidified",
+    "ardent",
+    "generosity",
+    "baffled"
+   ],
+   "answer": 0,
+   "explanation": "ossified — solidified",
+   "source": "GRE Power Vocab · Final Exam Drill #42, Q9",
+   "topic": "Final Exam Drill #42",
+   "topic_n": 42
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"occult\"?",
+   "choices": [
+    "hidden",
+    "arduous",
+    "paradigm",
+    "harbinger"
+   ],
+   "answer": 0,
+   "explanation": "occult — hidden",
+   "source": "GRE Power Vocab · Final Exam Drill #42, Q10",
+   "topic": "Final Exam Drill #42",
+   "topic_n": 42
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"singular\"?",
+   "choices": [
+    "commonplace",
+    "amiable",
+    "undecided",
+    "laudable"
+   ],
+   "answer": 0,
+   "explanation": "singular — commonplace",
+   "source": "GRE Power Vocab · Final Exam Drill #43, Q1",
+   "topic": "Final Exam Drill #43",
+   "topic_n": 43
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"saturnine\"?",
+   "choices": [
+    "embrace",
+    "commonplace",
+    "amiable",
+    "undecided"
+   ],
+   "answer": 2,
+   "explanation": "saturnine — amiable",
+   "source": "GRE Power Vocab · Final Exam Drill #43, Q2",
+   "topic": "Final Exam Drill #43",
+   "topic_n": 43
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"salient\"?",
+   "choices": [
+    "lush",
+    "embrace",
+    "irrelevant",
+    "unwholesome"
+   ],
+   "answer": 2,
+   "explanation": "salient — irrelevant",
+   "source": "GRE Power Vocab · Final Exam Drill #43, Q3",
+   "topic": "Final Exam Drill #43",
+   "topic_n": 43
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"repudiate\"?",
+   "choices": [
+    "amiable",
+    "embrace",
+    "lush",
+    "laudable"
+   ],
+   "answer": 1,
+   "explanation": "repudiate — embrace",
+   "source": "GRE Power Vocab · Final Exam Drill #43, Q4",
+   "topic": "Final Exam Drill #43",
+   "topic_n": 43
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"salutary\"?",
+   "choices": [
+    "laudable",
+    "amiable",
+    "unwholesome",
+    "lush"
+   ],
+   "answer": 2,
+   "explanation": "salutary — unwholesome",
+   "source": "GRE Power Vocab · Final Exam Drill #43, Q5",
+   "topic": "Final Exam Drill #43",
+   "topic_n": 43
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"scurvy\"?",
+   "choices": [
+    "laudable",
+    "unwholesome",
+    "embrace",
+    "commonplace"
+   ],
+   "answer": 0,
+   "explanation": "scurvy — laudable",
+   "source": "GRE Power Vocab · Final Exam Drill #43, Q6",
+   "topic": "Final Exam Drill #43",
+   "topic_n": 43
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"sere\"?",
+   "choices": [
+    "commonplace",
+    "irrelevant",
+    "lush",
+    "pessimistic"
+   ],
+   "answer": 2,
+   "explanation": "sere — lush",
+   "source": "GRE Power Vocab · Final Exam Drill #43, Q7",
+   "topic": "Final Exam Drill #43",
+   "topic_n": 43
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"resolute\"?",
+   "choices": [
+    "amiable",
+    "laudable",
+    "undecided",
+    "embrace"
+   ],
+   "answer": 2,
+   "explanation": "resolute — undecided",
+   "source": "GRE Power Vocab · Final Exam Drill #43, Q8",
+   "topic": "Final Exam Drill #43",
+   "topic_n": 43
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"solder\"?",
+   "choices": [
+    "lush",
+    "commonplace",
+    "amiable",
+    "separate"
+   ],
+   "answer": 3,
+   "explanation": "solder — separate",
+   "source": "GRE Power Vocab · Final Exam Drill #43, Q9",
+   "topic": "Final Exam Drill #43",
+   "topic_n": 43
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"sanguine\"?",
+   "choices": [
+    "pessimistic",
+    "embrace",
+    "commonplace",
+    "separate"
+   ],
+   "answer": 0,
+   "explanation": "sanguine — pessimistic",
+   "source": "GRE Power Vocab · Final Exam Drill #43, Q10",
+   "topic": "Final Exam Drill #43",
+   "topic_n": 43
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"sporadic\"?",
+   "choices": [
+    "propensity",
+    "imperious",
+    "occasionally",
+    "apparent"
+   ],
+   "answer": 2,
+   "explanation": "sporadic — occasionally",
+   "source": "GRE Power Vocab · Final Exam Drill #44, Q1",
+   "topic": "Final Exam Drill #44",
+   "topic_n": 44
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"proclivity\"?",
+   "choices": [
+    "propensity",
+    "rot",
+    "imperious",
+    "cocky"
+   ],
+   "answer": 0,
+   "explanation": "proclivity — propensity",
+   "source": "GRE Power Vocab · Final Exam Drill #44, Q2",
+   "topic": "Final Exam Drill #44",
+   "topic_n": 44
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"tender\"?",
+   "choices": [
+    "imperious",
+    "cocky",
+    "offer",
+    "apparent"
+   ],
+   "answer": 2,
+   "explanation": "tender — offer",
+   "source": "GRE Power Vocab · Final Exam Drill #44, Q3",
+   "topic": "Final Exam Drill #44",
+   "topic_n": 44
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"putrefy\"?",
+   "choices": [
+    "cocky",
+    "apparent",
+    "rot",
+    "occasionally"
+   ],
+   "answer": 2,
+   "explanation": "putrefy — rot",
+   "source": "GRE Power Vocab · Final Exam Drill #44, Q4",
+   "topic": "Final Exam Drill #44",
+   "topic_n": 44
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"prosaic\"?",
+   "choices": [
+    "uprightness",
+    "hackneyed",
+    "occasionally",
+    "imperious"
+   ],
+   "answer": 1,
+   "explanation": "prosaic — hackneyed",
+   "source": "GRE Power Vocab · Final Exam Drill #44, Q5",
+   "topic": "Final Exam Drill #44",
+   "topic_n": 44
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"ostensible\"?",
+   "choices": [
+    "cocky",
+    "uprightness",
+    "rot",
+    "apparent"
+   ],
+   "answer": 3,
+   "explanation": "ostensible — apparent",
+   "source": "GRE Power Vocab · Final Exam Drill #44, Q6",
+   "topic": "Final Exam Drill #44",
+   "topic_n": 44
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"probity\"?",
+   "choices": [
+    "propensity",
+    "attentive",
+    "uprightness",
+    "rot"
+   ],
+   "answer": 2,
+   "explanation": "probity — uprightness",
+   "source": "GRE Power Vocab · Final Exam Drill #44, Q7",
+   "topic": "Final Exam Drill #44",
+   "topic_n": 44
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"solicitous\"?",
+   "choices": [
+    "imperious",
+    "attentive",
+    "apparent",
+    "propensity"
+   ],
+   "answer": 1,
+   "explanation": "solicitous — attentive",
+   "source": "GRE Power Vocab · Final Exam Drill #44, Q8",
+   "topic": "Final Exam Drill #44",
+   "topic_n": 44
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"supercilious\"?",
+   "choices": [
+    "imperious",
+    "attentive",
+    "cocky",
+    "uprightness"
+   ],
+   "answer": 2,
+   "explanation": "supercilious — cocky",
+   "source": "GRE Power Vocab · Final Exam Drill #44, Q9",
+   "topic": "Final Exam Drill #44",
+   "topic_n": 44
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"peremptory\"?",
+   "choices": [
+    "rot",
+    "propensity",
+    "offer",
+    "imperious"
+   ],
+   "answer": 3,
+   "explanation": "peremptory — imperious",
+   "source": "GRE Power Vocab · Final Exam Drill #44, Q10",
+   "topic": "Final Exam Drill #44",
+   "topic_n": 44
+  },
+  {
+   "question": "Which word means \"one who hates women\"?",
+   "choices": [
+    "misanthrope",
+    "maverick",
+    "misogynist",
+    "advocate"
+   ],
+   "answer": 2,
+   "explanation": "misogynist — one who hates women",
+   "source": "GRE Power Vocab · Final Exam Drill #45, Q1",
+   "topic": "Final Exam Drill #45",
+   "topic_n": 45
+  },
+  {
+   "question": "Which word means \"the appearance of truth\"?",
+   "choices": [
+    "corroboration",
+    "denouement",
+    "verisimilitude",
+    "desuetude"
+   ],
+   "answer": 2,
+   "explanation": "verisimilitude — the appearance of truth",
+   "source": "GRE Power Vocab · Final Exam Drill #45, Q2",
+   "topic": "Final Exam Drill #45",
+   "topic_n": 45
+  },
+  {
+   "question": "Which word means \"a pain-killing drug or medicine\"?",
+   "choices": [
+    "anodyne",
+    "epicure",
+    "dilation",
+    "prescription"
+   ],
+   "answer": 0,
+   "explanation": "anodyne — a pain-killing drug or medicine",
+   "source": "GRE Power Vocab · Final Exam Drill #45, Q3",
+   "topic": "Final Exam Drill #45",
+   "topic_n": 45
+  },
+  {
+   "question": "Which word means \"to dismiss or demote\"?",
+   "choices": [
+    "exhort",
+    "reconnoiter",
+    "relegate",
+    "marshal"
+   ],
+   "answer": 2,
+   "explanation": "relegate — to dismiss or demote",
+   "source": "GRE Power Vocab · Final Exam Drill #45, Q4",
+   "topic": "Final Exam Drill #45",
+   "topic_n": 45
+  },
+  {
+   "question": "Which word means \"having mixed feelings\"?",
+   "choices": [
+    "ambiguous",
+    "multifaceted",
+    "ambivalent",
+    "provident"
+   ],
+   "answer": 2,
+   "explanation": "ambivalent — having mixed feelings",
+   "source": "GRE Power Vocab · Final Exam Drill #45, Q5",
+   "topic": "Final Exam Drill #45",
+   "topic_n": 45
+  },
+  {
+   "question": "Which word means \"a mark to indicate an insertion\"?",
+   "choices": [
+    "shard",
+    "chary",
+    "abscission",
+    "deleterious"
+   ],
+   "answer": 1,
+   "explanation": "chary — a mark to indicate an insertion",
+   "source": "GRE Power Vocab · Final Exam Drill #45, Q6",
+   "topic": "Final Exam Drill #45",
+   "topic_n": 45
+  },
+  {
+   "question": "Which word means \"smile or gesture in a coy way\"?",
+   "choices": [
+    "simper",
+    "abstain",
+    "belie",
+    "repine"
+   ],
+   "answer": 0,
+   "explanation": "simper — smile or gesture in a coy way",
+   "source": "GRE Power Vocab · Final Exam Drill #45, Q7",
+   "topic": "Final Exam Drill #45",
+   "topic_n": 45
+  },
+  {
+   "question": "Which word means \"language designed to have a persuasive effect on its audience\"?",
+   "choices": [
+    "rhetoric",
+    "tirade",
+    "epithet",
+    "doggerel"
+   ],
+   "answer": 0,
+   "explanation": "rhetoric — language designed to have a persuasive effect on its audience",
+   "source": "GRE Power Vocab · Final Exam Drill #45, Q8",
+   "topic": "Final Exam Drill #45",
+   "topic_n": 45
+  },
+  {
+   "question": "Which word means \"atone\"?",
+   "choices": [
+    "damp",
+    "expiate",
+    "lumber",
+    "condemn"
+   ],
+   "answer": 1,
+   "explanation": "expiate — atone",
+   "source": "GRE Power Vocab · Final Exam Drill #45, Q9",
+   "topic": "Final Exam Drill #45",
+   "topic_n": 45
+  },
+  {
+   "question": "Which word means \"expert\"?",
+   "choices": [
+    "profligate",
+    "catalyst",
+    "apostate",
+    "pundit"
+   ],
+   "answer": 3,
+   "explanation": "pundit — expert",
+   "source": "GRE Power Vocab · Final Exam Drill #45, Q10",
+   "topic": "Final Exam Drill #45",
+   "topic_n": 45
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"spendthrift\"?",
+   "choices": [
+    "verbose",
+    "sunny",
+    "obvious",
+    "miser"
+   ],
+   "answer": 3,
+   "explanation": "spendthrift — miser",
+   "source": "GRE Power Vocab · Final Exam Drill #46, Q1",
+   "topic": "Final Exam Drill #46",
+   "topic_n": 46
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"stymie\"?",
+   "choices": [
+    "obvious",
+    "passionate",
+    "destitute",
+    "enable"
+   ],
+   "answer": 3,
+   "explanation": "stymie — enable",
+   "source": "GRE Power Vocab · Final Exam Drill #46, Q2",
+   "topic": "Final Exam Drill #46",
+   "topic_n": 46
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"stygian\"?",
+   "choices": [
+    "mature",
+    "sunny",
+    "arrogant",
+    "destitute"
+   ],
+   "answer": 1,
+   "explanation": "stygian — sunny",
+   "source": "GRE Power Vocab · Final Exam Drill #46, Q3",
+   "topic": "Final Exam Drill #46",
+   "topic_n": 46
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"solvent\"?",
+   "choices": [
+    "sunny",
+    "arrogant",
+    "destitute",
+    "verbose"
+   ],
+   "answer": 2,
+   "explanation": "solvent — destitute",
+   "source": "GRE Power Vocab · Final Exam Drill #46, Q4",
+   "topic": "Final Exam Drill #46",
+   "topic_n": 46
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"stoic\"?",
+   "choices": [
+    "passionate",
+    "obvious",
+    "mature",
+    "destitute"
+   ],
+   "answer": 0,
+   "explanation": "stoic — passionate",
+   "source": "GRE Power Vocab · Final Exam Drill #46, Q5",
+   "topic": "Final Exam Drill #46",
+   "topic_n": 46
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"sophomoric\"?",
+   "choices": [
+    "sunny",
+    "mature",
+    "arrogant",
+    "dense"
+   ],
+   "answer": 1,
+   "explanation": "sophomoric — mature",
+   "source": "GRE Power Vocab · Final Exam Drill #46, Q6",
+   "topic": "Final Exam Drill #46",
+   "topic_n": 46
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"overweening\"?",
+   "choices": [
+    "arrogant",
+    "destitute",
+    "sunny",
+    "miser"
+   ],
+   "answer": 0,
+   "explanation": "overweening — arrogant",
+   "source": "GRE Power Vocab · Final Exam Drill #46, Q7",
+   "topic": "Final Exam Drill #46",
+   "topic_n": 46
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"subtle\"?",
+   "choices": [
+    "mature",
+    "arrogant",
+    "obvious",
+    "dense"
+   ],
+   "answer": 2,
+   "explanation": "subtle — obvious",
+   "source": "GRE Power Vocab · Final Exam Drill #46, Q8",
+   "topic": "Final Exam Drill #46",
+   "topic_n": 46
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"sparse\"?",
+   "choices": [
+    "dense",
+    "miser",
+    "sunny",
+    "verbose"
+   ],
+   "answer": 0,
+   "explanation": "sparse — dense",
+   "source": "GRE Power Vocab · Final Exam Drill #46, Q9",
+   "topic": "Final Exam Drill #46",
+   "topic_n": 46
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"succinct\"?",
+   "choices": [
+    "dense",
+    "passionate",
+    "sunny",
+    "verbose"
+   ],
+   "answer": 3,
+   "explanation": "succinct — verbose",
+   "source": "GRE Power Vocab · Final Exam Drill #46, Q10",
+   "topic": "Final Exam Drill #46",
+   "topic_n": 46
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"quaff\"?",
+   "choices": [
+    "brag",
+    "drink",
+    "touching",
+    "tawdry"
+   ],
+   "answer": 1,
+   "explanation": "quaff — drink",
+   "source": "GRE Power Vocab · Final Exam Drill #47, Q1",
+   "topic": "Final Exam Drill #47",
+   "topic_n": 47
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"stupefy\"?",
+   "choices": [
+    "variegated",
+    "stun",
+    "drink",
+    "curving"
+   ],
+   "answer": 1,
+   "explanation": "stupefy — stun",
+   "source": "GRE Power Vocab · Final Exam Drill #47, Q2",
+   "topic": "Final Exam Drill #47",
+   "topic_n": 47
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"tumid\"?",
+   "choices": [
+    "variegated",
+    "tawdry",
+    "meddlesome",
+    "turgid"
+   ],
+   "answer": 3,
+   "explanation": "tumid — turgid",
+   "source": "GRE Power Vocab · Final Exam Drill #47, Q3",
+   "topic": "Final Exam Drill #47",
+   "topic_n": 47
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"poignant\"?",
+   "choices": [
+    "tawdry",
+    "turgid",
+    "brag",
+    "touching"
+   ],
+   "answer": 3,
+   "explanation": "poignant — touching",
+   "source": "GRE Power Vocab · Final Exam Drill #47, Q4",
+   "topic": "Final Exam Drill #47",
+   "topic_n": 47
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"extirpate\"?",
+   "choices": [
+    "meddlesome",
+    "destroy",
+    "stun",
+    "curving"
+   ],
+   "answer": 1,
+   "explanation": "extirpate — destroy",
+   "source": "GRE Power Vocab · Final Exam Drill #47, Q5",
+   "topic": "Final Exam Drill #47",
+   "topic_n": 47
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"sinuous\"?",
+   "choices": [
+    "curving",
+    "touching",
+    "tawdry",
+    "destroy"
+   ],
+   "answer": 0,
+   "explanation": "sinuous — curving",
+   "source": "GRE Power Vocab · Final Exam Drill #47, Q6",
+   "topic": "Final Exam Drill #47",
+   "topic_n": 47
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"vaunt\"?",
+   "choices": [
+    "meddlesome",
+    "curving",
+    "brag",
+    "destroy"
+   ],
+   "answer": 2,
+   "explanation": "vaunt — brag",
+   "source": "GRE Power Vocab · Final Exam Drill #47, Q7",
+   "topic": "Final Exam Drill #47",
+   "topic_n": 47
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"meretricious\"?",
+   "choices": [
+    "destroy",
+    "tawdry",
+    "stun",
+    "curving"
+   ],
+   "answer": 1,
+   "explanation": "meretricious — tawdry",
+   "source": "GRE Power Vocab · Final Exam Drill #47, Q8",
+   "topic": "Final Exam Drill #47",
+   "topic_n": 47
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"pied\"?",
+   "choices": [
+    "tawdry",
+    "variegated",
+    "curving",
+    "meddlesome"
+   ],
+   "answer": 1,
+   "explanation": "pied — variegated",
+   "source": "GRE Power Vocab · Final Exam Drill #47, Q9",
+   "topic": "Final Exam Drill #47",
+   "topic_n": 47
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"officious\"?",
+   "choices": [
+    "tawdry",
+    "turgid",
+    "brag",
+    "meddlesome"
+   ],
+   "answer": 3,
+   "explanation": "officious — meddlesome",
+   "source": "GRE Power Vocab · Final Exam Drill #47, Q10",
+   "topic": "Final Exam Drill #47",
+   "topic_n": 47
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"wend\"?",
+   "choices": [
+    "adorn",
+    "proceed",
+    "proximity",
+    "delineate"
+   ],
+   "answer": 1,
+   "explanation": "wend — proceed",
+   "source": "GRE Power Vocab · Final Exam Drill #48, Q1",
+   "topic": "Final Exam Drill #48",
+   "topic_n": 48
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"pique\"?",
+   "choices": [
+    "implicit",
+    "replace",
+    "provoke",
+    "attempt"
+   ],
+   "answer": 2,
+   "explanation": "pique — provoke",
+   "source": "GRE Power Vocab · Final Exam Drill #48, Q2",
+   "topic": "Final Exam Drill #48",
+   "topic_n": 48
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"prodigal\"?",
+   "choices": [
+    "proceed",
+    "prattle",
+    "proximity",
+    "profligate"
+   ],
+   "answer": 3,
+   "explanation": "prodigal — profligate",
+   "source": "GRE Power Vocab · Final Exam Drill #48, Q3",
+   "topic": "Final Exam Drill #48",
+   "topic_n": 48
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"essay\"?",
+   "choices": [
+    "attempt",
+    "delineate",
+    "replace",
+    "proceed"
+   ],
+   "answer": 0,
+   "explanation": "essay — attempt",
+   "source": "GRE Power Vocab · Final Exam Drill #48, Q4",
+   "topic": "Final Exam Drill #48",
+   "topic_n": 48
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"prate\"?",
+   "choices": [
+    "delineate",
+    "prattle",
+    "proceed",
+    "implicit"
+   ],
+   "answer": 1,
+   "explanation": "prate — prattle",
+   "source": "GRE Power Vocab · Final Exam Drill #48, Q5",
+   "topic": "Final Exam Drill #48",
+   "topic_n": 48
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"preempt\"?",
+   "choices": [
+    "proceed",
+    "provoke",
+    "adorn",
+    "replace"
+   ],
+   "answer": 3,
+   "explanation": "preempt — replace",
+   "source": "GRE Power Vocab · Final Exam Drill #48, Q6",
+   "topic": "Final Exam Drill #48",
+   "topic_n": 48
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"propinquity\"?",
+   "choices": [
+    "proximity",
+    "implicit",
+    "adorn",
+    "proceed"
+   ],
+   "answer": 0,
+   "explanation": "propinquity — proximity",
+   "source": "GRE Power Vocab · Final Exam Drill #48, Q7",
+   "topic": "Final Exam Drill #48",
+   "topic_n": 48
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"tacit\"?",
+   "choices": [
+    "provoke",
+    "implicit",
+    "proceed",
+    "delineate"
+   ],
+   "answer": 1,
+   "explanation": "tacit — implicit",
+   "source": "GRE Power Vocab · Final Exam Drill #48, Q8",
+   "topic": "Final Exam Drill #48",
+   "topic_n": 48
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"filigree\"?",
+   "choices": [
+    "proceed",
+    "adorn",
+    "attempt",
+    "prattle"
+   ],
+   "answer": 1,
+   "explanation": "filigree — adorn",
+   "source": "GRE Power Vocab · Final Exam Drill #48, Q9",
+   "topic": "Final Exam Drill #48",
+   "topic_n": 48
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"limn\"?",
+   "choices": [
+    "profligate",
+    "proximity",
+    "provoke",
+    "delineate"
+   ],
+   "answer": 3,
+   "explanation": "limn — delineate",
+   "source": "GRE Power Vocab · Final Exam Drill #48, Q10",
+   "topic": "Final Exam Drill #48",
+   "topic_n": 48
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"tendentious\"?",
+   "choices": [
+    "straight",
+    "unbiased",
+    "dishonesty",
+    "permanent"
+   ],
+   "answer": 1,
+   "explanation": "tendentious — unbiased",
+   "source": "GRE Power Vocab · Final Exam Drill #49, Q1",
+   "topic": "Final Exam Drill #49",
+   "topic_n": 49
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"volatile\"?",
+   "choices": [
+    "permanent",
+    "indifferent",
+    "constant",
+    "false"
+   ],
+   "answer": 2,
+   "explanation": "volatile — constant",
+   "source": "GRE Power Vocab · Final Exam Drill #49, Q2",
+   "topic": "Final Exam Drill #49",
+   "topic_n": 49
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"tortuous\"?",
+   "choices": [
+    "constant",
+    "unsophisticated",
+    "inattentive",
+    "straight"
+   ],
+   "answer": 3,
+   "explanation": "tortuous — straight",
+   "source": "GRE Power Vocab · Final Exam Drill #49, Q3",
+   "topic": "Final Exam Drill #49",
+   "topic_n": 49
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"unfeigned\"?",
+   "choices": [
+    "unsophisticated",
+    "constant",
+    "straight",
+    "false"
+   ],
+   "answer": 3,
+   "explanation": "unfeigned — false",
+   "source": "GRE Power Vocab · Final Exam Drill #49, Q4",
+   "topic": "Final Exam Drill #49",
+   "topic_n": 49
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"zealous\"?",
+   "choices": [
+    "indifferent",
+    "thin",
+    "constant",
+    "straight"
+   ],
+   "answer": 0,
+   "explanation": "zealous — indifferent",
+   "source": "GRE Power Vocab · Final Exam Drill #49, Q5",
+   "topic": "Final Exam Drill #49",
+   "topic_n": 49
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"vigilant\"?",
+   "choices": [
+    "constant",
+    "inattentive",
+    "false",
+    "dishonesty"
+   ],
+   "answer": 1,
+   "explanation": "vigilant — inattentive",
+   "source": "GRE Power Vocab · Final Exam Drill #49, Q6",
+   "topic": "Final Exam Drill #49",
+   "topic_n": 49
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"viscous\"?",
+   "choices": [
+    "thin",
+    "false",
+    "constant",
+    "indifferent"
+   ],
+   "answer": 0,
+   "explanation": "viscous — thin",
+   "source": "GRE Power Vocab · Final Exam Drill #49, Q7",
+   "topic": "Final Exam Drill #49",
+   "topic_n": 49
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"veracity\"?",
+   "choices": [
+    "unsophisticated",
+    "inattentive",
+    "unbiased",
+    "dishonesty"
+   ],
+   "answer": 3,
+   "explanation": "veracity — dishonesty",
+   "source": "GRE Power Vocab · Final Exam Drill #49, Q8",
+   "topic": "Final Exam Drill #49",
+   "topic_n": 49
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"urbane\"?",
+   "choices": [
+    "thin",
+    "permanent",
+    "inattentive",
+    "unsophisticated"
+   ],
+   "answer": 3,
+   "explanation": "urbane — unsophisticated",
+   "source": "GRE Power Vocab · Final Exam Drill #49, Q9",
+   "topic": "Final Exam Drill #49",
+   "topic_n": 49
+  },
+  {
+   "question": "Which word is most nearly OPPOSITE in meaning to \"transient\"?",
+   "choices": [
+    "indifferent",
+    "permanent",
+    "thin",
+    "dishonesty"
+   ],
+   "answer": 1,
+   "explanation": "transient — permanent",
+   "source": "GRE Power Vocab · Final Exam Drill #49, Q10",
+   "topic": "Final Exam Drill #49",
+   "topic_n": 49
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"minatory\"?",
+   "choices": [
+    "threatening",
+    "unimaginative",
+    "approve",
+    "mooch"
+   ],
+   "answer": 0,
+   "explanation": "minatory — threatening",
+   "source": "GRE Power Vocab · Final Exam Drill #50, Q1",
+   "topic": "Final Exam Drill #50",
+   "topic_n": 50
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"prolific\"?",
+   "choices": [
+    "unimaginative",
+    "praise",
+    "productive",
+    "threatening"
+   ],
+   "answer": 2,
+   "explanation": "prolific — productive",
+   "source": "GRE Power Vocab · Final Exam Drill #50, Q2",
+   "topic": "Final Exam Drill #50",
+   "topic_n": 50
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"cadge\"?",
+   "choices": [
+    "mooch",
+    "praise",
+    "approve",
+    "obedient"
+   ],
+   "answer": 0,
+   "explanation": "cadge — mooch",
+   "source": "GRE Power Vocab · Final Exam Drill #50, Q3",
+   "topic": "Final Exam Drill #50",
+   "topic_n": 50
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"pedantic\"?",
+   "choices": [
+    "saturate",
+    "unimaginative",
+    "cause",
+    "patronage"
+   ],
+   "answer": 1,
+   "explanation": "pedantic — unimaginative",
+   "source": "GRE Power Vocab · Final Exam Drill #50, Q4",
+   "topic": "Final Exam Drill #50",
+   "topic_n": 50
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"steep\"?",
+   "choices": [
+    "unimaginative",
+    "mooch",
+    "saturate",
+    "approve"
+   ],
+   "answer": 2,
+   "explanation": "steep — saturate",
+   "source": "GRE Power Vocab · Final Exam Drill #50, Q5",
+   "topic": "Final Exam Drill #50",
+   "topic_n": 50
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"tout\"?",
+   "choices": [
+    "praise",
+    "unimaginative",
+    "obedient",
+    "patronage"
+   ],
+   "answer": 0,
+   "explanation": "tout — praise",
+   "source": "GRE Power Vocab · Final Exam Drill #50, Q6",
+   "topic": "Final Exam Drill #50",
+   "topic_n": 50
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"auspice\"?",
+   "choices": [
+    "unimaginative",
+    "threatening",
+    "patronage",
+    "mooch"
+   ],
+   "answer": 2,
+   "explanation": "auspice — patronage",
+   "source": "GRE Power Vocab · Final Exam Drill #50, Q7",
+   "topic": "Final Exam Drill #50",
+   "topic_n": 50
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"tractable\"?",
+   "choices": [
+    "patronage",
+    "obedient",
+    "threatening",
+    "saturate"
+   ],
+   "answer": 1,
+   "explanation": "tractable — obedient",
+   "source": "GRE Power Vocab · Final Exam Drill #50, Q8",
+   "topic": "Final Exam Drill #50",
+   "topic_n": 50
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"countenance\"?",
+   "choices": [
+    "obedient",
+    "approve",
+    "threatening",
+    "cause"
+   ],
+   "answer": 1,
+   "explanation": "countenance — approve",
+   "source": "GRE Power Vocab · Final Exam Drill #50, Q9",
+   "topic": "Final Exam Drill #50",
+   "topic_n": 50
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"engender\"?",
+   "choices": [
+    "mooch",
+    "cause",
+    "approve",
+    "obedient"
+   ],
+   "answer": 1,
+   "explanation": "engender — cause",
+   "source": "GRE Power Vocab · Final Exam Drill #50, Q10",
+   "topic": "Final Exam Drill #50",
+   "topic_n": 50
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"esoteric\"?",
+   "choices": [
+    "recondite",
+    "pugnacious",
+    "cower",
+    "powerhouse"
+   ],
+   "answer": 0,
+   "explanation": "esoteric — recondite",
+   "source": "GRE Power Vocab · Final Exam Drill #51, Q1",
+   "topic": "Final Exam Drill #51",
+   "topic_n": 51
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"specious\"?",
+   "choices": [
+    "spurious",
+    "cower",
+    "recondite",
+    "coax"
+   ],
+   "answer": 0,
+   "explanation": "specious — spurious",
+   "source": "GRE Power Vocab · Final Exam Drill #51, Q2",
+   "topic": "Final Exam Drill #51",
+   "topic_n": 51
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"cajole\"?",
+   "choices": [
+    "pugnacious",
+    "obstruct",
+    "powerhouse",
+    "coax"
+   ],
+   "answer": 3,
+   "explanation": "cajole — coax",
+   "source": "GRE Power Vocab · Final Exam Drill #51, Q3",
+   "topic": "Final Exam Drill #51",
+   "topic_n": 51
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"truculent\"?",
+   "choices": [
+    "spurious",
+    "obstruct",
+    "powerhouse",
+    "pugnacious"
+   ],
+   "answer": 3,
+   "explanation": "truculent — pugnacious",
+   "source": "GRE Power Vocab · Final Exam Drill #51, Q4",
+   "topic": "Final Exam Drill #51",
+   "topic_n": 51
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"dynamo\"?",
+   "choices": [
+    "cower",
+    "irritation",
+    "obstruct",
+    "powerhouse"
+   ],
+   "answer": 3,
+   "explanation": "dynamo — powerhouse",
+   "source": "GRE Power Vocab · Final Exam Drill #51, Q5",
+   "topic": "Final Exam Drill #51",
+   "topic_n": 51
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"quail\"?",
+   "choices": [
+    "recondite",
+    "coax",
+    "pugnacious",
+    "cower"
+   ],
+   "answer": 3,
+   "explanation": "quail — cower",
+   "source": "GRE Power Vocab · Final Exam Drill #51, Q6",
+   "topic": "Final Exam Drill #51",
+   "topic_n": 51
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"occlude\"?",
+   "choices": [
+    "festoon",
+    "obstruct",
+    "pugnacious",
+    "spurious"
+   ],
+   "answer": 1,
+   "explanation": "occlude — obstruct",
+   "source": "GRE Power Vocab · Final Exam Drill #51, Q7",
+   "topic": "Final Exam Drill #51",
+   "topic_n": 51
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"vexation\"?",
+   "choices": [
+    "obstruct",
+    "irritation",
+    "cower",
+    "recondite"
+   ],
+   "answer": 1,
+   "explanation": "vexation — irritation",
+   "source": "GRE Power Vocab · Final Exam Drill #51, Q8",
+   "topic": "Final Exam Drill #51",
+   "topic_n": 51
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"bedizen\"?",
+   "choices": [
+    "festoon",
+    "cower",
+    "irritation",
+    "vacillate"
+   ],
+   "answer": 0,
+   "explanation": "bedizen — festoon",
+   "source": "GRE Power Vocab · Final Exam Drill #51, Q9",
+   "topic": "Final Exam Drill #51",
+   "topic_n": 51
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"waver\"?",
+   "choices": [
+    "irritation",
+    "coax",
+    "vacillate",
+    "festoon"
+   ],
+   "answer": 2,
+   "explanation": "waver — vacillate",
+   "source": "GRE Power Vocab · Final Exam Drill #51, Q10",
+   "topic": "Final Exam Drill #51",
+   "topic_n": 51
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"obstinate\"?",
+   "choices": [
+    "stubborn",
+    "various",
+    "authentic",
+    "devout"
+   ],
+   "answer": 0,
+   "explanation": "obstinate — stubborn",
+   "source": "GRE Power Vocab · Final Exam Drill #54, Q1",
+   "topic": "Final Exam Drill #54",
+   "topic_n": 54
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"veritable\"?",
+   "choices": [
+    "revere",
+    "itinerant",
+    "authentic",
+    "pungent"
+   ],
+   "answer": 2,
+   "explanation": "veritable — authentic",
+   "source": "GRE Power Vocab · Final Exam Drill #54, Q2",
+   "topic": "Final Exam Drill #54",
+   "topic_n": 54
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"qualms\"?",
+   "choices": [
+    "predilection",
+    "hesitancy",
+    "devout",
+    "itinerant"
+   ],
+   "answer": 1,
+   "explanation": "qualms — hesitancy",
+   "source": "GRE Power Vocab · Final Exam Drill #54, Q3",
+   "topic": "Final Exam Drill #54",
+   "topic_n": 54
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"piquant\"?",
+   "choices": [
+    "pungent",
+    "stubborn",
+    "various",
+    "hesitancy"
+   ],
+   "answer": 0,
+   "explanation": "piquant — pungent",
+   "source": "GRE Power Vocab · Final Exam Drill #54, Q4",
+   "topic": "Final Exam Drill #54",
+   "topic_n": 54
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"pious\"?",
+   "choices": [
+    "devout",
+    "pungent",
+    "hesitancy",
+    "penetrating"
+   ],
+   "answer": 0,
+   "explanation": "pious — devout",
+   "source": "GRE Power Vocab · Final Exam Drill #54, Q5",
+   "topic": "Final Exam Drill #54",
+   "topic_n": 54
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"penchant\"?",
+   "choices": [
+    "devout",
+    "predilection",
+    "itinerant",
+    "stubborn"
+   ],
+   "answer": 1,
+   "explanation": "penchant — predilection",
+   "source": "GRE Power Vocab · Final Exam Drill #54, Q6",
+   "topic": "Final Exam Drill #54",
+   "topic_n": 54
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"sundry\"?",
+   "choices": [
+    "itinerant",
+    "authentic",
+    "various",
+    "revere"
+   ],
+   "answer": 2,
+   "explanation": "sundry — various",
+   "source": "GRE Power Vocab · Final Exam Drill #54, Q7",
+   "topic": "Final Exam Drill #54",
+   "topic_n": 54
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"peripatetic\"?",
+   "choices": [
+    "various",
+    "devout",
+    "penetrating",
+    "itinerant"
+   ],
+   "answer": 3,
+   "explanation": "peripatetic — itinerant",
+   "source": "GRE Power Vocab · Final Exam Drill #54, Q8",
+   "topic": "Final Exam Drill #54",
+   "topic_n": 54
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"trenchant\"?",
+   "choices": [
+    "hesitancy",
+    "penetrating",
+    "authentic",
+    "pungent"
+   ],
+   "answer": 1,
+   "explanation": "trenchant — penetrating",
+   "source": "GRE Power Vocab · Final Exam Drill #54, Q9",
+   "topic": "Final Exam Drill #54",
+   "topic_n": 54
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"venerate\"?",
+   "choices": [
+    "hesitancy",
+    "revere",
+    "authentic",
+    "various"
+   ],
+   "answer": 1,
+   "explanation": "venerate — revere",
+   "source": "GRE Power Vocab · Final Exam Drill #54, Q10",
+   "topic": "Final Exam Drill #54",
+   "topic_n": 54
+  },
+  {
+   "question": "Which two words are most similar in meaning? (Words: intransigent, recalcitrant, amenable)",
+   "choices": [
+    "intransigent and recalcitrant",
+    "intransigent and amenable",
+    "impassive and slake",
+    "recalcitrant and amenable"
+   ],
+   "answer": 0,
+   "explanation": "intransigent and recalcitrant",
+   "source": "GRE Power Vocab · Final Exam Drill #55, Q1",
+   "topic": "Final Exam Drill #55",
+   "topic_n": 55
+  },
+  {
+   "question": "Which two words are most similar in meaning? (Words: axiom, fallacy, tautology)",
+   "choices": [
+    "axiom and tautology",
+    "whet and forestall",
+    "fallacy and tautology",
+    "axiom and fallacy"
+   ],
+   "answer": 2,
+   "explanation": "fallacy and tautology",
+   "source": "GRE Power Vocab · Final Exam Drill #55, Q2",
+   "topic": "Final Exam Drill #55",
+   "topic_n": 55
+  },
+  {
+   "question": "Which two words are most similar in meaning? (Words: inimical, impecunious, deleterious)",
+   "choices": [
+    "inimical and impecunious",
+    "inimical and deleterious",
+    "impecunious and deleterious",
+    "slake and fallacy"
+   ],
+   "answer": 1,
+   "explanation": "inimical and deleterious",
+   "source": "GRE Power Vocab · Final Exam Drill #55, Q3",
+   "topic": "Final Exam Drill #55",
+   "topic_n": 55
+  },
+  {
+   "question": "Which two words are most similar in meaning? (Words: erratic, mercurial, impudent)",
+   "choices": [
+    "erratic and mercurial",
+    "erratic and impudent",
+    "satiate and fetter",
+    "mercurial and impudent"
+   ],
+   "answer": 0,
+   "explanation": "erratic and mercurial",
+   "source": "GRE Power Vocab · Final Exam Drill #55, Q4",
+   "topic": "Final Exam Drill #55",
+   "topic_n": 55
+  },
+  {
+   "question": "Which two words are most similar in meaning? (Words: impassive, implacable, imperturbable)",
+   "choices": [
+    "impassive and imperturbable",
+    "impassive and implacable",
+    "arrest and intransigent",
+    "implacable and imperturbable"
+   ],
+   "answer": 0,
+   "explanation": "impassive and imperturbable",
+   "source": "GRE Power Vocab · Final Exam Drill #55, Q5",
+   "topic": "Final Exam Drill #55",
+   "topic_n": 55
+  },
+  {
+   "question": "Which two words are most similar in meaning? (Words: exile, arrest, forestall)",
+   "choices": [
+    "arrest and forestall",
+    "exile and forestall",
+    "exile and arrest",
+    "impecunious and mercurial"
+   ],
+   "answer": 0,
+   "explanation": "arrest and forestall",
+   "source": "GRE Power Vocab · Final Exam Drill #55, Q6",
+   "topic": "Final Exam Drill #55",
+   "topic_n": 55
+  },
+  {
+   "question": "Which two words are most similar in meaning? (Words: slake, satiate, whet)",
+   "choices": [
+    "slake and satiate",
+    "slake and whet",
+    "satiate and whet",
+    "intransigent and abrogate"
+   ],
+   "answer": 0,
+   "explanation": "slake and satiate",
+   "source": "GRE Power Vocab · Final Exam Drill #55, Q7",
+   "topic": "Final Exam Drill #55",
+   "topic_n": 55
+  },
+  {
+   "question": "Which two words are most similar in meaning? (Words: fetter, obviate, table)",
+   "choices": [
+    "arrest and waft",
+    "obviate and table",
+    "fetter and obviate",
+    "fetter and table"
+   ],
+   "answer": 3,
+   "explanation": "fetter and table",
+   "source": "GRE Power Vocab · Final Exam Drill #55, Q8",
+   "topic": "Final Exam Drill #55",
+   "topic_n": 55
+  },
+  {
+   "question": "Which two words are most similar in meaning? (Words: abrogate, renege, waft)",
+   "choices": [
+    "renege and waft",
+    "abrogate and renege",
+    "fetter and tautology",
+    "abrogate and waft"
+   ],
+   "answer": 1,
+   "explanation": "abrogate and renege",
+   "source": "GRE Power Vocab · Final Exam Drill #55, Q9",
+   "topic": "Final Exam Drill #55",
+   "topic_n": 55
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"exact\"?",
+   "choices": [
+    "require",
+    "resounding",
+    "deceive",
+    "yearn"
+   ],
+   "answer": 0,
+   "explanation": "exact — require",
+   "source": "GRE Power Vocab · Final Exam Drill #56, Q1",
+   "topic": "Final Exam Drill #56",
+   "topic_n": 56
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"travesty\"?",
+   "choices": [
+    "require",
+    "mockery",
+    "deceive",
+    "quintessence"
+   ],
+   "answer": 1,
+   "explanation": "travesty — mockery",
+   "source": "GRE Power Vocab · Final Exam Drill #56, Q2",
+   "topic": "Final Exam Drill #56",
+   "topic_n": 56
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"pervade\"?",
+   "choices": [
+    "deceive",
+    "permeate",
+    "self-possession",
+    "yearn"
+   ],
+   "answer": 1,
+   "explanation": "pervade — permeate",
+   "source": "GRE Power Vocab · Final Exam Drill #56, Q3",
+   "topic": "Final Exam Drill #56",
+   "topic_n": 56
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"pine\"?",
+   "choices": [
+    "mockery",
+    "yearn",
+    "quintessence",
+    "permeate"
+   ],
+   "answer": 1,
+   "explanation": "pine — yearn",
+   "source": "GRE Power Vocab · Final Exam Drill #56, Q4",
+   "topic": "Final Exam Drill #56",
+   "topic_n": 56
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"plangent\"?",
+   "choices": [
+    "mockery",
+    "quintessence",
+    "resounding",
+    "self-possession"
+   ],
+   "answer": 2,
+   "explanation": "plangent — resounding",
+   "source": "GRE Power Vocab · Final Exam Drill #56, Q5",
+   "topic": "Final Exam Drill #56",
+   "topic_n": 56
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"equanimity\"?",
+   "choices": [
+    "self-possession",
+    "mockery",
+    "quintessence",
+    "resounding"
+   ],
+   "answer": 0,
+   "explanation": "equanimity — self-possession",
+   "source": "GRE Power Vocab · Final Exam Drill #56, Q6",
+   "topic": "Final Exam Drill #56",
+   "topic_n": 56
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"sycophant\"?",
+   "choices": [
+    "sporadic",
+    "toady",
+    "yearn",
+    "require"
+   ],
+   "answer": 1,
+   "explanation": "sycophant — toady",
+   "source": "GRE Power Vocab · Final Exam Drill #56, Q7",
+   "topic": "Final Exam Drill #56",
+   "topic_n": 56
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"epitome\"?",
+   "choices": [
+    "quintessence",
+    "self-possession",
+    "toady",
+    "permeate"
+   ],
+   "answer": 0,
+   "explanation": "epitome — quintessence",
+   "source": "GRE Power Vocab · Final Exam Drill #56, Q8",
+   "topic": "Final Exam Drill #56",
+   "topic_n": 56
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"episodic\"?",
+   "choices": [
+    "mockery",
+    "sporadic",
+    "require",
+    "toady"
+   ],
+   "answer": 1,
+   "explanation": "episodic — sporadic",
+   "source": "GRE Power Vocab · Final Exam Drill #56, Q9",
+   "topic": "Final Exam Drill #56",
+   "topic_n": 56
+  },
+  {
+   "question": "Which word is most nearly the SAME in meaning as \"cozen\"?",
+   "choices": [
+    "deceive",
+    "toady",
+    "self-possession",
+    "permeate"
+   ],
+   "answer": 0,
+   "explanation": "cozen — deceive",
+   "source": "GRE Power Vocab · Final Exam Drill #56, Q10",
+   "topic": "Final Exam Drill #56",
+   "topic_n": 56
+  }
+ ]
+}

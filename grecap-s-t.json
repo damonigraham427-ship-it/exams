@@ -1,0 +1,2804 @@
+{
+ "questions": [
+  {
+   "question": "What does \"showy\" mean?",
+   "choices": [
+    "careless; sloppy.",
+    "having many curves.",
+    "designed to attract attention.",
+    "seeking to undermine or disturb."
+   ],
+   "answer": 2,
+   "explanation": "showy — designed to attract attention.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: designed to attract attention.",
+   "choices": [
+    "showy",
+    "skulk",
+    "tortuous",
+    "strenuous"
+   ],
+   "answer": 0,
+   "explanation": "showy — designed to attract attention.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"shrewd\" mean?",
+   "choices": [
+    "having many curves.",
+    "clever.",
+    "calm.",
+    "an image or representation of something."
+   ],
+   "answer": 1,
+   "explanation": "shrewd — clever.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: clever.",
+   "choices": [
+    "shrewd",
+    "tenuous",
+    "temporal",
+    "surpassing"
+   ],
+   "answer": 0,
+   "explanation": "shrewd — clever.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"simper\" mean?",
+   "choices": [
+    "false.",
+    "marks of shame.",
+    "to smile in a silly way.",
+    "to hide or be stealthy."
+   ],
+   "answer": 2,
+   "explanation": "simper — to smile in a silly way.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to smile in a silly way.",
+   "choices": [
+    "subvert",
+    "skulk",
+    "simper",
+    "statuesque"
+   ],
+   "answer": 2,
+   "explanation": "simper — to smile in a silly way.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"simulacrum\" mean?",
+   "choices": [
+    "to make ineffective.",
+    "an image or representation of something.",
+    "seeking to undermine or disturb.",
+    "to smile in a silly way."
+   ],
+   "answer": 1,
+   "explanation": "simulacrum — an image or representation of something.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: an image or representation of something.",
+   "choices": [
+    "syntax",
+    "terse",
+    "simulacrum",
+    "synoptic"
+   ],
+   "answer": 2,
+   "explanation": "simulacrum — an image or representation of something.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sinuous\" mean?",
+   "choices": [
+    "a blunder.",
+    "having many curves.",
+    "calm.",
+    "someone who spends wastefully."
+   ],
+   "answer": 1,
+   "explanation": "sinuous — having many curves.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: having many curves.",
+   "choices": [
+    "strenuous",
+    "subvert",
+    "sinuous",
+    "slake"
+   ],
+   "answer": 2,
+   "explanation": "sinuous — having many curves.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"skittish\" mean?",
+   "choices": [
+    "in a foul mood, ill-tempered.",
+    "restless; easily frightened.",
+    "following, next.",
+    "tasty; appealing."
+   ],
+   "answer": 1,
+   "explanation": "skittish — restless; easily frightened.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: restless; easily frightened.",
+   "choices": [
+    "skittish",
+    "strenuous",
+    "substantiate",
+    "tensile"
+   ],
+   "answer": 0,
+   "explanation": "skittish — restless; easily frightened.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"skulduggery\" mean?",
+   "choices": [
+    "to support with proof or evidence.",
+    "tricky or sneaky behavior.",
+    "marks of shame.",
+    "not talkative."
+   ],
+   "answer": 1,
+   "explanation": "skulduggery — tricky or sneaky behavior.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: tricky or sneaky behavior.",
+   "choices": [
+    "touted",
+    "strident",
+    "spendthrift",
+    "skulduggery"
+   ],
+   "answer": 3,
+   "explanation": "skulduggery — tricky or sneaky behavior.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"skulk\" mean?",
+   "choices": [
+    "to make ineffective.",
+    "to hide or be stealthy.",
+    "one devoted to pleasure.",
+    "awesome."
+   ],
+   "answer": 1,
+   "explanation": "skulk — to hide or be stealthy.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to hide or be stealthy.",
+   "choices": [
+    "skulk",
+    "stultify",
+    "specious",
+    "solipsistic"
+   ],
+   "answer": 0,
+   "explanation": "skulk — to hide or be stealthy.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"slake\" mean?",
+   "choices": [
+    "awesome.",
+    "a restraint; a criticism.",
+    "restless; easily frightened.",
+    "to quench or satisfy."
+   ],
+   "answer": 3,
+   "explanation": "slake — to quench or satisfy.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to quench or satisfy.",
+   "choices": [
+    "slake",
+    "sonorous",
+    "soupcon",
+    "tepid"
+   ],
+   "answer": 0,
+   "explanation": "slake — to quench or satisfy.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"slander\" mean?",
+   "choices": [
+    "tricky or sneaky behavior.",
+    "stormy.",
+    "a false statement intended to hurt someone’s reputation.",
+    "a blunder."
+   ],
+   "answer": 2,
+   "explanation": "slander — a false statement intended to hurt someone’s reputation.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a false statement intended to hurt someone’s reputation.",
+   "choices": [
+    "sullen",
+    "stigmas",
+    "tonic",
+    "slander"
+   ],
+   "answer": 3,
+   "explanation": "slander — a false statement intended to hurt someone’s reputation.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"slatternly\" mean?",
+   "choices": [
+    "on the surface.",
+    "untidy or promiscuous.",
+    "a cover or wrap / to cover or wrap.",
+    "to stop the flowing of."
+   ],
+   "answer": 1,
+   "explanation": "slatternly — untidy or promiscuous.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: untidy or promiscuous.",
+   "choices": [
+    "somnolent",
+    "slatternly",
+    "tranquil",
+    "synoptic"
+   ],
+   "answer": 1,
+   "explanation": "slatternly — untidy or promiscuous.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"slipshod\" mean?",
+   "choices": [
+    "to hide or be stealthy.",
+    "careless; sloppy.",
+    "filthy; foul; morally degraded.",
+    "not talkative."
+   ],
+   "answer": 1,
+   "explanation": "slipshod — careless; sloppy.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: careless; sloppy.",
+   "choices": [
+    "splenetic",
+    "sullen",
+    "slipshod",
+    "sparse"
+   ],
+   "answer": 2,
+   "explanation": "slipshod — careless; sloppy.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"slothful\" mean?",
+   "choices": [
+    "lazy.",
+    "strict.",
+    "related to the process of categorization.",
+    "clever."
+   ],
+   "answer": 0,
+   "explanation": "slothful — lazy.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: lazy.",
+   "choices": [
+    "temperance",
+    "strenuous",
+    "slothful",
+    "stilted"
+   ],
+   "answer": 2,
+   "explanation": "slothful — lazy.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"slovenly\" mean?",
+   "choices": [
+    "firm; true; strong.",
+    "untidy; sloppy.",
+    "causing sleep.",
+    "personal; unaffected by the outside world."
+   ],
+   "answer": 1,
+   "explanation": "slovenly — untidy; sloppy.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: untidy; sloppy.",
+   "choices": [
+    "slovenly",
+    "stupefied",
+    "tangible",
+    "taciturn"
+   ],
+   "answer": 0,
+   "explanation": "slovenly — untidy; sloppy.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sojourn\" mean?",
+   "choices": [
+    "immature.",
+    "independent.",
+    "a temporary stay.",
+    "winding."
+   ],
+   "answer": 2,
+   "explanation": "sojourn — a temporary stay.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a temporary stay.",
+   "choices": [
+    "spendthrift",
+    "sojourn",
+    "solecism",
+    "sparse"
+   ],
+   "answer": 1,
+   "explanation": "sojourn — a temporary stay.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"solecism\" mean?",
+   "choices": [
+    "brief and abrupt.",
+    "a cover or wrap / to cover or wrap.",
+    "a blunder.",
+    "seeming true but actually false."
+   ],
+   "answer": 2,
+   "explanation": "solecism — a blunder.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a blunder.",
+   "choices": [
+    "sublime",
+    "torpid",
+    "solecism",
+    "splenetic"
+   ],
+   "answer": 2,
+   "explanation": "solecism — a blunder.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"solicitous\" mean?",
+   "choices": [
+    "something helpful.",
+    "overly formal; stiff.",
+    "bad-tempered.",
+    "concerned for."
+   ],
+   "answer": 3,
+   "explanation": "solicitous — concerned for.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: concerned for.",
+   "choices": [
+    "sordid",
+    "showy",
+    "titular",
+    "solicitous"
+   ],
+   "answer": 3,
+   "explanation": "solicitous — concerned for.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"solidarity\" mean?",
+   "choices": [
+    "untidy; sloppy.",
+    "being extremely self-centered.",
+    "unity, agreement, mutual support.",
+    "firm; true; strong."
+   ],
+   "answer": 2,
+   "explanation": "solidarity — unity, agreement, mutual support.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: unity, agreement, mutual support.",
+   "choices": [
+    "shrewd",
+    "terse",
+    "sordid",
+    "solidarity"
+   ],
+   "answer": 3,
+   "explanation": "solidarity — unity, agreement, mutual support.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"solipsistic\" mean?",
+   "choices": [
+    "filthy; foul; morally degraded.",
+    "being extremely self-centered.",
+    "personal; unaffected by the outside world.",
+    "having many curves."
+   ],
+   "answer": 1,
+   "explanation": "solipsistic — being extremely self-centered.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: being extremely self-centered.",
+   "choices": [
+    "sovereign",
+    "sybarite",
+    "stupefied",
+    "solipsistic"
+   ],
+   "answer": 3,
+   "explanation": "solipsistic — being extremely self-centered.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"somnolent\" mean?",
+   "choices": [
+    "to smile in a silly way.",
+    "calm.",
+    "stormy.",
+    "sleepy."
+   ],
+   "answer": 3,
+   "explanation": "somnolent — sleepy.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: sleepy.",
+   "choices": [
+    "stolid",
+    "somnolent",
+    "simulacrum",
+    "skulk"
+   ],
+   "answer": 1,
+   "explanation": "somnolent — sleepy.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sonorous\" mean?",
+   "choices": [
+    "simplified; modernized.",
+    "having a deep, rich sound.",
+    "harsh; loud.",
+    "careless; sloppy."
+   ],
+   "answer": 1,
+   "explanation": "sonorous — having a deep, rich sound.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: having a deep, rich sound.",
+   "choices": [
+    "sonorous",
+    "tranquil",
+    "substantiate",
+    "syntax"
+   ],
+   "answer": 0,
+   "explanation": "sonorous — having a deep, rich sound.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sophistry\" mean?",
+   "choices": [
+    "strict.",
+    "related to tension.",
+    "sluggish.",
+    "deceptive reasoning."
+   ],
+   "answer": 3,
+   "explanation": "sophistry — deceptive reasoning.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: deceptive reasoning.",
+   "choices": [
+    "slipshod",
+    "statuesque",
+    "slovenly",
+    "sophistry"
+   ],
+   "answer": 3,
+   "explanation": "sophistry — deceptive reasoning.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sophomoric\" mean?",
+   "choices": [
+    "brief and abrupt.",
+    "immature.",
+    "having many curves.",
+    "recklessness."
+   ],
+   "answer": 1,
+   "explanation": "sophomoric — immature.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: immature.",
+   "choices": [
+    "sophomoric",
+    "taciturn",
+    "terse",
+    "stricture"
+   ],
+   "answer": 0,
+   "explanation": "sophomoric — immature.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"soporific\" mean?",
+   "choices": [
+    "easily affected or influenced by something.",
+    "being extremely self-centered.",
+    "bad-tempered.",
+    "causing sleep."
+   ],
+   "answer": 3,
+   "explanation": "soporific — causing sleep.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: causing sleep.",
+   "choices": [
+    "storied",
+    "superficial",
+    "stanch",
+    "soporific"
+   ],
+   "answer": 3,
+   "explanation": "soporific — causing sleep.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sordid\" mean?",
+   "choices": [
+    "to hide or be stealthy.",
+    "biased.",
+    "immature.",
+    "filthy; foul; morally degraded."
+   ],
+   "answer": 3,
+   "explanation": "sordid — filthy; foul; morally degraded.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: filthy; foul; morally degraded.",
+   "choices": [
+    "sordid",
+    "taxonomic",
+    "temerity",
+    "stratagem"
+   ],
+   "answer": 0,
+   "explanation": "sordid — filthy; foul; morally degraded.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"soupcon\" mean?",
+   "choices": [
+    "loyal; strong supporter.",
+    "in a foul mood, ill-tempered.",
+    "a little bit.",
+    "harsh; loud."
+   ],
+   "answer": 2,
+   "explanation": "soupcon — a little bit.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a little bit.",
+   "choices": [
+    "succumb",
+    "soupcon",
+    "spurious",
+    "shrewd"
+   ],
+   "answer": 1,
+   "explanation": "soupcon — a little bit.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sovereign\" mean?",
+   "choices": [
+    "requiring lots of energy.",
+    "independent.",
+    "linguistics, use of language.",
+    "causing sleep."
+   ],
+   "answer": 1,
+   "explanation": "sovereign — independent.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: independent.",
+   "choices": [
+    "tranquil",
+    "subvert",
+    "sovereign",
+    "splenetic"
+   ],
+   "answer": 2,
+   "explanation": "sovereign — independent.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sparing\" mean?",
+   "choices": [
+    "not using or giving a lot of something.",
+    "having an interesting/celebrated history.",
+    "relating to a title.",
+    "being extremely self-centered."
+   ],
+   "answer": 0,
+   "explanation": "sparing — not using or giving a lot of something.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: not using or giving a lot of something.",
+   "choices": [
+    "skulduggery",
+    "skulk",
+    "sparing",
+    "surpassing"
+   ],
+   "answer": 2,
+   "explanation": "sparing — not using or giving a lot of something.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sparse\" mean?",
+   "choices": [
+    "lacking substance or strength.",
+    "made to prevent overindulgence.",
+    "simple, unadorned, austere.",
+    "moderation."
+   ],
+   "answer": 2,
+   "explanation": "sparse — simple, unadorned, austere.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: simple, unadorned, austere.",
+   "choices": [
+    "tensile",
+    "slovenly",
+    "sparse",
+    "syntax"
+   ],
+   "answer": 2,
+   "explanation": "sparse — simple, unadorned, austere.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"specious\" mean?",
+   "choices": [
+    "seeming true but actually false.",
+    "aid.",
+    "bad-tempered.",
+    "harsh; loud."
+   ],
+   "answer": 0,
+   "explanation": "specious — seeming true but actually false.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: seeming true but actually false.",
+   "choices": [
+    "solicitous",
+    "skittish",
+    "temporal",
+    "specious"
+   ],
+   "answer": 3,
+   "explanation": "specious — seeming true but actually false.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"spendthrift\" mean?",
+   "choices": [
+    "relating to a government with total power.",
+    "someone who spends wastefully.",
+    "an image or representation of something.",
+    "lacking substance or strength."
+   ],
+   "answer": 1,
+   "explanation": "spendthrift — someone who spends wastefully.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: someone who spends wastefully.",
+   "choices": [
+    "titular",
+    "spendthrift",
+    "tranquil",
+    "sparing"
+   ],
+   "answer": 1,
+   "explanation": "spendthrift — someone who spends wastefully.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"splenetic\" mean?",
+   "choices": [
+    "to hide or be stealthy.",
+    "bad-tempered.",
+    "fearful.",
+    "praised publicly."
+   ],
+   "answer": 1,
+   "explanation": "splenetic — bad-tempered.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: bad-tempered.",
+   "choices": [
+    "subversive",
+    "torpid",
+    "splenetic",
+    "spurious"
+   ],
+   "answer": 2,
+   "explanation": "splenetic — bad-tempered.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"spurious\" mean?",
+   "choices": [
+    "something helpful.",
+    "moderation.",
+    "harsh; loud.",
+    "false."
+   ],
+   "answer": 3,
+   "explanation": "spurious — false.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: false.",
+   "choices": [
+    "spurious",
+    "solipsistic",
+    "stratagem",
+    "taciturn"
+   ],
+   "answer": 0,
+   "explanation": "spurious — false.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"squalid\" mean?",
+   "choices": [
+    "seeming true but actually false.",
+    "filthy.",
+    "recklessness.",
+    "something commonly used; an essential."
+   ],
+   "answer": 1,
+   "explanation": "squalid — filthy.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: filthy.",
+   "choices": [
+    "spendthrift",
+    "stilted",
+    "taxonomic",
+    "squalid"
+   ],
+   "answer": 3,
+   "explanation": "squalid — filthy.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"squelch\" mean?",
+   "choices": [
+    "to crush or silence.",
+    "sluggish.",
+    "stunned.",
+    "in a foul mood, ill-tempered."
+   ],
+   "answer": 0,
+   "explanation": "squelch — to crush or silence.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to crush or silence.",
+   "choices": [
+    "staple",
+    "squelch",
+    "susceptible",
+    "splenetic"
+   ],
+   "answer": 1,
+   "explanation": "squelch — to crush or silence.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"stalwart\" mean?",
+   "choices": [
+    "designed to attract attention.",
+    "following, next.",
+    "loyal; strong supporter.",
+    "a restraint; a criticism."
+   ],
+   "answer": 2,
+   "explanation": "stalwart — loyal; strong supporter.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: loyal; strong supporter.",
+   "choices": [
+    "synergy",
+    "stalwart",
+    "sublime",
+    "subjective"
+   ],
+   "answer": 1,
+   "explanation": "stalwart — loyal; strong supporter.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"stanch\" mean?",
+   "choices": [
+    "overly formal; stiff.",
+    "on the surface.",
+    "fearful.",
+    "to stop the flowing of."
+   ],
+   "answer": 3,
+   "explanation": "stanch — to stop the flowing of.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to stop the flowing of.",
+   "choices": [
+    "sparse",
+    "skulk",
+    "substantiate",
+    "stanch"
+   ],
+   "answer": 3,
+   "explanation": "stanch — to stop the flowing of.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"staple\" mean?",
+   "choices": [
+    "overly formal; stiff.",
+    "sneaky or stealthy.",
+    "untidy; sloppy.",
+    "something commonly used; an essential."
+   ],
+   "answer": 3,
+   "explanation": "staple — something commonly used; an essential.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: something commonly used; an essential.",
+   "choices": [
+    "strident",
+    "stalwart",
+    "stringent",
+    "staple"
+   ],
+   "answer": 3,
+   "explanation": "staple — something commonly used; an essential.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"statuesque\" mean?",
+   "choices": [
+    "attractively tall.",
+    "in a foul mood, ill-tempered.",
+    "strict.",
+    "unity, agreement, mutual support."
+   ],
+   "answer": 0,
+   "explanation": "statuesque — attractively tall.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: attractively tall.",
+   "choices": [
+    "statuesque",
+    "specious",
+    "toothsome",
+    "stratagem"
+   ],
+   "answer": 0,
+   "explanation": "statuesque — attractively tall.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"staunch\" mean?",
+   "choices": [
+    "unity, agreement, mutual support.",
+    "firm; true; strong.",
+    "bad-tempered.",
+    "a blunder."
+   ],
+   "answer": 1,
+   "explanation": "staunch — firm; true; strong.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: firm; true; strong.",
+   "choices": [
+    "staunch",
+    "temerity",
+    "solicitous",
+    "sinuous"
+   ],
+   "answer": 0,
+   "explanation": "staunch — firm; true; strong.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"steadfast\" mean?",
+   "choices": [
+    "to guess.",
+    "loyal; immovable.",
+    "in a foul mood, ill-tempered.",
+    "to give in to a superior force."
+   ],
+   "answer": 1,
+   "explanation": "steadfast — loyal; immovable.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: loyal; immovable.",
+   "choices": [
+    "streamlined",
+    "sparse",
+    "subvert",
+    "steadfast"
+   ],
+   "answer": 3,
+   "explanation": "steadfast — loyal; immovable.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"stigmas\" mean?",
+   "choices": [
+    "marks of shame.",
+    "personal; unaffected by the outside world.",
+    "restless; easily frightened.",
+    "loyal; immovable."
+   ],
+   "answer": 0,
+   "explanation": "stigmas — marks of shame.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: marks of shame.",
+   "choices": [
+    "stigmas",
+    "specious",
+    "sophomoric",
+    "tensile"
+   ],
+   "answer": 0,
+   "explanation": "stigmas — marks of shame.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"stilted\" mean?",
+   "choices": [
+    "relating to time.",
+    "overly formal; stiff.",
+    "combined action that produces mutually helpful results.",
+    "clever."
+   ],
+   "answer": 1,
+   "explanation": "stilted — overly formal; stiff.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: overly formal; stiff.",
+   "choices": [
+    "substantiate",
+    "subjective",
+    "strident",
+    "stilted"
+   ],
+   "answer": 3,
+   "explanation": "stilted — overly formal; stiff.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"stolid\" mean?",
+   "choices": [
+    "related to tension.",
+    "personal; unaffected by the outside world.",
+    "unemotional.",
+    "loyal; strong supporter."
+   ],
+   "answer": 2,
+   "explanation": "stolid — unemotional.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: unemotional.",
+   "choices": [
+    "tirade",
+    "skittish",
+    "stultify",
+    "stolid"
+   ],
+   "answer": 3,
+   "explanation": "stolid — unemotional.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"storied\" mean?",
+   "choices": [
+    "relating to a title.",
+    "being extremely self-centered.",
+    "having an interesting/celebrated history.",
+    "fearful."
+   ],
+   "answer": 2,
+   "explanation": "storied — having an interesting/celebrated history.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: having an interesting/celebrated history.",
+   "choices": [
+    "temperance",
+    "strident",
+    "sophistry",
+    "storied"
+   ],
+   "answer": 3,
+   "explanation": "storied — having an interesting/celebrated history.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"stratagem\" mean?",
+   "choices": [
+    "lukewarm, apathetic.",
+    "fearful.",
+    "a clever scheme.",
+    "filthy; foul; morally degraded."
+   ],
+   "answer": 2,
+   "explanation": "stratagem — a clever scheme.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a clever scheme.",
+   "choices": [
+    "stratagem",
+    "tenuous",
+    "somnolent",
+    "shrewd"
+   ],
+   "answer": 0,
+   "explanation": "stratagem — a clever scheme.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"streamlined\" mean?",
+   "choices": [
+    "harsh; loud.",
+    "a cover or wrap / to cover or wrap.",
+    "to make ineffective.",
+    "simplified; modernized."
+   ],
+   "answer": 3,
+   "explanation": "streamlined — simplified; modernized.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: simplified; modernized.",
+   "choices": [
+    "timorous",
+    "tenuous",
+    "titular",
+    "streamlined"
+   ],
+   "answer": 3,
+   "explanation": "streamlined — simplified; modernized.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"strenuous\" mean?",
+   "choices": [
+    "one devoted to pleasure.",
+    "unemotional.",
+    "requiring lots of energy.",
+    "to smile in a silly way."
+   ],
+   "answer": 2,
+   "explanation": "strenuous — requiring lots of energy.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: requiring lots of energy.",
+   "choices": [
+    "staple",
+    "strenuous",
+    "sparse",
+    "skittish"
+   ],
+   "answer": 1,
+   "explanation": "strenuous — requiring lots of energy.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"stricture\" mean?",
+   "choices": [
+    "one who flatters for self gain.",
+    "marks of shame.",
+    "simple, unadorned, austere.",
+    "a restraint; a criticism."
+   ],
+   "answer": 3,
+   "explanation": "stricture — a restraint; a criticism.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a restraint; a criticism.",
+   "choices": [
+    "storied",
+    "stricture",
+    "staunch",
+    "surly"
+   ],
+   "answer": 1,
+   "explanation": "stricture — a restraint; a criticism.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"strident\" mean?",
+   "choices": [
+    "untidy; sloppy.",
+    "harsh; loud.",
+    "someone who spends wastefully.",
+    "a temporary stay."
+   ],
+   "answer": 1,
+   "explanation": "strident — harsh; loud.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: harsh; loud.",
+   "choices": [
+    "tensile",
+    "strident",
+    "slipshod",
+    "taxonomic"
+   ],
+   "answer": 1,
+   "explanation": "strident — harsh; loud.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"stringent\" mean?",
+   "choices": [
+    "one who flatters for self gain.",
+    "false.",
+    "to weaken or ruin.",
+    "strict."
+   ],
+   "answer": 3,
+   "explanation": "stringent — strict.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: strict.",
+   "choices": [
+    "stolid",
+    "tranquil",
+    "stringent",
+    "sovereign"
+   ],
+   "answer": 2,
+   "explanation": "stringent — strict.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"stultify\" mean?",
+   "choices": [
+    "tricky or sneaky behavior.",
+    "loyal; strong supporter.",
+    "to make ineffective.",
+    "sad, gloomy, resentful."
+   ],
+   "answer": 2,
+   "explanation": "stultify — to make ineffective.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to make ineffective.",
+   "choices": [
+    "stultify",
+    "stolid",
+    "tortuous",
+    "tranquil"
+   ],
+   "answer": 0,
+   "explanation": "stultify — to make ineffective.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"stupefied\" mean?",
+   "choices": [
+    "awesome.",
+    "stunned.",
+    "on the surface.",
+    "sluggish."
+   ],
+   "answer": 1,
+   "explanation": "stupefied — stunned.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: stunned.",
+   "choices": [
+    "surmise",
+    "stupefied",
+    "terse",
+    "storied"
+   ],
+   "answer": 1,
+   "explanation": "stupefied — stunned.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"subjective\" mean?",
+   "choices": [
+    "personal; unaffected by the outside world.",
+    "awesome.",
+    "a little bit.",
+    "combined action that produces mutually helpful results."
+   ],
+   "answer": 0,
+   "explanation": "subjective — personal; unaffected by the outside world.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: personal; unaffected by the outside world.",
+   "choices": [
+    "slovenly",
+    "tortuous",
+    "subjective",
+    "temporal"
+   ],
+   "answer": 2,
+   "explanation": "subjective — personal; unaffected by the outside world.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sublime\" mean?",
+   "choices": [
+    "praised publicly.",
+    "unity, agreement, mutual support.",
+    "sleepy.",
+    "awesome."
+   ],
+   "answer": 3,
+   "explanation": "sublime — awesome.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: awesome.",
+   "choices": [
+    "stigmas",
+    "squalid",
+    "strenuous",
+    "sublime"
+   ],
+   "answer": 3,
+   "explanation": "sublime — awesome.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"subsequent\" mean?",
+   "choices": [
+    "to support with proof or evidence.",
+    "made to prevent overindulgence.",
+    "following, next.",
+    "awesome."
+   ],
+   "answer": 2,
+   "explanation": "subsequent — following, next.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: following, next.",
+   "choices": [
+    "tepid",
+    "subsequent",
+    "tenable",
+    "sumptuary"
+   ],
+   "answer": 1,
+   "explanation": "subsequent — following, next.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"subsidy\" mean?",
+   "choices": [
+    "not talkative.",
+    "government aid to keep a price low.",
+    "to hide or be stealthy.",
+    "giving a summary."
+   ],
+   "answer": 1,
+   "explanation": "subsidy — government aid to keep a price low.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: government aid to keep a price low.",
+   "choices": [
+    "subsidy",
+    "strenuous",
+    "squalid",
+    "sparing"
+   ],
+   "answer": 0,
+   "explanation": "subsidy — government aid to keep a price low.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"substantiate\" mean?",
+   "choices": [
+    "recklessness.",
+    "to stop the flowing of.",
+    "to support with proof or evidence.",
+    "restless; easily frightened."
+   ],
+   "answer": 2,
+   "explanation": "substantiate — to support with proof or evidence.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to support with proof or evidence.",
+   "choices": [
+    "succor",
+    "stringent",
+    "tenable",
+    "substantiate"
+   ],
+   "answer": 3,
+   "explanation": "substantiate — to support with proof or evidence.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"subversive\" mean?",
+   "choices": [
+    "winding.",
+    "one who flatters for self gain.",
+    "seeking to undermine or disturb.",
+    "causing sleep."
+   ],
+   "answer": 2,
+   "explanation": "subversive — seeking to undermine or disturb.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: seeking to undermine or disturb.",
+   "choices": [
+    "sycophant",
+    "timorous",
+    "solidarity",
+    "subversive"
+   ],
+   "answer": 3,
+   "explanation": "subversive — seeking to undermine or disturb.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"subvert\" mean?",
+   "choices": [
+    "to give in to a superior force.",
+    "to weaken or ruin.",
+    "in a foul mood, ill-tempered.",
+    "aid."
+   ],
+   "answer": 1,
+   "explanation": "subvert — to weaken or ruin.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to weaken or ruin.",
+   "choices": [
+    "subvert",
+    "subsidy",
+    "stalwart",
+    "succumb"
+   ],
+   "answer": 0,
+   "explanation": "subvert — to weaken or ruin.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"succor\" mean?",
+   "choices": [
+    "to give in to a superior force.",
+    "concerned for.",
+    "linguistics, use of language.",
+    "aid."
+   ],
+   "answer": 3,
+   "explanation": "succor — aid.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: aid.",
+   "choices": [
+    "succor",
+    "slothful",
+    "skulk",
+    "taciturn"
+   ],
+   "answer": 0,
+   "explanation": "succor — aid.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"succumb\" mean?",
+   "choices": [
+    "giving a summary.",
+    "unity, agreement, mutual support.",
+    "to give in to a superior force.",
+    "seeking to undermine or disturb."
+   ],
+   "answer": 2,
+   "explanation": "succumb — to give in to a superior force.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to give in to a superior force.",
+   "choices": [
+    "tensile",
+    "sophomoric",
+    "succumb",
+    "stratagem"
+   ],
+   "answer": 2,
+   "explanation": "succumb — to give in to a superior force.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sullen\" mean?",
+   "choices": [
+    "made to prevent overindulgence.",
+    "linguistics, use of language.",
+    "sad, gloomy, resentful.",
+    "a false statement intended to hurt someone’s reputation."
+   ],
+   "answer": 2,
+   "explanation": "sullen — sad, gloomy, resentful.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: sad, gloomy, resentful.",
+   "choices": [
+    "solidarity",
+    "stringent",
+    "sophomoric",
+    "sullen"
+   ],
+   "answer": 3,
+   "explanation": "sullen — sad, gloomy, resentful.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sumptuary\" mean?",
+   "choices": [
+    "unemotional.",
+    "to support with proof or evidence.",
+    "made to prevent overindulgence.",
+    "to weaken or ruin."
+   ],
+   "answer": 2,
+   "explanation": "sumptuary — made to prevent overindulgence.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: made to prevent overindulgence.",
+   "choices": [
+    "squelch",
+    "sumptuary",
+    "subversive",
+    "solipsistic"
+   ],
+   "answer": 1,
+   "explanation": "sumptuary — made to prevent overindulgence.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"superficial\" mean?",
+   "choices": [
+    "on the surface.",
+    "tricky or sneaky behavior.",
+    "a restraint; a criticism.",
+    "a blunder."
+   ],
+   "answer": 0,
+   "explanation": "superficial — on the surface.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: on the surface.",
+   "choices": [
+    "synergy",
+    "timorous",
+    "superficial",
+    "synoptic"
+   ],
+   "answer": 2,
+   "explanation": "superficial — on the surface.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"supplant\" mean?",
+   "choices": [
+    "on the surface.",
+    "calm.",
+    "deceptive reasoning.",
+    "replace."
+   ],
+   "answer": 3,
+   "explanation": "supplant — replace.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: replace.",
+   "choices": [
+    "supplant",
+    "tenable",
+    "strident",
+    "sordid"
+   ],
+   "answer": 0,
+   "explanation": "supplant — replace.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"surly\" mean?",
+   "choices": [
+    "in a foul mood, ill-tempered.",
+    "not using or giving a lot of something.",
+    "false.",
+    "strict."
+   ],
+   "answer": 0,
+   "explanation": "surly — in a foul mood, ill-tempered.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: in a foul mood, ill-tempered.",
+   "choices": [
+    "tenuous",
+    "streamlined",
+    "surly",
+    "sparing"
+   ],
+   "answer": 2,
+   "explanation": "surly — in a foul mood, ill-tempered.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"surmise\" mean?",
+   "choices": [
+    "to guess.",
+    "filthy.",
+    "deceptive reasoning.",
+    "tricky or sneaky behavior."
+   ],
+   "answer": 0,
+   "explanation": "surmise — to guess.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to guess.",
+   "choices": [
+    "sycophant",
+    "sparing",
+    "shrewd",
+    "surmise"
+   ],
+   "answer": 3,
+   "explanation": "surmise — to guess.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"surpassing\" mean?",
+   "choices": [
+    "bad-tempered.",
+    "really, really great.",
+    "to make ineffective.",
+    "concerned for."
+   ],
+   "answer": 1,
+   "explanation": "surpassing — really, really great.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: really, really great.",
+   "choices": [
+    "subversive",
+    "surpassing",
+    "spurious",
+    "statuesque"
+   ],
+   "answer": 1,
+   "explanation": "surpassing — really, really great.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"surreptitious\" mean?",
+   "choices": [
+    "stormy.",
+    "having many curves.",
+    "sneaky or stealthy.",
+    "aid."
+   ],
+   "answer": 2,
+   "explanation": "surreptitious — sneaky or stealthy.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: sneaky or stealthy.",
+   "choices": [
+    "squelch",
+    "surreptitious",
+    "stilted",
+    "stratagem"
+   ],
+   "answer": 1,
+   "explanation": "surreptitious — sneaky or stealthy.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"susceptible\" mean?",
+   "choices": [
+    "to support with proof or evidence.",
+    "easily affected or influenced by something.",
+    "an image or representation of something.",
+    "a clever scheme."
+   ],
+   "answer": 1,
+   "explanation": "susceptible — easily affected or influenced by something.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: easily affected or influenced by something.",
+   "choices": [
+    "slovenly",
+    "susceptible",
+    "spurious",
+    "sovereign"
+   ],
+   "answer": 1,
+   "explanation": "susceptible — easily affected or influenced by something.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"swathe\" mean?",
+   "choices": [
+    "something helpful.",
+    "filthy; foul; morally degraded.",
+    "a cover or wrap / to cover or wrap.",
+    "strict."
+   ],
+   "answer": 2,
+   "explanation": "swathe — a cover or wrap / to cover or wrap.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a cover or wrap / to cover or wrap.",
+   "choices": [
+    "swathe",
+    "tendentious",
+    "surly",
+    "subjective"
+   ],
+   "answer": 0,
+   "explanation": "swathe — a cover or wrap / to cover or wrap.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sybarite\" mean?",
+   "choices": [
+    "relating to a title.",
+    "one devoted to pleasure.",
+    "strict.",
+    "able to be defended; workable."
+   ],
+   "answer": 1,
+   "explanation": "sybarite — one devoted to pleasure.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: one devoted to pleasure.",
+   "choices": [
+    "sycophant",
+    "showy",
+    "subversive",
+    "sybarite"
+   ],
+   "answer": 3,
+   "explanation": "sybarite — one devoted to pleasure.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"sycophant\" mean?",
+   "choices": [
+    "really, really great.",
+    "being extremely self-centered.",
+    "marks of shame.",
+    "one who flatters for self gain."
+   ],
+   "answer": 3,
+   "explanation": "sycophant — one who flatters for self gain.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: one who flatters for self gain.",
+   "choices": [
+    "solidarity",
+    "skittish",
+    "tensile",
+    "sycophant"
+   ],
+   "answer": 3,
+   "explanation": "sycophant — one who flatters for self gain.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"synergy\" mean?",
+   "choices": [
+    "a cover or wrap / to cover or wrap.",
+    "brief and abrupt.",
+    "combined action that produces mutually helpful results.",
+    "strict."
+   ],
+   "answer": 2,
+   "explanation": "synergy — combined action that produces mutually helpful results.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: combined action that produces mutually helpful results.",
+   "choices": [
+    "timorous",
+    "taciturn",
+    "sullen",
+    "synergy"
+   ],
+   "answer": 3,
+   "explanation": "synergy — combined action that produces mutually helpful results.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"synoptic\" mean?",
+   "choices": [
+    "deceptive reasoning.",
+    "attractively tall.",
+    "bad-tempered.",
+    "giving a summary."
+   ],
+   "answer": 3,
+   "explanation": "synoptic — giving a summary.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: giving a summary.",
+   "choices": [
+    "sojourn",
+    "slander",
+    "sublime",
+    "synoptic"
+   ],
+   "answer": 3,
+   "explanation": "synoptic — giving a summary.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"syntax\" mean?",
+   "choices": [
+    "easily affected or influenced by something.",
+    "relating to time.",
+    "linguistics, use of language.",
+    "a long angry speech."
+   ],
+   "answer": 2,
+   "explanation": "syntax — linguistics, use of language.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: linguistics, use of language.",
+   "choices": [
+    "stigmas",
+    "syntax",
+    "soporific",
+    "subjective"
+   ],
+   "answer": 1,
+   "explanation": "syntax — linguistics, use of language.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"taciturn\" mean?",
+   "choices": [
+    "tasty; appealing.",
+    "not talkative.",
+    "deceptive reasoning.",
+    "replace."
+   ],
+   "answer": 1,
+   "explanation": "taciturn — not talkative.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: not talkative.",
+   "choices": [
+    "temporal",
+    "sophomoric",
+    "stringent",
+    "taciturn"
+   ],
+   "answer": 3,
+   "explanation": "taciturn — not talkative.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"tangible\" mean?",
+   "choices": [
+    "able to be touched.",
+    "untidy; sloppy.",
+    "attractively tall.",
+    "a temporary stay."
+   ],
+   "answer": 0,
+   "explanation": "tangible — able to be touched.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: able to be touched.",
+   "choices": [
+    "tangible",
+    "stricture",
+    "temperance",
+    "stolid"
+   ],
+   "answer": 0,
+   "explanation": "tangible — able to be touched.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"taxonomic\" mean?",
+   "choices": [
+    "concerned for.",
+    "related to the process of categorization.",
+    "being extremely self-centered.",
+    "independent."
+   ],
+   "answer": 1,
+   "explanation": "taxonomic — related to the process of categorization.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: related to the process of categorization.",
+   "choices": [
+    "tensile",
+    "strident",
+    "tenuous",
+    "taxonomic"
+   ],
+   "answer": 3,
+   "explanation": "taxonomic — related to the process of categorization.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"temerity\" mean?",
+   "choices": [
+    "stormy.",
+    "restless; easily frightened.",
+    "untidy or promiscuous.",
+    "recklessness."
+   ],
+   "answer": 3,
+   "explanation": "temerity — recklessness.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: recklessness.",
+   "choices": [
+    "sparing",
+    "touted",
+    "shrewd",
+    "temerity"
+   ],
+   "answer": 3,
+   "explanation": "temerity — recklessness.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"temperance\" mean?",
+   "choices": [
+    "to crush or silence.",
+    "filthy; foul; morally degraded.",
+    "moderation.",
+    "untidy or promiscuous."
+   ],
+   "answer": 2,
+   "explanation": "temperance — moderation.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: moderation.",
+   "choices": [
+    "temperance",
+    "soupcon",
+    "skulk",
+    "slothful"
+   ],
+   "answer": 0,
+   "explanation": "temperance — moderation.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"tempestuous\" mean?",
+   "choices": [
+    "false.",
+    "restless; easily frightened.",
+    "stormy.",
+    "having a deep, rich sound."
+   ],
+   "answer": 2,
+   "explanation": "tempestuous — stormy.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: stormy.",
+   "choices": [
+    "sordid",
+    "sumptuary",
+    "stalwart",
+    "tempestuous"
+   ],
+   "answer": 3,
+   "explanation": "tempestuous — stormy.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"temporal\" mean?",
+   "choices": [
+    "not talkative.",
+    "clever.",
+    "relating to time.",
+    "unity, agreement, mutual support."
+   ],
+   "answer": 2,
+   "explanation": "temporal — relating to time.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: relating to time.",
+   "choices": [
+    "titular",
+    "temporal",
+    "tepid",
+    "sinuous"
+   ],
+   "answer": 1,
+   "explanation": "temporal — relating to time.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"tenable\" mean?",
+   "choices": [
+    "immature.",
+    "false.",
+    "able to be defended; workable.",
+    "a clever scheme."
+   ],
+   "answer": 2,
+   "explanation": "tenable — able to be defended; workable.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: able to be defended; workable.",
+   "choices": [
+    "streamlined",
+    "superficial",
+    "skittish",
+    "tenable"
+   ],
+   "answer": 3,
+   "explanation": "tenable — able to be defended; workable.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"tendentious\" mean?",
+   "choices": [
+    "awesome.",
+    "firm; true; strong.",
+    "able to be defended; workable.",
+    "biased."
+   ],
+   "answer": 3,
+   "explanation": "tendentious — biased.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: biased.",
+   "choices": [
+    "statuesque",
+    "sublime",
+    "surpassing",
+    "tendentious"
+   ],
+   "answer": 3,
+   "explanation": "tendentious — biased.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"tensile\" mean?",
+   "choices": [
+    "recklessness.",
+    "marks of shame.",
+    "to make ineffective.",
+    "related to tension."
+   ],
+   "answer": 3,
+   "explanation": "tensile — related to tension.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: related to tension.",
+   "choices": [
+    "sophomoric",
+    "tensile",
+    "tempestuous",
+    "stalwart"
+   ],
+   "answer": 1,
+   "explanation": "tensile — related to tension.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"tenuous\" mean?",
+   "choices": [
+    "sluggish.",
+    "able to be touched.",
+    "firm; true; strong.",
+    "lacking substance or strength."
+   ],
+   "answer": 3,
+   "explanation": "tenuous — lacking substance or strength.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: lacking substance or strength.",
+   "choices": [
+    "terse",
+    "tenuous",
+    "taciturn",
+    "staple"
+   ],
+   "answer": 1,
+   "explanation": "tenuous — lacking substance or strength.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"tepid\" mean?",
+   "choices": [
+    "lukewarm, apathetic.",
+    "praised publicly.",
+    "easily affected or influenced by something.",
+    "harsh; loud."
+   ],
+   "answer": 0,
+   "explanation": "tepid — lukewarm, apathetic.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: lukewarm, apathetic.",
+   "choices": [
+    "temerity",
+    "tortuous",
+    "tepid",
+    "sparse"
+   ],
+   "answer": 2,
+   "explanation": "tepid — lukewarm, apathetic.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"terse\" mean?",
+   "choices": [
+    "concerned for.",
+    "clever.",
+    "brief and abrupt.",
+    "seeking to undermine or disturb."
+   ],
+   "answer": 2,
+   "explanation": "terse — brief and abrupt.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: brief and abrupt.",
+   "choices": [
+    "timorous",
+    "terse",
+    "tonic",
+    "temperance"
+   ],
+   "answer": 1,
+   "explanation": "terse — brief and abrupt.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"timorous\" mean?",
+   "choices": [
+    "having a deep, rich sound.",
+    "loyal; strong supporter.",
+    "lazy.",
+    "fearful."
+   ],
+   "answer": 3,
+   "explanation": "timorous — fearful.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: fearful.",
+   "choices": [
+    "timorous",
+    "temperance",
+    "sycophant",
+    "sparse"
+   ],
+   "answer": 0,
+   "explanation": "timorous — fearful.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"tirade\" mean?",
+   "choices": [
+    "one who flatters for self gain.",
+    "filthy; foul; morally degraded.",
+    "a long angry speech.",
+    "an image or representation of something."
+   ],
+   "answer": 2,
+   "explanation": "tirade — a long angry speech.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a long angry speech.",
+   "choices": [
+    "surly",
+    "sophomoric",
+    "tirade",
+    "sovereign"
+   ],
+   "answer": 2,
+   "explanation": "tirade — a long angry speech.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"titular\" mean?",
+   "choices": [
+    "tricky or sneaky behavior.",
+    "relating to a title.",
+    "seeking to undermine or disturb.",
+    "to quench or satisfy."
+   ],
+   "answer": 1,
+   "explanation": "titular — relating to a title.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: relating to a title.",
+   "choices": [
+    "titular",
+    "soupcon",
+    "spurious",
+    "tortuous"
+   ],
+   "answer": 0,
+   "explanation": "titular — relating to a title.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"tonic\" mean?",
+   "choices": [
+    "lazy.",
+    "something helpful.",
+    "tricky or sneaky behavior.",
+    "in a foul mood, ill-tempered."
+   ],
+   "answer": 1,
+   "explanation": "tonic — something helpful.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: something helpful.",
+   "choices": [
+    "tonic",
+    "stratagem",
+    "stigmas",
+    "susceptible"
+   ],
+   "answer": 0,
+   "explanation": "tonic — something helpful.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"toothsome\" mean?",
+   "choices": [
+    "to crush or silence.",
+    "relating to a title.",
+    "to support with proof or evidence.",
+    "tasty; appealing."
+   ],
+   "answer": 3,
+   "explanation": "toothsome — tasty; appealing.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: tasty; appealing.",
+   "choices": [
+    "touted",
+    "toothsome",
+    "succumb",
+    "subsequent"
+   ],
+   "answer": 1,
+   "explanation": "toothsome — tasty; appealing.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"torpid\" mean?",
+   "choices": [
+    "concerned for.",
+    "an image or representation of something.",
+    "sluggish.",
+    "firm; true; strong."
+   ],
+   "answer": 2,
+   "explanation": "torpid — sluggish.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: sluggish.",
+   "choices": [
+    "torpid",
+    "sybarite",
+    "subvert",
+    "surmise"
+   ],
+   "answer": 0,
+   "explanation": "torpid — sluggish.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"tortuous\" mean?",
+   "choices": [
+    "to guess.",
+    "sleepy.",
+    "careless; sloppy.",
+    "winding."
+   ],
+   "answer": 3,
+   "explanation": "tortuous — winding.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: winding.",
+   "choices": [
+    "streamlined",
+    "tortuous",
+    "stolid",
+    "toothsome"
+   ],
+   "answer": 1,
+   "explanation": "tortuous — winding.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"totalitarian\" mean?",
+   "choices": [
+    "relating to a government with total power.",
+    "able to be touched.",
+    "false.",
+    "lazy."
+   ],
+   "answer": 0,
+   "explanation": "totalitarian — relating to a government with total power.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: relating to a government with total power.",
+   "choices": [
+    "skulduggery",
+    "torpid",
+    "totalitarian",
+    "tranquil"
+   ],
+   "answer": 2,
+   "explanation": "totalitarian — relating to a government with total power.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"touted\" mean?",
+   "choices": [
+    "loyal; strong supporter.",
+    "replace.",
+    "praised publicly.",
+    "to give in to a superior force."
+   ],
+   "answer": 2,
+   "explanation": "touted — praised publicly.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: praised publicly.",
+   "choices": [
+    "sojourn",
+    "touted",
+    "sumptuary",
+    "solicitous"
+   ],
+   "answer": 1,
+   "explanation": "touted — praised publicly.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"tranquil\" mean?",
+   "choices": [
+    "calm.",
+    "strict.",
+    "sleepy.",
+    "lukewarm, apathetic."
+   ],
+   "answer": 0,
+   "explanation": "tranquil — calm.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: calm.",
+   "choices": [
+    "solicitous",
+    "tranquil",
+    "succumb",
+    "totalitarian"
+   ],
+   "answer": 1,
+   "explanation": "tranquil — calm.",
+   "source": "GRE Vocab Capacity · S–T",
+   "topic": "S–T",
+   "topic_n": 1
+  }
+ ]
+}

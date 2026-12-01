@@ -1,0 +1,2804 @@
+{
+ "questions": [
+  {
+   "question": "What does \"ennui\" mean?",
+   "choices": [
+    "to thrive.",
+    "dissatisfaction resulting from boredom.",
+    "intentionally unclear.",
+    "having very picky standards."
+   ],
+   "answer": 1,
+   "explanation": "ennui — dissatisfaction resulting from boredom.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: dissatisfaction resulting from boredom.",
+   "choices": [
+    "expedient",
+    "estranged",
+    "ennui",
+    "exodus"
+   ],
+   "answer": 2,
+   "explanation": "ennui — dissatisfaction resulting from boredom.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"ensorcelled\" mean?",
+   "choices": [
+    "bewitched; enchanted.",
+    "to wipe out.",
+    "present or existing (opposite of extinct).",
+    "not important."
+   ],
+   "answer": 0,
+   "explanation": "ensorcelled — bewitched; enchanted.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: bewitched; enchanted.",
+   "choices": [
+    "ensorcelled",
+    "filial",
+    "extenuating",
+    "fracas"
+   ],
+   "answer": 0,
+   "explanation": "ensorcelled — bewitched; enchanted.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"entitled\" mean?",
+   "choices": [
+    "to praise highly.",
+    "pompous, conceited.",
+    "playfully funny.",
+    "happiness."
+   ],
+   "answer": 1,
+   "explanation": "entitled — pompous, conceited.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: pompous, conceited.",
+   "choices": [
+    "entitled",
+    "forestall",
+    "froward",
+    "exact"
+   ],
+   "answer": 0,
+   "explanation": "entitled — pompous, conceited.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"entreat\" mean?",
+   "choices": [
+    "to act clumsily or ineffectively.",
+    "delicate; heavenly; insubstantial.",
+    "to plead.",
+    "shockingly bad."
+   ],
+   "answer": 2,
+   "explanation": "entreat — to plead.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to plead.",
+   "choices": [
+    "formidable",
+    "entreat",
+    "estimable",
+    "equivocal"
+   ],
+   "answer": 1,
+   "explanation": "entreat — to plead.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"ephemeral\" mean?",
+   "choices": [
+    "to bring to light; to uncover.",
+    "floating debris.",
+    "to take or cut out.",
+    "fleeting; short-lived."
+   ],
+   "answer": 3,
+   "explanation": "ephemeral — fleeting; short-lived.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: fleeting; short-lived.",
+   "choices": [
+    "extraneous",
+    "epitome",
+    "ephemeral",
+    "fleeting"
+   ],
+   "answer": 2,
+   "explanation": "ephemeral — fleeting; short-lived.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"epitome\" mean?",
+   "choices": [
+    "worthy.",
+    "to speak or write about in detail.",
+    "knowledgeable (from studying).",
+    "the purest or best example of something."
+   ],
+   "answer": 3,
+   "explanation": "epitome — the purest or best example of something.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: the purest or best example of something.",
+   "choices": [
+    "extenuating",
+    "feckless",
+    "epitome",
+    "fawning"
+   ],
+   "answer": 2,
+   "explanation": "epitome — the purest or best example of something.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"equivocal\" mean?",
+   "choices": [
+    "intentionally unclear.",
+    "to explain, analyze, or develop an idea.",
+    "stimulus, impetus, flick.",
+    "lucky."
+   ],
+   "answer": 0,
+   "explanation": "equivocal — intentionally unclear.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: intentionally unclear.",
+   "choices": [
+    "ennui",
+    "equivocal",
+    "flouted",
+    "farce"
+   ],
+   "answer": 1,
+   "explanation": "equivocal — intentionally unclear.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"eradicate\" mean?",
+   "choices": [
+    "fleeting; lasting only briefly.",
+    "thrifty; inclined to save money.",
+    "requiring strict attention to detail.",
+    "to wipe out."
+   ],
+   "answer": 3,
+   "explanation": "eradicate — to wipe out.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to wipe out.",
+   "choices": [
+    "eradicate",
+    "fudge",
+    "farce",
+    "estranged"
+   ],
+   "answer": 0,
+   "explanation": "eradicate — to wipe out.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"ersatz\" mean?",
+   "choices": [
+    "made more severe; aggravated.",
+    "being an artificial and inferior substitute.",
+    "to avoid.",
+    "to make up in order to deceive."
+   ],
+   "answer": 1,
+   "explanation": "ersatz — being an artificial and inferior substitute.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: being an artificial and inferior substitute.",
+   "choices": [
+    "eradicate",
+    "fiasco",
+    "ersatz",
+    "forage"
+   ],
+   "answer": 2,
+   "explanation": "ersatz — being an artificial and inferior substitute.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"erstwhile\" mean?",
+   "choices": [
+    "to show great happiness.",
+    "to cleanse.",
+    "to thrive.",
+    "former."
+   ],
+   "answer": 3,
+   "explanation": "erstwhile — former.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: former.",
+   "choices": [
+    "exacerbated",
+    "froward",
+    "florid",
+    "erstwhile"
+   ],
+   "answer": 3,
+   "explanation": "erstwhile — former.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"erudite\" mean?",
+   "choices": [
+    "to overestimate or underestimate, stretch the truth or hyperbolize.",
+    "stimulus, impetus, flick.",
+    "to show great happiness.",
+    "knowledgeable (from studying)."
+   ],
+   "answer": 3,
+   "explanation": "erudite — knowledgeable (from studying).",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: knowledgeable (from studying).",
+   "choices": [
+    "exult",
+    "ferret",
+    "feign",
+    "erudite"
+   ],
+   "answer": 3,
+   "explanation": "erudite — knowledgeable (from studying).",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"eschew\" mean?",
+   "choices": [
+    "known by only a few people.",
+    "to avoid.",
+    "to get rid of completely.",
+    "to decorate."
+   ],
+   "answer": 1,
+   "explanation": "eschew — to avoid.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to avoid.",
+   "choices": [
+    "fleeting",
+    "eschew",
+    "flagrant",
+    "estranged"
+   ],
+   "answer": 1,
+   "explanation": "eschew — to avoid.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"esoteric\" mean?",
+   "choices": [
+    "known by only a few people.",
+    "strongly condemned.",
+    "fleeting; lasting only briefly.",
+    "full of extreme enthusiasm."
+   ],
+   "answer": 0,
+   "explanation": "esoteric — known by only a few people.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: known by only a few people.",
+   "choices": [
+    "forage",
+    "esoteric",
+    "facetious",
+    "exorbitant"
+   ],
+   "answer": 1,
+   "explanation": "esoteric — known by only a few people.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"espouse\" mean?",
+   "choices": [
+    "difficult to please.",
+    "to support or to give loyalty to.",
+    "overly decorated; reddish.",
+    "being an artificial and inferior substitute."
+   ],
+   "answer": 1,
+   "explanation": "espouse — to support or to give loyalty to.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to support or to give loyalty to.",
+   "choices": [
+    "epitome",
+    "espouse",
+    "ensorcelled",
+    "extraneous"
+   ],
+   "answer": 1,
+   "explanation": "espouse — to support or to give loyalty to.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"espy\" mean?",
+   "choices": [
+    "to glimpse; to catch sight of.",
+    "requiring strict attention to detail.",
+    "a fleet of ships.",
+    "bad-smelling."
+   ],
+   "answer": 0,
+   "explanation": "espy — to glimpse; to catch sight of.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to glimpse; to catch sight of.",
+   "choices": [
+    "evanescent",
+    "exculpated",
+    "espy",
+    "finicky"
+   ],
+   "answer": 2,
+   "explanation": "espy — to glimpse; to catch sight of.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"estimable\" mean?",
+   "choices": [
+    "thrifty; inclined to save money.",
+    "being an artificial and inferior substitute.",
+    "worthy.",
+    "a noisy brawl."
+   ],
+   "answer": 2,
+   "explanation": "estimable — worthy.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: worthy.",
+   "choices": [
+    "fabricate",
+    "entitled",
+    "estimable",
+    "extol"
+   ],
+   "answer": 2,
+   "explanation": "estimable — worthy.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"estranged\" mean?",
+   "choices": [
+    "to be friendly with.",
+    "stimulus, impetus, flick.",
+    "to glimpse; to catch sight of.",
+    "separated in a negative way."
+   ],
+   "answer": 3,
+   "explanation": "estranged — separated in a negative way.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: separated in a negative way.",
+   "choices": [
+    "evanescent",
+    "foreground",
+    "espouse",
+    "estranged"
+   ],
+   "answer": 3,
+   "explanation": "estranged — separated in a negative way.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"ethereal\" mean?",
+   "choices": [
+    "fruitful; inventive.",
+    "worthy.",
+    "delicate; heavenly; insubstantial.",
+    "happiness."
+   ],
+   "answer": 2,
+   "explanation": "ethereal — delicate; heavenly; insubstantial.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: delicate; heavenly; insubstantial.",
+   "choices": [
+    "forbearance",
+    "ethereal",
+    "frugal",
+    "exacerbated"
+   ],
+   "answer": 1,
+   "explanation": "ethereal — delicate; heavenly; insubstantial.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"etiolated\" mean?",
+   "choices": [
+    "made pale; weakened.",
+    "tolerant of many different environments.",
+    "to infer, conclude or draw a conclusion based on another observation or fact.",
+    "to cleanse."
+   ],
+   "answer": 0,
+   "explanation": "etiolated — made pale; weakened.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: made pale; weakened.",
+   "choices": [
+    "exacerbated",
+    "etiolated",
+    "flotilla",
+    "expedient"
+   ],
+   "answer": 1,
+   "explanation": "etiolated — made pale; weakened.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"euphemism\" mean?",
+   "choices": [
+    "strongly condemned.",
+    "being an artificial and inferior substitute.",
+    "an inoffensive term used in place of an offensive one.",
+    "to speak or write about in detail."
+   ],
+   "answer": 2,
+   "explanation": "euphemism — an inoffensive term used in place of an offensive one.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: an inoffensive term used in place of an offensive one.",
+   "choices": [
+    "extrapolate",
+    "euphemism",
+    "fallible",
+    "exponent"
+   ],
+   "answer": 1,
+   "explanation": "euphemism — an inoffensive term used in place of an offensive one.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"eurytopic\" mean?",
+   "choices": [
+    "to bring to light; to uncover.",
+    "to delay, hinder, or prevent.",
+    "tolerant of many different environments.",
+    "playfully funny."
+   ],
+   "answer": 2,
+   "explanation": "eurytopic — tolerant of many different environments.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: tolerant of many different environments.",
+   "choices": [
+    "eurytopic",
+    "fudge",
+    "fortuitous",
+    "foment"
+   ],
+   "answer": 0,
+   "explanation": "eurytopic — tolerant of many different environments.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"evanescent\" mean?",
+   "choices": [
+    "to wipe out.",
+    "fleeting; lasting only briefly.",
+    "to bring to light; to uncover.",
+    "separated in a negative way."
+   ],
+   "answer": 1,
+   "explanation": "evanescent — fleeting; lasting only briefly.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: fleeting; lasting only briefly.",
+   "choices": [
+    "evanescent",
+    "feign",
+    "fiasco",
+    "finagled"
+   ],
+   "answer": 0,
+   "explanation": "evanescent — fleeting; lasting only briefly.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"evinced\" mean?",
+   "choices": [
+    "revealed.",
+    "to speak or write about in detail.",
+    "lucky.",
+    "to change or go back and forth."
+   ],
+   "answer": 0,
+   "explanation": "evinced — revealed.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: revealed.",
+   "choices": [
+    "foment",
+    "evinced",
+    "euphemism",
+    "espouse"
+   ],
+   "answer": 1,
+   "explanation": "evinced — revealed.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"exacerbated\" mean?",
+   "choices": [
+    "made more severe; aggravated.",
+    "passion.",
+    "known by only a few people.",
+    "the purest or best example of something."
+   ],
+   "answer": 0,
+   "explanation": "exacerbated — made more severe; aggravated.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: made more severe; aggravated.",
+   "choices": [
+    "ethereal",
+    "fraternize",
+    "finicky",
+    "exacerbated"
+   ],
+   "answer": 3,
+   "explanation": "exacerbated — made more severe; aggravated.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"exact\" mean?",
+   "choices": [
+    "separated in a negative way.",
+    "helpful in a practical way.",
+    "known by only a few people.",
+    "to take."
+   ],
+   "answer": 3,
+   "explanation": "exact — to take.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to take.",
+   "choices": [
+    "espy",
+    "exculpated",
+    "formidable",
+    "exact"
+   ],
+   "answer": 3,
+   "explanation": "exact — to take.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"exacting\" mean?",
+   "choices": [
+    "fruitful; inventive.",
+    "requiring strict attention to detail.",
+    "knowledgeable (from studying).",
+    "strongly condemned."
+   ],
+   "answer": 1,
+   "explanation": "exacting — requiring strict attention to detail.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: requiring strict attention to detail.",
+   "choices": [
+    "exigent",
+    "exacting",
+    "espouse",
+    "ethereal"
+   ],
+   "answer": 1,
+   "explanation": "exacting — requiring strict attention to detail.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"exaggerate\" mean?",
+   "choices": [
+    "confused.",
+    "to overestimate or underestimate, stretch the truth or hyperbolize.",
+    "strength.",
+    "tolerant of many different environments."
+   ],
+   "answer": 1,
+   "explanation": "exaggerate — to overestimate or underestimate, stretch the truth or hyperbolize.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to overestimate or underestimate, stretch the truth or hyperbolize.",
+   "choices": [
+    "fiasco",
+    "extraneous",
+    "espouse",
+    "exaggerate"
+   ],
+   "answer": 3,
+   "explanation": "exaggerate — to overestimate or underestimate, stretch the truth or hyperbolize.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"excise\" mean?",
+   "choices": [
+    "serious, respectable, worthy.",
+    "a disaster.",
+    "to take or cut out.",
+    "present or existing (opposite of extinct)."
+   ],
+   "answer": 2,
+   "explanation": "excise — to take or cut out.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to take or cut out.",
+   "choices": [
+    "expedient",
+    "frugal",
+    "fraternize",
+    "excise"
+   ],
+   "answer": 3,
+   "explanation": "excise — to take or cut out.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"excoriated\" mean?",
+   "choices": [
+    "to fake.",
+    "overly decorated; reddish.",
+    "strongly condemned.",
+    "obtained, often through trickery or indirect methods."
+   ],
+   "answer": 2,
+   "explanation": "excoriated — strongly condemned.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: strongly condemned.",
+   "choices": [
+    "ennui",
+    "excise",
+    "excoriated",
+    "fabricate"
+   ],
+   "answer": 2,
+   "explanation": "excoriated — strongly condemned.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"exculpated\" mean?",
+   "choices": [
+    "excessive.",
+    "cranky.",
+    "a productive result.",
+    "freed from blame."
+   ],
+   "answer": 3,
+   "explanation": "exculpated — freed from blame.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: freed from blame.",
+   "choices": [
+    "exculpated",
+    "fervor",
+    "flourish",
+    "exorbitant"
+   ],
+   "answer": 0,
+   "explanation": "exculpated — freed from blame.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"execrable\" mean?",
+   "choices": [
+    "detestable; awful.",
+    "strength.",
+    "serious, respectable, worthy.",
+    "to delay, hinder, or prevent."
+   ],
+   "answer": 0,
+   "explanation": "execrable — detestable; awful.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: detestable; awful.",
+   "choices": [
+    "flouted",
+    "excise",
+    "exculpated",
+    "execrable"
+   ],
+   "answer": 3,
+   "explanation": "execrable — detestable; awful.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"exigent\" mean?",
+   "choices": [
+    "a fleet of ships.",
+    "requiring immediate and/or significant action.",
+    "to get rid of.",
+    "to encourage the growth of."
+   ],
+   "answer": 1,
+   "explanation": "exigent — requiring immediate and/or significant action.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: requiring immediate and/or significant action.",
+   "choices": [
+    "exculpated",
+    "exigent",
+    "espy",
+    "fanatic"
+   ],
+   "answer": 1,
+   "explanation": "exigent — requiring immediate and/or significant action.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"exodus\" mean?",
+   "choices": [
+    "passion.",
+    "requiring immediate and/or significant action.",
+    "to get rid of.",
+    "the departure of many people."
+   ],
+   "answer": 3,
+   "explanation": "exodus — the departure of many people.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: the departure of many people.",
+   "choices": [
+    "exodus",
+    "flourish",
+    "erstwhile",
+    "fraternize"
+   ],
+   "answer": 0,
+   "explanation": "exodus — the departure of many people.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"exorbitant\" mean?",
+   "choices": [
+    "excessive.",
+    "strongly condemned.",
+    "a noisy brawl.",
+    "obtained, often through trickery or indirect methods."
+   ],
+   "answer": 0,
+   "explanation": "exorbitant — excessive.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: excessive.",
+   "choices": [
+    "fecund",
+    "excoriated",
+    "exorbitant",
+    "expurgate"
+   ],
+   "answer": 2,
+   "explanation": "exorbitant — excessive.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"expatiate\" mean?",
+   "choices": [
+    "requiring strict attention to detail.",
+    "weak; worthless; irresponsible.",
+    "to speak or write about in detail.",
+    "one who has moved to a foreign country."
+   ],
+   "answer": 2,
+   "explanation": "expatiate — to speak or write about in detail.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to speak or write about in detail.",
+   "choices": [
+    "erstwhile",
+    "fatuous",
+    "expatiate",
+    "exult"
+   ],
+   "answer": 2,
+   "explanation": "expatiate — to speak or write about in detail.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"expatriate\" mean?",
+   "choices": [
+    "obtained, often through trickery or indirect methods.",
+    "tolerant of many different environments.",
+    "treated without respect.",
+    "one who has moved to a foreign country."
+   ],
+   "answer": 3,
+   "explanation": "expatriate — one who has moved to a foreign country.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: one who has moved to a foreign country.",
+   "choices": [
+    "expatriate",
+    "fastidious",
+    "eschew",
+    "frugal"
+   ],
+   "answer": 0,
+   "explanation": "expatriate — one who has moved to a foreign country.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"expedient\" mean?",
+   "choices": [
+    "intentionally unclear.",
+    "helpful in a practical way.",
+    "delicate; heavenly; insubstantial.",
+    "playfully funny."
+   ],
+   "answer": 1,
+   "explanation": "expedient — helpful in a practical way.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: helpful in a practical way.",
+   "choices": [
+    "erstwhile",
+    "expedient",
+    "fallible",
+    "facetious"
+   ],
+   "answer": 1,
+   "explanation": "expedient — helpful in a practical way.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"explicate\" mean?",
+   "choices": [
+    "requiring strict attention to detail.",
+    "one who has moved to a foreign country.",
+    "a productive result.",
+    "to explain, analyze, or develop an idea."
+   ],
+   "answer": 3,
+   "explanation": "explicate — to explain, analyze, or develop an idea.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to explain, analyze, or develop an idea.",
+   "choices": [
+    "explicate",
+    "festoon",
+    "entreat",
+    "fetid"
+   ],
+   "answer": 0,
+   "explanation": "explicate — to explain, analyze, or develop an idea.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"exponent\" mean?",
+   "choices": [
+    "a supporter of something.",
+    "to get rid of completely.",
+    "present or existing (opposite of extinct).",
+    "playfully funny."
+   ],
+   "answer": 0,
+   "explanation": "exponent — a supporter of something.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a supporter of something.",
+   "choices": [
+    "fitful",
+    "finagled",
+    "exponent",
+    "excoriated"
+   ],
+   "answer": 2,
+   "explanation": "exponent — a supporter of something.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"expunge\" mean?",
+   "choices": [
+    "v: to search for food, n: food, a search.",
+    "thrifty; inclined to save money.",
+    "to get rid of.",
+    "to act clumsily or ineffectively."
+   ],
+   "answer": 2,
+   "explanation": "expunge — to get rid of.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to get rid of.",
+   "choices": [
+    "exacting",
+    "expunge",
+    "entreat",
+    "extirpate"
+   ],
+   "answer": 1,
+   "explanation": "expunge — to get rid of.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"expurgate\" mean?",
+   "choices": [
+    "to cleanse.",
+    "a noisy brawl.",
+    "revealed.",
+    "to take."
+   ],
+   "answer": 0,
+   "explanation": "expurgate — to cleanse.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to cleanse.",
+   "choices": [
+    "fluctuate",
+    "foible",
+    "fecund",
+    "expurgate"
+   ],
+   "answer": 3,
+   "explanation": "expurgate — to cleanse.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"extant\" mean?",
+   "choices": [
+    "stubbornly disobedient.",
+    "obtained, often through trickery or indirect methods.",
+    "to get rid of.",
+    "present or existing (opposite of extinct)."
+   ],
+   "answer": 3,
+   "explanation": "extant — present or existing (opposite of extinct).",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: present or existing (opposite of extinct).",
+   "choices": [
+    "estranged",
+    "extant",
+    "filial",
+    "fractious"
+   ],
+   "answer": 1,
+   "explanation": "extant — present or existing (opposite of extinct).",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"extemporaneous\" mean?",
+   "choices": [
+    "to delay, hinder, or prevent.",
+    "known by only a few people.",
+    "done without preparation.",
+    "v: to search for food, n: food, a search."
+   ],
+   "answer": 2,
+   "explanation": "extemporaneous — done without preparation.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: done without preparation.",
+   "choices": [
+    "ferret",
+    "extemporaneous",
+    "extant",
+    "fortuitous"
+   ],
+   "answer": 1,
+   "explanation": "extemporaneous — done without preparation.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"extenuating\" mean?",
+   "choices": [
+    "bewitched; enchanted.",
+    "to take or cut out.",
+    "weak; worthless; irresponsible.",
+    "less serious due to a partial excuse."
+   ],
+   "answer": 3,
+   "explanation": "extenuating — less serious due to a partial excuse.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: less serious due to a partial excuse.",
+   "choices": [
+    "euphemism",
+    "feign",
+    "eradicate",
+    "extenuating"
+   ],
+   "answer": 3,
+   "explanation": "extenuating — less serious due to a partial excuse.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"extirpate\" mean?",
+   "choices": [
+    "to bring to light; to uncover.",
+    "difficult to please.",
+    "to get rid of completely.",
+    "a fleet of ships."
+   ],
+   "answer": 2,
+   "explanation": "extirpate — to get rid of completely.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to get rid of completely.",
+   "choices": [
+    "extirpate",
+    "flouted",
+    "fiasco",
+    "fruition"
+   ],
+   "answer": 0,
+   "explanation": "extirpate — to get rid of completely.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"extol\" mean?",
+   "choices": [
+    "to praise highly.",
+    "confused.",
+    "requiring immediate and/or significant action.",
+    "fleeting; short-lived."
+   ],
+   "answer": 0,
+   "explanation": "extol — to praise highly.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to praise highly.",
+   "choices": [
+    "fitful",
+    "extol",
+    "eurytopic",
+    "felicity"
+   ],
+   "answer": 1,
+   "explanation": "extol — to praise highly.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"extraneous\" mean?",
+   "choices": [
+    "fruitful; inventive.",
+    "passion.",
+    "obscure; murky; dark.",
+    "not important."
+   ],
+   "answer": 3,
+   "explanation": "extraneous — not important.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: not important.",
+   "choices": [
+    "flummoxed",
+    "extirpate",
+    "extraneous",
+    "epitome"
+   ],
+   "answer": 2,
+   "explanation": "extraneous — not important.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"extrapolate\" mean?",
+   "choices": [
+    "detestable; awful.",
+    "requiring strict attention to detail.",
+    "full of extreme enthusiasm.",
+    "to infer, conclude or draw a conclusion based on another observation or fact."
+   ],
+   "answer": 3,
+   "explanation": "extrapolate — to infer, conclude or draw a conclusion based on another observation or fact.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to infer, conclude or draw a conclusion based on another observation or fact.",
+   "choices": [
+    "extrapolate",
+    "exponent",
+    "foible",
+    "fillip"
+   ],
+   "answer": 0,
+   "explanation": "extrapolate — to infer, conclude or draw a conclusion based on another observation or fact.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"exult\" mean?",
+   "choices": [
+    "to show great happiness.",
+    "cranky.",
+    "thrifty; inclined to save money.",
+    "having very picky standards."
+   ],
+   "answer": 0,
+   "explanation": "exult — to show great happiness.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to show great happiness.",
+   "choices": [
+    "ennui",
+    "frenetic",
+    "execrable",
+    "exult"
+   ],
+   "answer": 3,
+   "explanation": "exult — to show great happiness.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"fabricate\" mean?",
+   "choices": [
+    "dissatisfaction resulting from boredom.",
+    "to make up in order to deceive.",
+    "stimulus, impetus, flick.",
+    "requiring immediate and/or significant action."
+   ],
+   "answer": 1,
+   "explanation": "fabricate — to make up in order to deceive.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to make up in order to deceive.",
+   "choices": [
+    "flotilla",
+    "extol",
+    "fabricate",
+    "espy"
+   ],
+   "answer": 2,
+   "explanation": "fabricate — to make up in order to deceive.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"facetious\" mean?",
+   "choices": [
+    "passion.",
+    "to explain, analyze, or develop an idea.",
+    "overly decorated; reddish.",
+    "playfully funny."
+   ],
+   "answer": 3,
+   "explanation": "facetious — playfully funny.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: playfully funny.",
+   "choices": [
+    "facetious",
+    "etiolated",
+    "espy",
+    "foible"
+   ],
+   "answer": 0,
+   "explanation": "facetious — playfully funny.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"fallible\" mean?",
+   "choices": [
+    "capable of making an error.",
+    "stubbornly disobedient.",
+    "to be friendly with.",
+    "fruitful; inventive."
+   ],
+   "answer": 0,
+   "explanation": "fallible — capable of making an error.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: capable of making an error.",
+   "choices": [
+    "excoriated",
+    "fallible",
+    "foible",
+    "eschew"
+   ],
+   "answer": 1,
+   "explanation": "fallible — capable of making an error.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"fanatic\" mean?",
+   "choices": [
+    "full of extreme enthusiasm.",
+    "a noisy brawl.",
+    "helpful in a practical way.",
+    "kissing up to."
+   ],
+   "answer": 0,
+   "explanation": "fanatic — full of extreme enthusiasm.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: full of extreme enthusiasm.",
+   "choices": [
+    "fanatic",
+    "ennui",
+    "formidable",
+    "epitome"
+   ],
+   "answer": 0,
+   "explanation": "fanatic — full of extreme enthusiasm.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"farce\" mean?",
+   "choices": [
+    "a comical, unrealistic, mocking display or show.",
+    "to plead.",
+    "less serious due to a partial excuse.",
+    "full of extreme enthusiasm."
+   ],
+   "answer": 0,
+   "explanation": "farce — a comical, unrealistic, mocking display or show.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a comical, unrealistic, mocking display or show.",
+   "choices": [
+    "exacting",
+    "farce",
+    "fracas",
+    "extraneous"
+   ],
+   "answer": 1,
+   "explanation": "farce — a comical, unrealistic, mocking display or show.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"fastidious\" mean?",
+   "choices": [
+    "a supporter of something.",
+    "a noisy brawl.",
+    "to show great happiness.",
+    "having very picky standards."
+   ],
+   "answer": 3,
+   "explanation": "fastidious — having very picky standards.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: having very picky standards.",
+   "choices": [
+    "estimable",
+    "fastidious",
+    "felicity",
+    "euphemism"
+   ],
+   "answer": 1,
+   "explanation": "fastidious — having very picky standards.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"fatuous\" mean?",
+   "choices": [
+    "made more severe; aggravated.",
+    "treated without respect.",
+    "lazily foolish.",
+    "serious, respectable, worthy."
+   ],
+   "answer": 2,
+   "explanation": "fatuous — lazily foolish.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: lazily foolish.",
+   "choices": [
+    "execrable",
+    "fudge",
+    "expurgate",
+    "fatuous"
+   ],
+   "answer": 3,
+   "explanation": "fatuous — lazily foolish.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"fawning\" mean?",
+   "choices": [
+    "dissatisfaction resulting from boredom.",
+    "capable of making an error.",
+    "kissing up to.",
+    "knowledgeable (from studying)."
+   ],
+   "answer": 2,
+   "explanation": "fawning — kissing up to.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: kissing up to.",
+   "choices": [
+    "entreat",
+    "fawning",
+    "fluctuate",
+    "extol"
+   ],
+   "answer": 1,
+   "explanation": "fawning — kissing up to.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"feckless\" mean?",
+   "choices": [
+    "bad-smelling.",
+    "intentionally unclear.",
+    "weak; worthless; irresponsible.",
+    "a productive result."
+   ],
+   "answer": 2,
+   "explanation": "feckless — weak; worthless; irresponsible.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: weak; worthless; irresponsible.",
+   "choices": [
+    "eurytopic",
+    "feckless",
+    "exaggerate",
+    "farce"
+   ],
+   "answer": 1,
+   "explanation": "feckless — weak; worthless; irresponsible.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"fecund\" mean?",
+   "choices": [
+    "v: to search for food, n: food, a search.",
+    "a disaster.",
+    "to avoid.",
+    "fruitful; inventive."
+   ],
+   "answer": 3,
+   "explanation": "fecund — fruitful; inventive.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: fruitful; inventive.",
+   "choices": [
+    "forage",
+    "fecund",
+    "fitful",
+    "fanatic"
+   ],
+   "answer": 1,
+   "explanation": "fecund — fruitful; inventive.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"feign\" mean?",
+   "choices": [
+    "to show great happiness.",
+    "weak; worthless; irresponsible.",
+    "to fake.",
+    "intentionally unclear."
+   ],
+   "answer": 2,
+   "explanation": "feign — to fake.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to fake.",
+   "choices": [
+    "exculpated",
+    "feign",
+    "flagrant",
+    "entreat"
+   ],
+   "answer": 1,
+   "explanation": "feign — to fake.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"felicity\" mean?",
+   "choices": [
+    "to overestimate or underestimate, stretch the truth or hyperbolize.",
+    "less serious due to a partial excuse.",
+    "happiness.",
+    "to glimpse; to catch sight of."
+   ],
+   "answer": 2,
+   "explanation": "felicity — happiness.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: happiness.",
+   "choices": [
+    "fitful",
+    "fleeting",
+    "felicity",
+    "eschew"
+   ],
+   "answer": 2,
+   "explanation": "felicity — happiness.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"ferret\" mean?",
+   "choices": [
+    "to make up in order to deceive.",
+    "thrifty; inclined to save money.",
+    "patience; tolerance.",
+    "to bring to light; to uncover."
+   ],
+   "answer": 3,
+   "explanation": "ferret — to bring to light; to uncover.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to bring to light; to uncover.",
+   "choices": [
+    "fastidious",
+    "evanescent",
+    "equivocal",
+    "ferret"
+   ],
+   "answer": 3,
+   "explanation": "ferret — to bring to light; to uncover.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"fervor\" mean?",
+   "choices": [
+    "irregular; intermittent.",
+    "passion.",
+    "tolerant of many different environments.",
+    "to speak or write about in detail."
+   ],
+   "answer": 1,
+   "explanation": "fervor — passion.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: passion.",
+   "choices": [
+    "foreground",
+    "evinced",
+    "exact",
+    "fervor"
+   ],
+   "answer": 3,
+   "explanation": "fervor — passion.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"festoon\" mean?",
+   "choices": [
+    "to get rid of.",
+    "to make up in order to deceive.",
+    "lucky.",
+    "to decorate."
+   ],
+   "answer": 3,
+   "explanation": "festoon — to decorate.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to decorate.",
+   "choices": [
+    "festoon",
+    "fallible",
+    "entitled",
+    "expunge"
+   ],
+   "answer": 0,
+   "explanation": "festoon — to decorate.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"fetid\" mean?",
+   "choices": [
+    "to act clumsily or ineffectively.",
+    "bad-smelling.",
+    "difficult to please.",
+    "to support or to give loyalty to."
+   ],
+   "answer": 1,
+   "explanation": "fetid — bad-smelling.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: bad-smelling.",
+   "choices": [
+    "farce",
+    "eschew",
+    "ensorcelled",
+    "fetid"
+   ],
+   "answer": 3,
+   "explanation": "fetid — bad-smelling.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"fiasco\" mean?",
+   "choices": [
+    "a disaster.",
+    "a comical, unrealistic, mocking display or show.",
+    "to fake.",
+    "to highlight."
+   ],
+   "answer": 0,
+   "explanation": "fiasco — a disaster.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a disaster.",
+   "choices": [
+    "extant",
+    "ennui",
+    "fiasco",
+    "exaggerate"
+   ],
+   "answer": 2,
+   "explanation": "fiasco — a disaster.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"filial\" mean?",
+   "choices": [
+    "former.",
+    "like a son or daughter.",
+    "to show great happiness.",
+    "to fake or falsify."
+   ],
+   "answer": 1,
+   "explanation": "filial — like a son or daughter.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: like a son or daughter.",
+   "choices": [
+    "filial",
+    "flourish",
+    "eschew",
+    "fiasco"
+   ],
+   "answer": 0,
+   "explanation": "filial — like a son or daughter.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"fillip\" mean?",
+   "choices": [
+    "an inoffensive term used in place of an offensive one.",
+    "confused.",
+    "stimulus, impetus, flick.",
+    "full of extreme enthusiasm."
+   ],
+   "answer": 2,
+   "explanation": "fillip — stimulus, impetus, flick.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: stimulus, impetus, flick.",
+   "choices": [
+    "fillip",
+    "expurgate",
+    "fruition",
+    "fallible"
+   ],
+   "answer": 0,
+   "explanation": "fillip — stimulus, impetus, flick.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"finagled\" mean?",
+   "choices": [
+    "to plead.",
+    "obtained, often through trickery or indirect methods.",
+    "strongly condemned.",
+    "shockingly bad."
+   ],
+   "answer": 1,
+   "explanation": "finagled — obtained, often through trickery or indirect methods.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: obtained, often through trickery or indirect methods.",
+   "choices": [
+    "exaggerate",
+    "espy",
+    "finagled",
+    "epitome"
+   ],
+   "answer": 2,
+   "explanation": "finagled — obtained, often through trickery or indirect methods.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"finicky\" mean?",
+   "choices": [
+    "knowledgeable (from studying).",
+    "to get rid of completely.",
+    "the departure of many people.",
+    "difficult to please."
+   ],
+   "answer": 3,
+   "explanation": "finicky — difficult to please.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: difficult to please.",
+   "choices": [
+    "finicky",
+    "ensorcelled",
+    "estimable",
+    "foible"
+   ],
+   "answer": 0,
+   "explanation": "finicky — difficult to please.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"fitful\" mean?",
+   "choices": [
+    "to explain, analyze, or develop an idea.",
+    "irregular; intermittent.",
+    "shockingly bad.",
+    "delicate; heavenly; insubstantial."
+   ],
+   "answer": 1,
+   "explanation": "fitful — irregular; intermittent.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: irregular; intermittent.",
+   "choices": [
+    "fitful",
+    "foible",
+    "fecund",
+    "fortuitous"
+   ],
+   "answer": 0,
+   "explanation": "fitful — irregular; intermittent.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"flagrant\" mean?",
+   "choices": [
+    "shockingly bad.",
+    "the purest or best example of something.",
+    "kissing up to.",
+    "difficult to please."
+   ],
+   "answer": 0,
+   "explanation": "flagrant — shockingly bad.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: shockingly bad.",
+   "choices": [
+    "exodus",
+    "flagrant",
+    "finicky",
+    "exact"
+   ],
+   "answer": 1,
+   "explanation": "flagrant — shockingly bad.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"fleeting\" mean?",
+   "choices": [
+    "the purest or best example of something.",
+    "lacking respect or seriousness.",
+    "short-lived.",
+    "freed from blame."
+   ],
+   "answer": 2,
+   "explanation": "fleeting — short-lived.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: short-lived.",
+   "choices": [
+    "fracas",
+    "fleeting",
+    "extraneous",
+    "fanatic"
+   ],
+   "answer": 1,
+   "explanation": "fleeting — short-lived.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"flippant\" mean?",
+   "choices": [
+    "to delay, hinder, or prevent.",
+    "lacking respect or seriousness.",
+    "less serious due to a partial excuse.",
+    "dissatisfaction resulting from boredom."
+   ],
+   "answer": 1,
+   "explanation": "flippant — lacking respect or seriousness.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: lacking respect or seriousness.",
+   "choices": [
+    "forage",
+    "flippant",
+    "fetid",
+    "ersatz"
+   ],
+   "answer": 1,
+   "explanation": "flippant — lacking respect or seriousness.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"florid\" mean?",
+   "choices": [
+    "overly decorated; reddish.",
+    "obscure; murky; dark.",
+    "to avoid.",
+    "shockingly bad."
+   ],
+   "answer": 0,
+   "explanation": "florid — overly decorated; reddish.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: overly decorated; reddish.",
+   "choices": [
+    "flippant",
+    "euphemism",
+    "florid",
+    "exodus"
+   ],
+   "answer": 2,
+   "explanation": "florid — overly decorated; reddish.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"flotilla\" mean?",
+   "choices": [
+    "a fleet of ships.",
+    "to highlight.",
+    "to cleanse.",
+    "dissatisfaction resulting from boredom."
+   ],
+   "answer": 0,
+   "explanation": "flotilla — a fleet of ships.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a fleet of ships.",
+   "choices": [
+    "flotilla",
+    "fetid",
+    "fallible",
+    "exorbitant"
+   ],
+   "answer": 0,
+   "explanation": "flotilla — a fleet of ships.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"flotsam\" mean?",
+   "choices": [
+    "requiring immediate and/or significant action.",
+    "to fake or falsify.",
+    "floating debris.",
+    "confused."
+   ],
+   "answer": 2,
+   "explanation": "flotsam — floating debris.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: floating debris.",
+   "choices": [
+    "fecund",
+    "flotsam",
+    "fortitude",
+    "fervor"
+   ],
+   "answer": 1,
+   "explanation": "flotsam — floating debris.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"flounder\" mean?",
+   "choices": [
+    "to act clumsily or ineffectively.",
+    "confused.",
+    "to take or cut out.",
+    "one who has moved to a foreign country."
+   ],
+   "answer": 0,
+   "explanation": "flounder — to act clumsily or ineffectively.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to act clumsily or ineffectively.",
+   "choices": [
+    "flourish",
+    "fortitude",
+    "flounder",
+    "ethereal"
+   ],
+   "answer": 2,
+   "explanation": "flounder — to act clumsily or ineffectively.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"flourish\" mean?",
+   "choices": [
+    "to thrive.",
+    "floating debris.",
+    "to explain, analyze, or develop an idea.",
+    "to decorate."
+   ],
+   "answer": 0,
+   "explanation": "flourish — to thrive.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to thrive.",
+   "choices": [
+    "flourish",
+    "fortitude",
+    "espy",
+    "flotilla"
+   ],
+   "answer": 0,
+   "explanation": "flourish — to thrive.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"flouted\" mean?",
+   "choices": [
+    "to explain, analyze, or develop an idea.",
+    "treated without respect.",
+    "a supporter of something.",
+    "to bring to light; to uncover."
+   ],
+   "answer": 1,
+   "explanation": "flouted — treated without respect.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: treated without respect.",
+   "choices": [
+    "fawning",
+    "flouted",
+    "expunge",
+    "fatuous"
+   ],
+   "answer": 1,
+   "explanation": "flouted — treated without respect.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"fluctuate\" mean?",
+   "choices": [
+    "knowledgeable (from studying).",
+    "to change or go back and forth.",
+    "done without preparation.",
+    "short-lived."
+   ],
+   "answer": 1,
+   "explanation": "fluctuate — to change or go back and forth.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to change or go back and forth.",
+   "choices": [
+    "etiolated",
+    "exigent",
+    "facetious",
+    "fluctuate"
+   ],
+   "answer": 3,
+   "explanation": "fluctuate — to change or go back and forth.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"flummoxed\" mean?",
+   "choices": [
+    "to wipe out.",
+    "patience; tolerance.",
+    "confused.",
+    "excessive."
+   ],
+   "answer": 2,
+   "explanation": "flummoxed — confused.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: confused.",
+   "choices": [
+    "flummoxed",
+    "extenuating",
+    "expatriate",
+    "fracas"
+   ],
+   "answer": 0,
+   "explanation": "flummoxed — confused.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"foible\" mean?",
+   "choices": [
+    "bewitched; enchanted.",
+    "being an artificial and inferior substitute.",
+    "to avoid.",
+    "a minor weakness of character."
+   ],
+   "answer": 3,
+   "explanation": "foible — a minor weakness of character.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a minor weakness of character.",
+   "choices": [
+    "exult",
+    "foible",
+    "extol",
+    "evinced"
+   ],
+   "answer": 1,
+   "explanation": "foible — a minor weakness of character.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"foment\" mean?",
+   "choices": [
+    "to encourage the growth of.",
+    "to overestimate or underestimate, stretch the truth or hyperbolize.",
+    "serious, respectable, worthy.",
+    "lacking respect or seriousness."
+   ],
+   "answer": 0,
+   "explanation": "foment — to encourage the growth of.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to encourage the growth of.",
+   "choices": [
+    "foment",
+    "finicky",
+    "exculpated",
+    "flummoxed"
+   ],
+   "answer": 0,
+   "explanation": "foment — to encourage the growth of.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"forage\" mean?",
+   "choices": [
+    "v: to search for food, n: food, a search.",
+    "a productive result.",
+    "strength.",
+    "to take."
+   ],
+   "answer": 0,
+   "explanation": "forage — v: to search for food, n: food, a search.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: v: to search for food, n: food, a search.",
+   "choices": [
+    "flounder",
+    "frenetic",
+    "extenuating",
+    "forage"
+   ],
+   "answer": 3,
+   "explanation": "forage — v: to search for food, n: food, a search.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"forbearance\" mean?",
+   "choices": [
+    "patience; tolerance.",
+    "to plead.",
+    "to wipe out.",
+    "to show great happiness."
+   ],
+   "answer": 0,
+   "explanation": "forbearance — patience; tolerance.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: patience; tolerance.",
+   "choices": [
+    "forbearance",
+    "estranged",
+    "fleeting",
+    "foible"
+   ],
+   "answer": 0,
+   "explanation": "forbearance — patience; tolerance.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"foreground\" mean?",
+   "choices": [
+    "to get rid of completely.",
+    "passion.",
+    "to highlight.",
+    "shockingly bad."
+   ],
+   "answer": 2,
+   "explanation": "foreground — to highlight.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to highlight.",
+   "choices": [
+    "expatiate",
+    "fudge",
+    "foreground",
+    "fitful"
+   ],
+   "answer": 2,
+   "explanation": "foreground — to highlight.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"forestall\" mean?",
+   "choices": [
+    "serious, respectable, worthy.",
+    "to delay, hinder, or prevent.",
+    "delicate; heavenly; insubstantial.",
+    "tolerant of many different environments."
+   ],
+   "answer": 1,
+   "explanation": "forestall — to delay, hinder, or prevent.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to delay, hinder, or prevent.",
+   "choices": [
+    "euphemism",
+    "expurgate",
+    "forestall",
+    "expunge"
+   ],
+   "answer": 2,
+   "explanation": "forestall — to delay, hinder, or prevent.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"formidable\" mean?",
+   "choices": [
+    "the departure of many people.",
+    "to overestimate or underestimate, stretch the truth or hyperbolize.",
+    "serious, respectable, worthy.",
+    "confused."
+   ],
+   "answer": 2,
+   "explanation": "formidable — serious, respectable, worthy.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: serious, respectable, worthy.",
+   "choices": [
+    "formidable",
+    "expatriate",
+    "froward",
+    "fillip"
+   ],
+   "answer": 0,
+   "explanation": "formidable — serious, respectable, worthy.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"fortitude\" mean?",
+   "choices": [
+    "wildly excited or active.",
+    "an inoffensive term used in place of an offensive one.",
+    "less serious due to a partial excuse.",
+    "strength."
+   ],
+   "answer": 3,
+   "explanation": "fortitude — strength.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: strength.",
+   "choices": [
+    "fanatic",
+    "fortitude",
+    "espouse",
+    "festoon"
+   ],
+   "answer": 1,
+   "explanation": "fortitude — strength.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"fortuitous\" mean?",
+   "choices": [
+    "excessive.",
+    "lucky.",
+    "one who has moved to a foreign country.",
+    "a minor weakness of character."
+   ],
+   "answer": 1,
+   "explanation": "fortuitous — lucky.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: lucky.",
+   "choices": [
+    "extraneous",
+    "fallible",
+    "fortuitous",
+    "extirpate"
+   ],
+   "answer": 2,
+   "explanation": "fortuitous — lucky.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"fracas\" mean?",
+   "choices": [
+    "a noisy brawl.",
+    "one who has moved to a foreign country.",
+    "done without preparation.",
+    "obtained, often through trickery or indirect methods."
+   ],
+   "answer": 0,
+   "explanation": "fracas — a noisy brawl.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a noisy brawl.",
+   "choices": [
+    "farce",
+    "fervor",
+    "fracas",
+    "extraneous"
+   ],
+   "answer": 2,
+   "explanation": "fracas — a noisy brawl.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"fractious\" mean?",
+   "choices": [
+    "to highlight.",
+    "to glimpse; to catch sight of.",
+    "to wipe out.",
+    "cranky."
+   ],
+   "answer": 3,
+   "explanation": "fractious — cranky.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: cranky.",
+   "choices": [
+    "fleeting",
+    "ensorcelled",
+    "fractious",
+    "feckless"
+   ],
+   "answer": 2,
+   "explanation": "fractious — cranky.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"fraternize\" mean?",
+   "choices": [
+    "confused.",
+    "requiring strict attention to detail.",
+    "to thrive.",
+    "to be friendly with."
+   ],
+   "answer": 3,
+   "explanation": "fraternize — to be friendly with.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to be friendly with.",
+   "choices": [
+    "fraternize",
+    "equivocal",
+    "evanescent",
+    "espouse"
+   ],
+   "answer": 0,
+   "explanation": "fraternize — to be friendly with.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"frenetic\" mean?",
+   "choices": [
+    "wildly excited or active.",
+    "to infer, conclude or draw a conclusion based on another observation or fact.",
+    "pompous, conceited.",
+    "to encourage the growth of."
+   ],
+   "answer": 0,
+   "explanation": "frenetic — wildly excited or active.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: wildly excited or active.",
+   "choices": [
+    "exact",
+    "frenetic",
+    "forbearance",
+    "fallible"
+   ],
+   "answer": 1,
+   "explanation": "frenetic — wildly excited or active.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"froward\" mean?",
+   "choices": [
+    "made more severe; aggravated.",
+    "stubbornly disobedient.",
+    "to show great happiness.",
+    "short-lived."
+   ],
+   "answer": 1,
+   "explanation": "froward — stubbornly disobedient.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: stubbornly disobedient.",
+   "choices": [
+    "foment",
+    "fervor",
+    "froward",
+    "fruition"
+   ],
+   "answer": 2,
+   "explanation": "froward — stubbornly disobedient.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"frugal\" mean?",
+   "choices": [
+    "to fake or falsify.",
+    "fruitful; inventive.",
+    "a disaster.",
+    "thrifty; inclined to save money."
+   ],
+   "answer": 3,
+   "explanation": "frugal — thrifty; inclined to save money.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: thrifty; inclined to save money.",
+   "choices": [
+    "flourish",
+    "forbearance",
+    "frugal",
+    "fastidious"
+   ],
+   "answer": 2,
+   "explanation": "frugal — thrifty; inclined to save money.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"fruition\" mean?",
+   "choices": [
+    "a productive result.",
+    "a minor weakness of character.",
+    "serious, respectable, worthy.",
+    "to explain, analyze, or develop an idea."
+   ],
+   "answer": 0,
+   "explanation": "fruition — a productive result.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a productive result.",
+   "choices": [
+    "exorbitant",
+    "execrable",
+    "fruition",
+    "finagled"
+   ],
+   "answer": 2,
+   "explanation": "fruition — a productive result.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"fudge\" mean?",
+   "choices": [
+    "lucky.",
+    "to fake or falsify.",
+    "separated in a negative way.",
+    "to praise highly."
+   ],
+   "answer": 1,
+   "explanation": "fudge — to fake or falsify.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to fake or falsify.",
+   "choices": [
+    "fudge",
+    "fetid",
+    "forbearance",
+    "extenuating"
+   ],
+   "answer": 0,
+   "explanation": "fudge — to fake or falsify.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"fuliginous\" mean?",
+   "choices": [
+    "shockingly bad.",
+    "known by only a few people.",
+    "obscure; murky; dark.",
+    "to avoid."
+   ],
+   "answer": 2,
+   "explanation": "fuliginous — obscure; murky; dark.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: obscure; murky; dark.",
+   "choices": [
+    "extemporaneous",
+    "estranged",
+    "fuliginous",
+    "espy"
+   ],
+   "answer": 2,
+   "explanation": "fuliginous — obscure; murky; dark.",
+   "source": "GRE Vocab Capacity · E–F",
+   "topic": "E–F",
+   "topic_n": 1
+  }
+ ]
+}

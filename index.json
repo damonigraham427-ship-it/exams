@@ -3375,7 +3375,7 @@
    "title": "Running — Incline Treadmill"
   },
   {
-   "category": "Vocabulary",
+   "category": "Language Arts",
    "chapter": "Vocabulary",
    "draw": 20,
    "file": "vocab-germanic.json",
@@ -3383,7 +3383,7 @@
    "title": "Vocabulary — Germanic"
   },
   {
-   "category": "Vocabulary",
+   "category": "Language Arts",
    "chapter": "Vocabulary",
    "draw": 20,
    "file": "vocab-french.json",
@@ -3391,7 +3391,7 @@
    "title": "Vocabulary — French"
   },
   {
-   "category": "Vocabulary",
+   "category": "Language Arts",
    "chapter": "Vocabulary",
    "draw": 20,
    "file": "vocab-latin.json",
@@ -3399,7 +3399,7 @@
    "title": "Vocabulary — Latin"
   },
   {
-   "category": "Vocabulary",
+   "category": "Language Arts",
    "chapter": "Vocabulary",
    "draw": 20,
    "file": "vocab-greek.json",
@@ -3407,7 +3407,7 @@
    "title": "Vocabulary — Greek"
   },
   {
-   "category": "Vocabulary",
+   "category": "Language Arts",
    "chapter": "Vocabulary",
    "draw": 20,
    "file": "vocab-world-sources.json",
@@ -3415,7 +3415,7 @@
    "title": "Vocabulary — World Sources"
   },
   {
-   "category": "Vocabulary",
+   "category": "Language Arts",
    "chapter": "Vocabulary",
    "draw": 20,
    "file": "vocab-early-modern.json",
@@ -3423,7 +3423,7 @@
    "title": "Vocabulary — Early-Modern"
   },
   {
-   "category": "Vocabulary",
+   "category": "Language Arts",
    "chapter": "Vocabulary",
    "draw": 20,
    "file": "vocab-17th.json",
@@ -3431,7 +3431,7 @@
    "title": "Vocabulary — 17th Century"
   },
   {
-   "category": "Vocabulary",
+   "category": "Language Arts",
    "chapter": "Vocabulary",
    "draw": 20,
    "file": "vocab-18th.json",
@@ -3439,7 +3439,7 @@
    "title": "Vocabulary — 18th Century"
   },
   {
-   "category": "Vocabulary",
+   "category": "Language Arts",
    "chapter": "Vocabulary",
    "draw": 20,
    "file": "vocab-19th.json",
@@ -3447,7 +3447,7 @@
    "title": "Vocabulary — 19th Century"
   },
   {
-   "category": "Vocabulary",
+   "category": "Language Arts",
    "chapter": "Vocabulary",
    "draw": 20,
    "file": "vocab-modern.json",
@@ -3455,7 +3455,7 @@
    "title": "Vocabulary — Modern"
   },
   {
-   "category": "Vocabulary",
+   "category": "Language Arts",
    "chapter": "Vocabulary",
    "draw": 20,
    "file": "vocab-all.json",
@@ -4633,6 +4633,199 @@
    "chapter": "28",
    "pie": true,
    "draw": 20
+  },
+  {
+   "file": "grepower-warmup.json",
+   "title": "GRE Power Vocab — Warm-Up Quizzes",
+   "note": "80 questions",
+   "category": "Language Arts",
+   "chapter": "GRE Power Vocab",
+   "draw": 20,
+   "pie": true
+  },
+  {
+   "file": "grepower-quick-quizzes-1.json",
+   "title": "GRE Power Vocab — Quick Quizzes (Part 1 of 2)",
+   "note": "367 questions",
+   "category": "Language Arts",
+   "chapter": "GRE Power Vocab",
+   "draw": 20,
+   "pie": true
+  },
+  {
+   "file": "grepower-quick-quizzes-2.json",
+   "title": "GRE Power Vocab — Quick Quizzes (Part 2 of 2)",
+   "note": "350 questions",
+   "category": "Language Arts",
+   "chapter": "GRE Power Vocab",
+   "draw": 20,
+   "pie": true
+  },
+  {
+   "file": "grepower-final-drills.json",
+   "title": "GRE Power Vocab — Final Drills",
+   "note": "368 questions",
+   "category": "Language Arts",
+   "chapter": "GRE Power Vocab",
+   "draw": 20,
+   "pie": true
+  },
+  {
+   "file": "grecap-a.json",
+   "title": "GRE Vocab Capacity — A",
+   "note": "100 entries · asked both ways · 200 questions",
+   "category": "Language Arts",
+   "chapter": "GRE Vocab Capacity",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "grecap-a-c.json",
+   "title": "GRE Vocab Capacity — A–C",
+   "note": "100 entries · asked both ways · 200 questions",
+   "category": "Language Arts",
+   "chapter": "GRE Vocab Capacity",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "grecap-c-d.json",
+   "title": "GRE Vocab Capacity — C–D",
+   "note": "100 entries · asked both ways · 200 questions",
+   "category": "Language Arts",
+   "chapter": "GRE Vocab Capacity",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "grecap-d-e.json",
+   "title": "GRE Vocab Capacity — D–E",
+   "note": "100 entries · asked both ways · 200 questions",
+   "category": "Language Arts",
+   "chapter": "GRE Vocab Capacity",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "grecap-e-f.json",
+   "title": "GRE Vocab Capacity — E–F",
+   "note": "100 entries · asked both ways · 200 questions",
+   "category": "Language Arts",
+   "chapter": "GRE Vocab Capacity",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "grecap-f-i.json",
+   "title": "GRE Vocab Capacity — F–I",
+   "note": "100 entries · asked both ways · 200 questions",
+   "category": "Language Arts",
+   "chapter": "GRE Vocab Capacity",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "grecap-i-m.json",
+   "title": "GRE Vocab Capacity — I–M",
+   "note": "100 entries · asked both ways · 200 questions",
+   "category": "Language Arts",
+   "chapter": "GRE Vocab Capacity",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "grecap-m-o.json",
+   "title": "GRE Vocab Capacity — M–O",
+   "note": "100 entries · asked both ways · 200 questions",
+   "category": "Language Arts",
+   "chapter": "GRE Vocab Capacity",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "grecap-o-p.json",
+   "title": "GRE Vocab Capacity — O–P",
+   "note": "100 entries · asked both ways · 200 questions",
+   "category": "Language Arts",
+   "chapter": "GRE Vocab Capacity",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "grecap-p-r.json",
+   "title": "GRE Vocab Capacity — P–R",
+   "note": "100 entries · asked both ways · 200 questions",
+   "category": "Language Arts",
+   "chapter": "GRE Vocab Capacity",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "grecap-r-s.json",
+   "title": "GRE Vocab Capacity — R–S",
+   "note": "100 entries · asked both ways · 200 questions",
+   "category": "Language Arts",
+   "chapter": "GRE Vocab Capacity",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "grecap-s-t.json",
+   "title": "GRE Vocab Capacity — S–T",
+   "note": "100 entries · asked both ways · 200 questions",
+   "category": "Language Arts",
+   "chapter": "GRE Vocab Capacity",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "grecap-t-z.json",
+   "title": "GRE Vocab Capacity — T–Z",
+   "note": "101 entries · asked both ways · 202 questions",
+   "category": "Language Arts",
+   "chapter": "GRE Vocab Capacity",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "grecap-all.json",
+   "title": "GRE Vocab Capacity — All Words",
+   "note": "1,301 entries · asked both ways · 2,602 questions",
+   "category": "Language Arts",
+   "chapter": "GRE Vocab Capacity (All Words)",
+   "draw": 20
+  },
+  {
+   "file": "gre-verbal-1.json",
+   "title": "GRE — Verbal Reasoning, Section 1",
+   "note": "12 questions · 18 minutes",
+   "category": "Language Arts",
+   "chapter": "GRE General Test",
+   "pie": true
+  },
+  {
+   "file": "gre-verbal-2.json",
+   "title": "GRE — Verbal Reasoning, Section 2",
+   "note": "15 questions · 23 minutes",
+   "category": "Language Arts",
+   "chapter": "GRE General Test",
+   "pie": true
+  },
+  {
+   "file": "gre-quant-1.json",
+   "title": "GRE — Quantitative Reasoning, Section 1",
+   "note": "12 questions · 21 minutes",
+   "category": "Language Arts",
+   "chapter": "GRE General Test",
+   "pie": true
+  },
+  {
+   "file": "gre-quant-2.json",
+   "title": "GRE — Quantitative Reasoning, Section 2",
+   "note": "15 questions · 26 minutes",
+   "category": "Language Arts",
+   "chapter": "GRE General Test",
+   "pie": true
   }
  ]
 }

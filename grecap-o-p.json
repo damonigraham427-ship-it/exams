@@ -1,0 +1,2804 @@
+{
+ "questions": [
+  {
+   "question": "What does \"offset\" mean?",
+   "choices": [
+    "magnificent.",
+    "to have the opposite effect; to balance.",
+    "an outcast.",
+    "apparently true."
+   ],
+   "answer": 1,
+   "explanation": "offset — to have the opposite effect; to balance.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to have the opposite effect; to balance.",
+   "choices": [
+    "offset",
+    "otiose",
+    "ossified",
+    "parley"
+   ],
+   "answer": 0,
+   "explanation": "offset — to have the opposite effect; to balance.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"ogle\" mean?",
+   "choices": [
+    "lower-class workers used by someone of a superior class.",
+    "bad; wrong; corrupt.",
+    "constant; persistent; recurring.",
+    "to stare at in a way that shows excessive desire."
+   ],
+   "answer": 3,
+   "explanation": "ogle — to stare at in a way that shows excessive desire.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to stare at in a way that shows excessive desire.",
+   "choices": [
+    "opaque",
+    "ogle",
+    "perfidy",
+    "overshadow"
+   ],
+   "answer": 1,
+   "explanation": "ogle — to stare at in a way that shows excessive desire.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"omission\" mean?",
+   "choices": [
+    "off to the side, external, related, tangential.",
+    "something not done or missed.",
+    "an attack, spasm, or outburst.",
+    "showy; pretentious; boastful."
+   ],
+   "answer": 1,
+   "explanation": "omission — something not done or missed.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: something not done or missed.",
+   "choices": [
+    "placate",
+    "platitude",
+    "philander",
+    "omission"
+   ],
+   "answer": 3,
+   "explanation": "omission — something not done or missed.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"omniscient\" mean?",
+   "choices": [
+    "something that covers; a feeling of gloom.",
+    "important, key.",
+    "all-knowing.",
+    "arrogant."
+   ],
+   "answer": 2,
+   "explanation": "omniscient — all-knowing.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: all-knowing.",
+   "choices": [
+    "omniscient",
+    "paradigm",
+    "parody",
+    "otiose"
+   ],
+   "answer": 0,
+   "explanation": "omniscient — all-knowing.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"onus\" mean?",
+   "choices": [
+    "treachery; treason.",
+    "burden; obligation.",
+    "to pacify or satisfy an angry or difficult person.",
+    "the essential or central part."
+   ],
+   "answer": 1,
+   "explanation": "onus — burden; obligation.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: burden; obligation.",
+   "choices": [
+    "opportune",
+    "ostentatious",
+    "onus",
+    "pilfer"
+   ],
+   "answer": 2,
+   "explanation": "onus — burden; obligation.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"opaque\" mean?",
+   "choices": [
+    "unimportant; small-minded.",
+    "something that is cloudy, blurry, or difficult to understand.",
+    "sharp; clever.",
+    "showing little interest."
+   ],
+   "answer": 1,
+   "explanation": "opaque — something that is cloudy, blurry, or difficult to understand.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: something that is cloudy, blurry, or difficult to understand.",
+   "choices": [
+    "opaque",
+    "permeated",
+    "perquisites",
+    "penitent"
+   ],
+   "answer": 0,
+   "explanation": "opaque — something that is cloudy, blurry, or difficult to understand.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"openhanded\" mean?",
+   "choices": [
+    "apparently true.",
+    "an attack, spasm, or outburst.",
+    "treachery; treason.",
+    "generous."
+   ],
+   "answer": 3,
+   "explanation": "openhanded — generous.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: generous.",
+   "choices": [
+    "pernicious",
+    "openhanded",
+    "penury",
+    "pervasive"
+   ],
+   "answer": 1,
+   "explanation": "openhanded — generous.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"opine\" mean?",
+   "choices": [
+    "to appeal to someone's desire for selfish reasons.",
+    "widespread, prevalent, omnipresent.",
+    "stubbornly persistent.",
+    "to hold or state as an opinion."
+   ],
+   "answer": 3,
+   "explanation": "opine — to hold or state as an opinion.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to hold or state as an opinion.",
+   "choices": [
+    "perverse",
+    "peripatetic",
+    "opine",
+    "partiality"
+   ],
+   "answer": 2,
+   "explanation": "opine — to hold or state as an opinion.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"opportune\" mean?",
+   "choices": [
+    "wandering; traveling; constantly moving from place to place.",
+    "well-timed.",
+    "to steal.",
+    "lacking color."
+   ],
+   "answer": 1,
+   "explanation": "opportune — well-timed.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: well-timed.",
+   "choices": [
+    "penury",
+    "omniscient",
+    "pathos",
+    "opportune"
+   ],
+   "answer": 3,
+   "explanation": "opportune — well-timed.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"opprobrium\" mean?",
+   "choices": [
+    "an attack, spasm, or outburst.",
+    "to talk.",
+    "public disgrace.",
+    "a quality that evokes feelings of sadness or pity."
+   ],
+   "answer": 2,
+   "explanation": "opprobrium — public disgrace.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: public disgrace.",
+   "choices": [
+    "opprobrium",
+    "pernicious",
+    "peripheral",
+    "perspicacious"
+   ],
+   "answer": 0,
+   "explanation": "opprobrium — public disgrace.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"opulent\" mean?",
+   "choices": [
+    "lacking color.",
+    "the highest point of something.",
+    "very expensive and comfortable.",
+    "treachery; treason."
+   ],
+   "answer": 2,
+   "explanation": "opulent — very expensive and comfortable.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: very expensive and comfortable.",
+   "choices": [
+    "orthodox",
+    "opulent",
+    "pioneering",
+    "paroxysm"
+   ],
+   "answer": 1,
+   "explanation": "opulent — very expensive and comfortable.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"ornate\" mean?",
+   "choices": [
+    "a model of excellence.",
+    "off to the side, external, related, tangential.",
+    "rude; irritable.",
+    "elaborately or excessively decorated."
+   ],
+   "answer": 3,
+   "explanation": "ornate — elaborately or excessively decorated.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: elaborately or excessively decorated.",
+   "choices": [
+    "ornate",
+    "personified",
+    "picturesque",
+    "pitfall"
+   ],
+   "answer": 0,
+   "explanation": "ornate — elaborately or excessively decorated.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"orthodox\" mean?",
+   "choices": [
+    "tasty.",
+    "a transformation or rearrangement.",
+    "an overused expression.",
+    "conventional; traditional."
+   ],
+   "answer": 3,
+   "explanation": "orthodox — conventional; traditional.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: conventional; traditional.",
+   "choices": [
+    "otiose",
+    "peons",
+    "orthodox",
+    "panned"
+   ],
+   "answer": 2,
+   "explanation": "orthodox — conventional; traditional.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"oscillate\" mean?",
+   "choices": [
+    "a model of excellence.",
+    "pleasantly spicy or tangy.",
+    "to vary; to go back and forth.",
+    "to outrun or to exceed."
+   ],
+   "answer": 2,
+   "explanation": "oscillate — to vary; to go back and forth.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to vary; to go back and forth.",
+   "choices": [
+    "opulent",
+    "personified",
+    "oscillate",
+    "painstaking"
+   ],
+   "answer": 2,
+   "explanation": "oscillate — to vary; to go back and forth.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"ossified\" mean?",
+   "choices": [
+    "privileges or bonuses.",
+    "public disgrace.",
+    "became hard or inflexible.",
+    "a transformation or rearrangement."
+   ],
+   "answer": 2,
+   "explanation": "ossified — became hard or inflexible.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: became hard or inflexible.",
+   "choices": [
+    "oscillate",
+    "plaintive",
+    "ossified",
+    "pall"
+   ],
+   "answer": 2,
+   "explanation": "ossified — became hard or inflexible.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"ostentatious\" mean?",
+   "choices": [
+    "showy; pretentious; boastful.",
+    "biased toward one side.",
+    "the highest point of something.",
+    "earliest; original."
+   ],
+   "answer": 0,
+   "explanation": "ostentatious — showy; pretentious; boastful.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: showy; pretentious; boastful.",
+   "choices": [
+    "ostentatious",
+    "parsimonious",
+    "omission",
+    "peons"
+   ],
+   "answer": 0,
+   "explanation": "ostentatious — showy; pretentious; boastful.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"ostracized\" mean?",
+   "choices": [
+    "excluded.",
+    "irritable; whiny; bratty.",
+    "dull; ordinary.",
+    "soothing."
+   ],
+   "answer": 0,
+   "explanation": "ostracized — excluded.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: excluded.",
+   "choices": [
+    "piebald",
+    "ostracized",
+    "pallid",
+    "outmoded"
+   ],
+   "answer": 1,
+   "explanation": "ostracized — excluded.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"otiose\" mean?",
+   "choices": [
+    "stingy.",
+    "useless; lazy.",
+    "to have casual or unfaithful sex.",
+    "something not done or missed."
+   ],
+   "answer": 1,
+   "explanation": "otiose — useless; lazy.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: useless; lazy.",
+   "choices": [
+    "ostracized",
+    "perverse",
+    "otiose",
+    "pastiche"
+   ],
+   "answer": 2,
+   "explanation": "otiose — useless; lazy.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"outmoded\" mean?",
+   "choices": [
+    "out of date.",
+    "something with multiple layers, changes, or meanings.",
+    "tasty.",
+    "something that covers; a feeling of gloom."
+   ],
+   "answer": 0,
+   "explanation": "outmoded — out of date.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: out of date.",
+   "choices": [
+    "pendulous",
+    "parsimonious",
+    "outmoded",
+    "opine"
+   ],
+   "answer": 2,
+   "explanation": "outmoded — out of date.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"outstrip\" mean?",
+   "choices": [
+    "to appeal to someone's desire for selfish reasons.",
+    "an (often unfair) liking or bias toward something.",
+    "to outrun or to exceed.",
+    "to publicly and harshly criticize."
+   ],
+   "answer": 2,
+   "explanation": "outstrip — to outrun or to exceed.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to outrun or to exceed.",
+   "choices": [
+    "pacific",
+    "outstrip",
+    "paradigm",
+    "pith"
+   ],
+   "answer": 1,
+   "explanation": "outstrip — to outrun or to exceed.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"overshadow\" mean?",
+   "choices": [
+    "to have casual or unfaithful sex.",
+    "bad; wrong; corrupt.",
+    "to be more important than.",
+    "hanging loosely; sagging."
+   ],
+   "answer": 2,
+   "explanation": "overshadow — to be more important than.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to be more important than.",
+   "choices": [
+    "perfunctory",
+    "overshadow",
+    "perquisites",
+    "pathos"
+   ],
+   "answer": 1,
+   "explanation": "overshadow — to be more important than.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"overweening\" mean?",
+   "choices": [
+    "lack of.",
+    "showy; pretentious; boastful.",
+    "arrogant.",
+    "an overused expression."
+   ],
+   "answer": 2,
+   "explanation": "overweening — arrogant.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: arrogant.",
+   "choices": [
+    "ogle",
+    "otiose",
+    "platitude",
+    "overweening"
+   ],
+   "answer": 3,
+   "explanation": "overweening — arrogant.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"pacific\" mean?",
+   "choices": [
+    "soothing.",
+    "excluded.",
+    "stingy.",
+    "something that is cloudy, blurry, or difficult to understand."
+   ],
+   "answer": 0,
+   "explanation": "pacific — soothing.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: soothing.",
+   "choices": [
+    "pacific",
+    "plaudits",
+    "pillory",
+    "ostentatious"
+   ],
+   "answer": 0,
+   "explanation": "pacific — soothing.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"painstaking\" mean?",
+   "choices": [
+    "irritable; whiny; bratty.",
+    "off to the side, external, related, tangential.",
+    "to be more important than.",
+    "very careful."
+   ],
+   "answer": 3,
+   "explanation": "painstaking — very careful.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: very careful.",
+   "choices": [
+    "painstaking",
+    "pacific",
+    "petulant",
+    "pernicious"
+   ],
+   "answer": 0,
+   "explanation": "painstaking — very careful.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"palatable\" mean?",
+   "choices": [
+    "tasty.",
+    "showing little interest.",
+    "destructive; deadly.",
+    "to be more important than."
+   ],
+   "answer": 0,
+   "explanation": "palatable — tasty.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: tasty.",
+   "choices": [
+    "pallid",
+    "palatable",
+    "pastiche",
+    "pedantic"
+   ],
+   "answer": 1,
+   "explanation": "palatable — tasty.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"palatial\" mean?",
+   "choices": [
+    "became hard or inflexible.",
+    "magnificent.",
+    "elaborately or excessively decorated.",
+    "arrogant."
+   ],
+   "answer": 1,
+   "explanation": "palatial — magnificent.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: magnificent.",
+   "choices": [
+    "placate",
+    "permutation",
+    "platitude",
+    "palatial"
+   ],
+   "answer": 3,
+   "explanation": "palatial — magnificent.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"palimpsest\" mean?",
+   "choices": [
+    "something with multiple layers, changes, or meanings.",
+    "not related to romance or sex.",
+    "to hold or state as an opinion.",
+    "biased toward one side."
+   ],
+   "answer": 0,
+   "explanation": "palimpsest — something with multiple layers, changes, or meanings.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: something with multiple layers, changes, or meanings.",
+   "choices": [
+    "pioneering",
+    "perfidy",
+    "palimpsest",
+    "plenipotentiary"
+   ],
+   "answer": 2,
+   "explanation": "palimpsest — something with multiple layers, changes, or meanings.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"pall\" mean?",
+   "choices": [
+    "severe poverty.",
+    "lovely.",
+    "something that covers; a feeling of gloom.",
+    "the essential or central part."
+   ],
+   "answer": 2,
+   "explanation": "pall — something that covers; a feeling of gloom.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: something that covers; a feeling of gloom.",
+   "choices": [
+    "physiological",
+    "palatial",
+    "parley",
+    "pall"
+   ],
+   "answer": 3,
+   "explanation": "pall — something that covers; a feeling of gloom.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"palliate\" mean?",
+   "choices": [
+    "to reduce the severity of.",
+    "generous.",
+    "bossy, prone to cutting others off.",
+    "to have casual or unfaithful sex."
+   ],
+   "answer": 0,
+   "explanation": "palliate — to reduce the severity of.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to reduce the severity of.",
+   "choices": [
+    "outstrip",
+    "palliate",
+    "opaque",
+    "peripheral"
+   ],
+   "answer": 1,
+   "explanation": "palliate — to reduce the severity of.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"pallid\" mean?",
+   "choices": [
+    "off to the side, external, related, tangential.",
+    "lower-class workers used by someone of a superior class.",
+    "lacking color.",
+    "an example used as a pattern or model."
+   ],
+   "answer": 2,
+   "explanation": "pallid — lacking color.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: lacking color.",
+   "choices": [
+    "piquant",
+    "pallid",
+    "paroxysm",
+    "palatable"
+   ],
+   "answer": 1,
+   "explanation": "pallid — lacking color.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"panacea\" mean?",
+   "choices": [
+    "sluggish; unresponsive.",
+    "a cure-all.",
+    "apparently true.",
+    "stingy."
+   ],
+   "answer": 1,
+   "explanation": "panacea — a cure-all.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a cure-all.",
+   "choices": [
+    "openhanded",
+    "panacea",
+    "permeated",
+    "penury"
+   ],
+   "answer": 1,
+   "explanation": "panacea — a cure-all.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"pander\" mean?",
+   "choices": [
+    "to appeal to someone's desire for selfish reasons.",
+    "burden; obligation.",
+    "hanging loosely; sagging.",
+    "to stare at in a way that shows excessive desire."
+   ],
+   "answer": 0,
+   "explanation": "pander — to appeal to someone's desire for selfish reasons.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to appeal to someone's desire for selfish reasons.",
+   "choices": [
+    "outstrip",
+    "overshadow",
+    "pander",
+    "pangs"
+   ],
+   "answer": 2,
+   "explanation": "pander — to appeal to someone's desire for selfish reasons.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"pangs\" mean?",
+   "choices": [
+    "sharp feelings of pain.",
+    "stingy.",
+    "generous.",
+    "being sorry for one's actions."
+   ],
+   "answer": 0,
+   "explanation": "pangs — sharp feelings of pain.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: sharp feelings of pain.",
+   "choices": [
+    "piebald",
+    "penurious",
+    "panned",
+    "pangs"
+   ],
+   "answer": 3,
+   "explanation": "pangs — sharp feelings of pain.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"panned\" mean?",
+   "choices": [
+    "spread through; penetrated.",
+    "sharply criticized.",
+    "melancholy.",
+    "to appeal to someone's desire for selfish reasons."
+   ],
+   "answer": 1,
+   "explanation": "panned — sharply criticized.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: sharply criticized.",
+   "choices": [
+    "ogle",
+    "overshadow",
+    "panned",
+    "piebald"
+   ],
+   "answer": 2,
+   "explanation": "panned — sharply criticized.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"paradigm\" mean?",
+   "choices": [
+    "to be more important than.",
+    "an example used as a pattern or model.",
+    "to disturb greatly.",
+    "sluggish; unresponsive."
+   ],
+   "answer": 1,
+   "explanation": "paradigm — an example used as a pattern or model.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: an example used as a pattern or model.",
+   "choices": [
+    "pinnacle",
+    "outstrip",
+    "physiological",
+    "paradigm"
+   ],
+   "answer": 3,
+   "explanation": "paradigm — an example used as a pattern or model.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"paragon\" mean?",
+   "choices": [
+    "an overused expression.",
+    "showing little interest.",
+    "bad; wrong; corrupt.",
+    "a model of excellence."
+   ],
+   "answer": 3,
+   "explanation": "paragon — a model of excellence.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a model of excellence.",
+   "choices": [
+    "onus",
+    "paragon",
+    "peremptory",
+    "palatable"
+   ],
+   "answer": 1,
+   "explanation": "paragon — a model of excellence.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"pariah\" mean?",
+   "choices": [
+    "lack of.",
+    "an outcast.",
+    "not related to romance or sex.",
+    "tasty."
+   ],
+   "answer": 1,
+   "explanation": "pariah — an outcast.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: an outcast.",
+   "choices": [
+    "otiose",
+    "outmoded",
+    "pariah",
+    "platitude"
+   ],
+   "answer": 2,
+   "explanation": "pariah — an outcast.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"parley\" mean?",
+   "choices": [
+    "an attack, spasm, or outburst.",
+    "wandering; traveling; constantly moving from place to place.",
+    "to talk.",
+    "to pacify or satisfy an angry or difficult person."
+   ],
+   "answer": 2,
+   "explanation": "parley — to talk.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to talk.",
+   "choices": [
+    "placate",
+    "penury",
+    "parley",
+    "pernicious"
+   ],
+   "answer": 2,
+   "explanation": "parley — to talk.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"parochial\" mean?",
+   "choices": [
+    "narrow-minded.",
+    "showy; pretentious; boastful.",
+    "approval.",
+    "well-timed."
+   ],
+   "answer": 0,
+   "explanation": "parochial — narrow-minded.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: narrow-minded.",
+   "choices": [
+    "peevish",
+    "pillory",
+    "pastiche",
+    "parochial"
+   ],
+   "answer": 3,
+   "explanation": "parochial — narrow-minded.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"parody\" mean?",
+   "choices": [
+    "conventional; traditional.",
+    "something with multiple layers, changes, or meanings.",
+    "to pacify or satisfy an angry or difficult person.",
+    "a mocking or satirical imitation."
+   ],
+   "answer": 3,
+   "explanation": "parody — a mocking or satirical imitation.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a mocking or satirical imitation.",
+   "choices": [
+    "parody",
+    "plenipotentiary",
+    "palimpsest",
+    "paroxysm"
+   ],
+   "answer": 0,
+   "explanation": "parody — a mocking or satirical imitation.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"paroxysm\" mean?",
+   "choices": [
+    "pleasantly spicy or tangy.",
+    "an attack, spasm, or outburst.",
+    "drawback.",
+    "conventional; traditional."
+   ],
+   "answer": 1,
+   "explanation": "paroxysm — an attack, spasm, or outburst.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: an attack, spasm, or outburst.",
+   "choices": [
+    "onus",
+    "otiose",
+    "pedantic",
+    "paroxysm"
+   ],
+   "answer": 3,
+   "explanation": "paroxysm — an attack, spasm, or outburst.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"parsimonious\" mean?",
+   "choices": [
+    "very careful.",
+    "wandering; traveling; constantly moving from place to place.",
+    "to steal.",
+    "stingy."
+   ],
+   "answer": 3,
+   "explanation": "parsimonious — stingy.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: stingy.",
+   "choices": [
+    "parsimonious",
+    "plenipotentiary",
+    "placate",
+    "pander"
+   ],
+   "answer": 0,
+   "explanation": "parsimonious — stingy.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"partiality\" mean?",
+   "choices": [
+    "an (often unfair) liking or bias toward something.",
+    "sluggish; unresponsive.",
+    "a liking for something.",
+    "related to the body."
+   ],
+   "answer": 0,
+   "explanation": "partiality — an (often unfair) liking or bias toward something.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: an (often unfair) liking or bias toward something.",
+   "choices": [
+    "pertinacious",
+    "partiality",
+    "pinnacle",
+    "opine"
+   ],
+   "answer": 1,
+   "explanation": "partiality — an (often unfair) liking or bias toward something.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"partisan\" mean?",
+   "choices": [
+    "to journey or travel from place to place.",
+    "rude; irritable.",
+    "biased toward one side.",
+    "approval."
+   ],
+   "answer": 2,
+   "explanation": "partisan — biased toward one side.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: biased toward one side.",
+   "choices": [
+    "partisan",
+    "overweening",
+    "opulent",
+    "penchant"
+   ],
+   "answer": 0,
+   "explanation": "partisan — biased toward one side.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"pastiche\" mean?",
+   "choices": [
+    "an imitation; something made of many things.",
+    "a liking for something.",
+    "irritable; whiny; bratty.",
+    "approval."
+   ],
+   "answer": 0,
+   "explanation": "pastiche — an imitation; something made of many things.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: an imitation; something made of many things.",
+   "choices": [
+    "orthodox",
+    "pastiche",
+    "perverse",
+    "palatial"
+   ],
+   "answer": 1,
+   "explanation": "pastiche — an imitation; something made of many things.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"pathos\" mean?",
+   "choices": [
+    "rude; irritable.",
+    "being sorry for one's actions.",
+    "well-timed.",
+    "a quality that evokes feelings of sadness or pity."
+   ],
+   "answer": 3,
+   "explanation": "pathos — a quality that evokes feelings of sadness or pity.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a quality that evokes feelings of sadness or pity.",
+   "choices": [
+    "penitent",
+    "pillory",
+    "partisan",
+    "pathos"
+   ],
+   "answer": 3,
+   "explanation": "pathos — a quality that evokes feelings of sadness or pity.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"patois\" mean?",
+   "choices": [
+    "the speech/slang used by a certain group.",
+    "biased toward one side.",
+    "showy; pretentious; boastful.",
+    "excluded."
+   ],
+   "answer": 0,
+   "explanation": "patois — the speech/slang used by a certain group.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: the speech/slang used by a certain group.",
+   "choices": [
+    "openhanded",
+    "palatial",
+    "peevish",
+    "patois"
+   ],
+   "answer": 3,
+   "explanation": "patois — the speech/slang used by a certain group.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"paucity\" mean?",
+   "choices": [
+    "unimportant; small-minded.",
+    "lack of.",
+    "elaborately or excessively decorated.",
+    "burden; obligation."
+   ],
+   "answer": 1,
+   "explanation": "paucity — lack of.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: lack of.",
+   "choices": [
+    "palatable",
+    "picturesque",
+    "paucity",
+    "pedantic"
+   ],
+   "answer": 2,
+   "explanation": "paucity — lack of.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"pedantic\" mean?",
+   "choices": [
+    "teacherly; overly fussy.",
+    "public disgrace.",
+    "elaborately or excessively decorated.",
+    "generous."
+   ],
+   "answer": 0,
+   "explanation": "pedantic — teacherly; overly fussy.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: teacherly; overly fussy.",
+   "choices": [
+    "penitent",
+    "pedantic",
+    "pitfall",
+    "opulent"
+   ],
+   "answer": 1,
+   "explanation": "pedantic — teacherly; overly fussy.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"pedestrian\" mean?",
+   "choices": [
+    "dull; ordinary.",
+    "constant; persistent; recurring.",
+    "sharp feelings of pain.",
+    "treachery; treason."
+   ],
+   "answer": 0,
+   "explanation": "pedestrian — dull; ordinary.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: dull; ordinary.",
+   "choices": [
+    "palatial",
+    "perfunctory",
+    "pedestrian",
+    "personified"
+   ],
+   "answer": 2,
+   "explanation": "pedestrian — dull; ordinary.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"peevish\" mean?",
+   "choices": [
+    "important, key.",
+    "to hold or state as an opinion.",
+    "common; low-class.",
+    "irritable; whiny; bratty."
+   ],
+   "answer": 3,
+   "explanation": "peevish — irritable; whiny; bratty.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: irritable; whiny; bratty.",
+   "choices": [
+    "partisan",
+    "platitude",
+    "peevish",
+    "omission"
+   ],
+   "answer": 2,
+   "explanation": "peevish — irritable; whiny; bratty.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"penchant\" mean?",
+   "choices": [
+    "something with multiple layers, changes, or meanings.",
+    "sharply criticized.",
+    "a liking for something.",
+    "lack of."
+   ],
+   "answer": 2,
+   "explanation": "penchant — a liking for something.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a liking for something.",
+   "choices": [
+    "penchant",
+    "pivotal",
+    "pinnacle",
+    "palimpsest"
+   ],
+   "answer": 0,
+   "explanation": "penchant — a liking for something.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"pendulous\" mean?",
+   "choices": [
+    "to have casual or unfaithful sex.",
+    "hanging loosely; sagging.",
+    "something that is cloudy, blurry, or difficult to understand.",
+    "destructive; deadly."
+   ],
+   "answer": 1,
+   "explanation": "pendulous — hanging loosely; sagging.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: hanging loosely; sagging.",
+   "choices": [
+    "orthodox",
+    "panacea",
+    "pendulous",
+    "opine"
+   ],
+   "answer": 2,
+   "explanation": "pendulous — hanging loosely; sagging.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"penitent\" mean?",
+   "choices": [
+    "being sorry for one's actions.",
+    "sharp feelings of pain.",
+    "spread through; penetrated.",
+    "fully empowered."
+   ],
+   "answer": 0,
+   "explanation": "penitent — being sorry for one's actions.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: being sorry for one's actions.",
+   "choices": [
+    "penitent",
+    "placate",
+    "pangs",
+    "pittance"
+   ],
+   "answer": 0,
+   "explanation": "penitent — being sorry for one's actions.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"penurious\" mean?",
+   "choices": [
+    "earliest; original.",
+    "rude; irritable.",
+    "stingy.",
+    "to vary; to go back and forth."
+   ],
+   "answer": 2,
+   "explanation": "penurious — stingy.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: stingy.",
+   "choices": [
+    "penurious",
+    "platonic",
+    "patois",
+    "panacea"
+   ],
+   "answer": 0,
+   "explanation": "penurious — stingy.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"penury\" mean?",
+   "choices": [
+    "stingy.",
+    "a transformation or rearrangement.",
+    "privileges or bonuses.",
+    "severe poverty."
+   ],
+   "answer": 3,
+   "explanation": "penury — severe poverty.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: severe poverty.",
+   "choices": [
+    "ostentatious",
+    "penury",
+    "peregrinate",
+    "opportune"
+   ],
+   "answer": 1,
+   "explanation": "penury — severe poverty.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"peons\" mean?",
+   "choices": [
+    "to hold or state as an opinion.",
+    "stubbornly persistent.",
+    "well-timed.",
+    "lower-class workers used by someone of a superior class."
+   ],
+   "answer": 3,
+   "explanation": "peons — lower-class workers used by someone of a superior class.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: lower-class workers used by someone of a superior class.",
+   "choices": [
+    "piebald",
+    "peons",
+    "opportune",
+    "perquisites"
+   ],
+   "answer": 1,
+   "explanation": "peons — lower-class workers used by someone of a superior class.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"peregrinate\" mean?",
+   "choices": [
+    "the speech/slang used by a certain group.",
+    "to journey or travel from place to place.",
+    "stingy.",
+    "to disturb greatly."
+   ],
+   "answer": 1,
+   "explanation": "peregrinate — to journey or travel from place to place.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to journey or travel from place to place.",
+   "choices": [
+    "peregrinate",
+    "perquisites",
+    "ostracized",
+    "overshadow"
+   ],
+   "answer": 0,
+   "explanation": "peregrinate — to journey or travel from place to place.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"peremptory\" mean?",
+   "choices": [
+    "privileges or bonuses.",
+    "bossy, prone to cutting others off.",
+    "an imitation; something made of many things.",
+    "to reduce the severity of."
+   ],
+   "answer": 1,
+   "explanation": "peremptory — bossy, prone to cutting others off.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: bossy, prone to cutting others off.",
+   "choices": [
+    "perverse",
+    "physiological",
+    "peremptory",
+    "pertinacious"
+   ],
+   "answer": 2,
+   "explanation": "peremptory — bossy, prone to cutting others off.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"perennial\" mean?",
+   "choices": [
+    "something with multiple layers, changes, or meanings.",
+    "teacherly; overly fussy.",
+    "constant; persistent; recurring.",
+    "treachery; treason."
+   ],
+   "answer": 2,
+   "explanation": "perennial — constant; persistent; recurring.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: constant; persistent; recurring.",
+   "choices": [
+    "pedantic",
+    "partiality",
+    "perennial",
+    "palliate"
+   ],
+   "answer": 2,
+   "explanation": "perennial — constant; persistent; recurring.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"perfidy\" mean?",
+   "choices": [
+    "an (often unfair) liking or bias toward something.",
+    "treachery; treason.",
+    "drawback.",
+    "a quality that evokes feelings of sadness or pity."
+   ],
+   "answer": 1,
+   "explanation": "perfidy — treachery; treason.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: treachery; treason.",
+   "choices": [
+    "paradigm",
+    "pathos",
+    "otiose",
+    "perfidy"
+   ],
+   "answer": 3,
+   "explanation": "perfidy — treachery; treason.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"perfunctory\" mean?",
+   "choices": [
+    "showing little interest.",
+    "stubbornly persistent.",
+    "to have the opposite effect; to balance.",
+    "an outcast."
+   ],
+   "answer": 0,
+   "explanation": "perfunctory — showing little interest.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: showing little interest.",
+   "choices": [
+    "panned",
+    "pivotal",
+    "perfunctory",
+    "plebeian"
+   ],
+   "answer": 2,
+   "explanation": "perfunctory — showing little interest.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"peripatetic\" mean?",
+   "choices": [
+    "approval.",
+    "wandering; traveling; constantly moving from place to place.",
+    "to hold or state as an opinion.",
+    "to pacify or satisfy an angry or difficult person."
+   ],
+   "answer": 1,
+   "explanation": "peripatetic — wandering; traveling; constantly moving from place to place.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: wandering; traveling; constantly moving from place to place.",
+   "choices": [
+    "penitent",
+    "peripatetic",
+    "parody",
+    "picturesque"
+   ],
+   "answer": 1,
+   "explanation": "peripatetic — wandering; traveling; constantly moving from place to place.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"peripheral\" mean?",
+   "choices": [
+    "off to the side, external, related, tangential.",
+    "to appeal to someone's desire for selfish reasons.",
+    "spread through; penetrated.",
+    "privileges or bonuses."
+   ],
+   "answer": 0,
+   "explanation": "peripheral — off to the side, external, related, tangential.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: off to the side, external, related, tangential.",
+   "choices": [
+    "parody",
+    "peripheral",
+    "opprobrium",
+    "pander"
+   ],
+   "answer": 1,
+   "explanation": "peripheral — off to the side, external, related, tangential.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"permeated\" mean?",
+   "choices": [
+    "spread through; penetrated.",
+    "elaborately or excessively decorated.",
+    "stubbornly persistent.",
+    "showing little interest."
+   ],
+   "answer": 0,
+   "explanation": "permeated — spread through; penetrated.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: spread through; penetrated.",
+   "choices": [
+    "perennial",
+    "opportune",
+    "permeated",
+    "pander"
+   ],
+   "answer": 2,
+   "explanation": "permeated — spread through; penetrated.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"permutation\" mean?",
+   "choices": [
+    "conventional; traditional.",
+    "a transformation or rearrangement.",
+    "to journey or travel from place to place.",
+    "tasty."
+   ],
+   "answer": 1,
+   "explanation": "permutation — a transformation or rearrangement.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a transformation or rearrangement.",
+   "choices": [
+    "permutation",
+    "perquisites",
+    "perfunctory",
+    "oscillate"
+   ],
+   "answer": 0,
+   "explanation": "permutation — a transformation or rearrangement.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"pernicious\" mean?",
+   "choices": [
+    "an attack, spasm, or outburst.",
+    "destructive; deadly.",
+    "magnificent.",
+    "off to the side, external, related, tangential."
+   ],
+   "answer": 1,
+   "explanation": "pernicious — destructive; deadly.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: destructive; deadly.",
+   "choices": [
+    "omniscient",
+    "perquisites",
+    "palliate",
+    "pernicious"
+   ],
+   "answer": 3,
+   "explanation": "pernicious — destructive; deadly.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"perquisites\" mean?",
+   "choices": [
+    "unimportant; small-minded.",
+    "privileges or bonuses.",
+    "to be the perfect example of something; to represent a thing as a person.",
+    "rude; irritable."
+   ],
+   "answer": 1,
+   "explanation": "perquisites — privileges or bonuses.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: privileges or bonuses.",
+   "choices": [
+    "pith",
+    "perquisites",
+    "permeated",
+    "platitude"
+   ],
+   "answer": 1,
+   "explanation": "perquisites — privileges or bonuses.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"personified\" mean?",
+   "choices": [
+    "narrow-minded.",
+    "privileges or bonuses.",
+    "to be the perfect example of something; to represent a thing as a person.",
+    "to appeal to someone's desire for selfish reasons."
+   ],
+   "answer": 2,
+   "explanation": "personified — to be the perfect example of something; to represent a thing as a person.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to be the perfect example of something; to represent a thing as a person.",
+   "choices": [
+    "pitfall",
+    "peevish",
+    "personified",
+    "palatial"
+   ],
+   "answer": 2,
+   "explanation": "personified — to be the perfect example of something; to represent a thing as a person.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"perspicacious\" mean?",
+   "choices": [
+    "elaborately or excessively decorated.",
+    "a very small amount.",
+    "to have casual or unfaithful sex.",
+    "sharp; clever."
+   ],
+   "answer": 3,
+   "explanation": "perspicacious — sharp; clever.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: sharp; clever.",
+   "choices": [
+    "plaintive",
+    "perspicacious",
+    "perennial",
+    "omniscient"
+   ],
+   "answer": 1,
+   "explanation": "perspicacious — sharp; clever.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"pertinacious\" mean?",
+   "choices": [
+    "to talk.",
+    "to reduce the severity of.",
+    "important, key.",
+    "stubbornly persistent."
+   ],
+   "answer": 3,
+   "explanation": "pertinacious — stubbornly persistent.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: stubbornly persistent.",
+   "choices": [
+    "pertinacious",
+    "pallid",
+    "perfidy",
+    "pervasive"
+   ],
+   "answer": 0,
+   "explanation": "pertinacious — stubbornly persistent.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"perturb\" mean?",
+   "choices": [
+    "to disturb greatly.",
+    "lack of.",
+    "showing little interest.",
+    "to reduce the severity of."
+   ],
+   "answer": 0,
+   "explanation": "perturb — to disturb greatly.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to disturb greatly.",
+   "choices": [
+    "painstaking",
+    "panned",
+    "pacific",
+    "perturb"
+   ],
+   "answer": 3,
+   "explanation": "perturb — to disturb greatly.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"pervasive\" mean?",
+   "choices": [
+    "sluggish; unresponsive.",
+    "to have the opposite effect; to balance.",
+    "widespread, prevalent, omnipresent.",
+    "public disgrace."
+   ],
+   "answer": 2,
+   "explanation": "pervasive — widespread, prevalent, omnipresent.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: widespread, prevalent, omnipresent.",
+   "choices": [
+    "orthodox",
+    "ornate",
+    "pervasive",
+    "pariah"
+   ],
+   "answer": 2,
+   "explanation": "pervasive — widespread, prevalent, omnipresent.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"perverse\" mean?",
+   "choices": [
+    "the speech/slang used by a certain group.",
+    "biased toward one side.",
+    "the essential or central part.",
+    "bad; wrong; corrupt."
+   ],
+   "answer": 3,
+   "explanation": "perverse — bad; wrong; corrupt.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: bad; wrong; corrupt.",
+   "choices": [
+    "picturesque",
+    "perverse",
+    "pitfall",
+    "permutation"
+   ],
+   "answer": 1,
+   "explanation": "perverse — bad; wrong; corrupt.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"petulant\" mean?",
+   "choices": [
+    "narrow-minded.",
+    "a model of excellence.",
+    "stingy.",
+    "rude; irritable."
+   ],
+   "answer": 3,
+   "explanation": "petulant — rude; irritable.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: rude; irritable.",
+   "choices": [
+    "pervasive",
+    "physiological",
+    "pedestrian",
+    "petulant"
+   ],
+   "answer": 3,
+   "explanation": "petulant — rude; irritable.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"philander\" mean?",
+   "choices": [
+    "to be more important than.",
+    "useless; lazy.",
+    "to have casual or unfaithful sex.",
+    "unimportant; small-minded."
+   ],
+   "answer": 2,
+   "explanation": "philander — to have casual or unfaithful sex.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to have casual or unfaithful sex.",
+   "choices": [
+    "philander",
+    "ostracized",
+    "onus",
+    "penurious"
+   ],
+   "answer": 0,
+   "explanation": "philander — to have casual or unfaithful sex.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"phlegmatic\" mean?",
+   "choices": [
+    "burden; obligation.",
+    "to hold or state as an opinion.",
+    "stingy.",
+    "sluggish; unresponsive."
+   ],
+   "answer": 3,
+   "explanation": "phlegmatic — sluggish; unresponsive.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: sluggish; unresponsive.",
+   "choices": [
+    "openhanded",
+    "phlegmatic",
+    "pernicious",
+    "platonic"
+   ],
+   "answer": 1,
+   "explanation": "phlegmatic — sluggish; unresponsive.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"physiological\" mean?",
+   "choices": [
+    "hanging loosely; sagging.",
+    "many-colored; varied.",
+    "lovely.",
+    "related to the body."
+   ],
+   "answer": 3,
+   "explanation": "physiological — related to the body.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: related to the body.",
+   "choices": [
+    "palimpsest",
+    "plenipotentiary",
+    "panned",
+    "physiological"
+   ],
+   "answer": 3,
+   "explanation": "physiological — related to the body.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"picaresque\" mean?",
+   "choices": [
+    "about someone's adventures.",
+    "out of date.",
+    "to appeal to someone's desire for selfish reasons.",
+    "sharply criticized."
+   ],
+   "answer": 0,
+   "explanation": "picaresque — about someone's adventures.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: about someone's adventures.",
+   "choices": [
+    "partisan",
+    "pith",
+    "pastiche",
+    "picaresque"
+   ],
+   "answer": 3,
+   "explanation": "picaresque — about someone's adventures.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"picayune\" mean?",
+   "choices": [
+    "privileges or bonuses.",
+    "unimportant; small-minded.",
+    "fully empowered.",
+    "sharply criticized."
+   ],
+   "answer": 1,
+   "explanation": "picayune — unimportant; small-minded.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: unimportant; small-minded.",
+   "choices": [
+    "picayune",
+    "peripheral",
+    "palliate",
+    "pervasive"
+   ],
+   "answer": 0,
+   "explanation": "picayune — unimportant; small-minded.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"picturesque\" mean?",
+   "choices": [
+    "lovely.",
+    "not related to romance or sex.",
+    "stubbornly persistent.",
+    "wandering; traveling; constantly moving from place to place."
+   ],
+   "answer": 0,
+   "explanation": "picturesque — lovely.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: lovely.",
+   "choices": [
+    "plaintive",
+    "patois",
+    "picturesque",
+    "omniscient"
+   ],
+   "answer": 2,
+   "explanation": "picturesque — lovely.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"piebald\" mean?",
+   "choices": [
+    "a mocking or satirical imitation.",
+    "elaborately or excessively decorated.",
+    "many-colored; varied.",
+    "stingy."
+   ],
+   "answer": 2,
+   "explanation": "piebald — many-colored; varied.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: many-colored; varied.",
+   "choices": [
+    "paroxysm",
+    "piebald",
+    "pertinacious",
+    "paradigm"
+   ],
+   "answer": 1,
+   "explanation": "piebald — many-colored; varied.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"pilfer\" mean?",
+   "choices": [
+    "to talk.",
+    "to outrun or to exceed.",
+    "to publicly and harshly criticize.",
+    "to steal."
+   ],
+   "answer": 3,
+   "explanation": "pilfer — to steal.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to steal.",
+   "choices": [
+    "pangs",
+    "peons",
+    "pilfer",
+    "paragon"
+   ],
+   "answer": 2,
+   "explanation": "pilfer — to steal.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"pillory\" mean?",
+   "choices": [
+    "to appeal to someone's desire for selfish reasons.",
+    "something with multiple layers, changes, or meanings.",
+    "to publicly and harshly criticize.",
+    "pleasantly spicy or tangy."
+   ],
+   "answer": 2,
+   "explanation": "pillory — to publicly and harshly criticize.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to publicly and harshly criticize.",
+   "choices": [
+    "pillory",
+    "penchant",
+    "pariah",
+    "parley"
+   ],
+   "answer": 0,
+   "explanation": "pillory — to publicly and harshly criticize.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"pinnacle\" mean?",
+   "choices": [
+    "the highest point of something.",
+    "teacherly; overly fussy.",
+    "biased toward one side.",
+    "very careful."
+   ],
+   "answer": 0,
+   "explanation": "pinnacle — the highest point of something.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: the highest point of something.",
+   "choices": [
+    "plausible",
+    "painstaking",
+    "omniscient",
+    "pinnacle"
+   ],
+   "answer": 3,
+   "explanation": "pinnacle — the highest point of something.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"pioneering\" mean?",
+   "choices": [
+    "the highest point of something.",
+    "to publicly and harshly criticize.",
+    "an overused expression.",
+    "earliest; original."
+   ],
+   "answer": 3,
+   "explanation": "pioneering — earliest; original.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: earliest; original.",
+   "choices": [
+    "pinnacle",
+    "paroxysm",
+    "pioneering",
+    "palliate"
+   ],
+   "answer": 2,
+   "explanation": "pioneering — earliest; original.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"piquant\" mean?",
+   "choices": [
+    "lacking color.",
+    "out of date.",
+    "unimportant; small-minded.",
+    "pleasantly spicy or tangy."
+   ],
+   "answer": 3,
+   "explanation": "piquant — pleasantly spicy or tangy.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: pleasantly spicy or tangy.",
+   "choices": [
+    "physiological",
+    "palatial",
+    "palliate",
+    "piquant"
+   ],
+   "answer": 3,
+   "explanation": "piquant — pleasantly spicy or tangy.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"pitfall\" mean?",
+   "choices": [
+    "a model of excellence.",
+    "to outrun or to exceed.",
+    "drawback.",
+    "something that covers; a feeling of gloom."
+   ],
+   "answer": 2,
+   "explanation": "pitfall — drawback.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: drawback.",
+   "choices": [
+    "pitfall",
+    "palimpsest",
+    "perspicacious",
+    "perturb"
+   ],
+   "answer": 0,
+   "explanation": "pitfall — drawback.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"pith\" mean?",
+   "choices": [
+    "the essential or central part.",
+    "sharp; clever.",
+    "very expensive and comfortable.",
+    "very careful."
+   ],
+   "answer": 0,
+   "explanation": "pith — the essential or central part.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: the essential or central part.",
+   "choices": [
+    "peons",
+    "pith",
+    "outstrip",
+    "penury"
+   ],
+   "answer": 1,
+   "explanation": "pith — the essential or central part.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"pittance\" mean?",
+   "choices": [
+    "an attack, spasm, or outburst.",
+    "common; low-class.",
+    "a very small amount.",
+    "destructive; deadly."
+   ],
+   "answer": 2,
+   "explanation": "pittance — a very small amount.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: a very small amount.",
+   "choices": [
+    "picayune",
+    "pittance",
+    "peons",
+    "opportune"
+   ],
+   "answer": 1,
+   "explanation": "pittance — a very small amount.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"pivotal\" mean?",
+   "choices": [
+    "very careful.",
+    "to talk.",
+    "tasty.",
+    "important, key."
+   ],
+   "answer": 3,
+   "explanation": "pivotal — important, key.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: important, key.",
+   "choices": [
+    "perturb",
+    "piquant",
+    "pivotal",
+    "opine"
+   ],
+   "answer": 2,
+   "explanation": "pivotal — important, key.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"placate\" mean?",
+   "choices": [
+    "the speech/slang used by a certain group.",
+    "to pacify or satisfy an angry or difficult person.",
+    "to talk.",
+    "widespread, prevalent, omnipresent."
+   ],
+   "answer": 1,
+   "explanation": "placate — to pacify or satisfy an angry or difficult person.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: to pacify or satisfy an angry or difficult person.",
+   "choices": [
+    "placate",
+    "pastiche",
+    "plebeian",
+    "piquant"
+   ],
+   "answer": 0,
+   "explanation": "placate — to pacify or satisfy an angry or difficult person.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"plaintive\" mean?",
+   "choices": [
+    "treachery; treason.",
+    "melancholy.",
+    "approval.",
+    "to pacify or satisfy an angry or difficult person."
+   ],
+   "answer": 1,
+   "explanation": "plaintive — melancholy.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: melancholy.",
+   "choices": [
+    "pall",
+    "paucity",
+    "overweening",
+    "plaintive"
+   ],
+   "answer": 3,
+   "explanation": "plaintive — melancholy.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"platitude\" mean?",
+   "choices": [
+    "being sorry for one's actions.",
+    "something that is cloudy, blurry, or difficult to understand.",
+    "to stare at in a way that shows excessive desire.",
+    "an overused expression."
+   ],
+   "answer": 3,
+   "explanation": "platitude — an overused expression.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: an overused expression.",
+   "choices": [
+    "onus",
+    "plausible",
+    "palimpsest",
+    "platitude"
+   ],
+   "answer": 3,
+   "explanation": "platitude — an overused expression.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"platonic\" mean?",
+   "choices": [
+    "destructive; deadly.",
+    "arrogant.",
+    "not related to romance or sex.",
+    "biased toward one side."
+   ],
+   "answer": 2,
+   "explanation": "platonic — not related to romance or sex.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: not related to romance or sex.",
+   "choices": [
+    "paucity",
+    "petulant",
+    "platonic",
+    "overshadow"
+   ],
+   "answer": 2,
+   "explanation": "platonic — not related to romance or sex.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"plaudits\" mean?",
+   "choices": [
+    "about someone's adventures.",
+    "to journey or travel from place to place.",
+    "approval.",
+    "an outcast."
+   ],
+   "answer": 2,
+   "explanation": "plaudits — approval.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: approval.",
+   "choices": [
+    "ostracized",
+    "outmoded",
+    "pathos",
+    "plaudits"
+   ],
+   "answer": 3,
+   "explanation": "plaudits — approval.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"plausible\" mean?",
+   "choices": [
+    "to steal.",
+    "generous.",
+    "showy; pretentious; boastful.",
+    "apparently true."
+   ],
+   "answer": 3,
+   "explanation": "plausible — apparently true.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: apparently true.",
+   "choices": [
+    "pastiche",
+    "plausible",
+    "opine",
+    "plaintive"
+   ],
+   "answer": 1,
+   "explanation": "plausible — apparently true.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"plebeian\" mean?",
+   "choices": [
+    "conventional; traditional.",
+    "to disturb greatly.",
+    "common; low-class.",
+    "irritable; whiny; bratty."
+   ],
+   "answer": 2,
+   "explanation": "plebeian — common; low-class.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: common; low-class.",
+   "choices": [
+    "picturesque",
+    "peremptory",
+    "plebeian",
+    "pander"
+   ],
+   "answer": 2,
+   "explanation": "plebeian — common; low-class.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"plenipotentiary\" mean?",
+   "choices": [
+    "very careful.",
+    "fully empowered.",
+    "an imitation; something made of many things.",
+    "constant; persistent; recurring."
+   ],
+   "answer": 1,
+   "explanation": "plenipotentiary — fully empowered.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: fully empowered.",
+   "choices": [
+    "plenipotentiary",
+    "peripatetic",
+    "pall",
+    "pastiche"
+   ],
+   "answer": 0,
+   "explanation": "plenipotentiary — fully empowered.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "What does \"pluck\" mean?",
+   "choices": [
+    "very expensive and comfortable.",
+    "courage; spirit.",
+    "out of date.",
+    "sharply criticized."
+   ],
+   "answer": 1,
+   "explanation": "pluck — courage; spirit.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  },
+  {
+   "question": "Which word means: courage; spirit.",
+   "choices": [
+    "picturesque",
+    "ornate",
+    "picaresque",
+    "pluck"
+   ],
+   "answer": 3,
+   "explanation": "pluck — courage; spirit.",
+   "source": "GRE Vocab Capacity · O–P",
+   "topic": "O–P",
+   "topic_n": 1
+  }
+ ]
+}

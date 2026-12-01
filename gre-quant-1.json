@@ -1,0 +1,179 @@
+{
+  "questions": [
+    {
+      "question": "x is a positive integer.\nQuantity A: x percent of 300\nQuantity B: 300 percent of x",
+      "choices": [
+        "Quantity A is greater.",
+        "Quantity B is greater.",
+        "The two quantities are equal.",
+        "The relationship cannot be determined from the information given."
+      ],
+      "answer": 2,
+      "explanation": "Quantity A is (x/100)(300) = 3x. Quantity B is (300/100)x = 3x. The two quantities are equal for every positive integer x.",
+      "source": "GRE General Test — Quantitative Reasoning, Section 1",
+      "topic": "Quantitative Comparison",
+      "topic_n": 1
+    },
+    {
+      "question": "0 < x < 1\nQuantity A: x²\nQuantity B: x³",
+      "choices": [
+        "Quantity A is greater.",
+        "Quantity B is greater.",
+        "The two quantities are equal.",
+        "The relationship cannot be determined from the information given."
+      ],
+      "answer": 0,
+      "explanation": "For 0 < x < 1, multiplying x² by x (a number less than 1) makes it smaller: x³ = x · x² < x². For example, at x = 1/2, Quantity A is 1/4 and Quantity B is 1/8. Quantity A is greater.",
+      "source": "GRE General Test — Quantitative Reasoning, Section 1",
+      "topic": "Quantitative Comparison",
+      "topic_n": 1
+    },
+    {
+      "question": "A rectangle has length 8 and width 3.\nQuantity A: The perimeter of the rectangle\nQuantity B: The area of the rectangle",
+      "choices": [
+        "Quantity A is greater.",
+        "Quantity B is greater.",
+        "The two quantities are equal.",
+        "The relationship cannot be determined from the information given."
+      ],
+      "answer": 1,
+      "explanation": "Quantity A: the perimeter is 2(8 + 3) = 22. Quantity B: the area is 8 × 3 = 24. Since 24 > 22, Quantity B is greater.",
+      "source": "GRE General Test — Quantitative Reasoning, Section 1",
+      "topic": "Quantitative Comparison",
+      "topic_n": 1
+    },
+    {
+      "question": "Consider the list of numbers 4, 8, 15, 16, 23, 42.\nQuantity A: The average (arithmetic mean) of the numbers in the list\nQuantity B: The median of the numbers in the list",
+      "choices": [
+        "Quantity A is greater.",
+        "Quantity B is greater.",
+        "The two quantities are equal.",
+        "The relationship cannot be determined from the information given."
+      ],
+      "answer": 0,
+      "explanation": "Quantity A: the sum is 4 + 8 + 15 + 16 + 23 + 42 = 108, so the mean is 108/6 = 18. Quantity B: with six numbers, the median is the average of the two middle values, (15 + 16)/2 = 15.5. Since 18 > 15.5, Quantity A is greater.",
+      "source": "GRE General Test — Quantitative Reasoning, Section 1",
+      "topic": "Quantitative Comparison",
+      "topic_n": 1
+    },
+    {
+      "question": "A jacket originally priced at $80 is discounted by 25%. The discounted price is then increased by 25%. What is the final price of the jacket?",
+      "choices": [
+        "$72",
+        "$75",
+        "$78",
+        "$80",
+        "$70"
+      ],
+      "answer": 1,
+      "explanation": "After the 25% discount, the price is 80 × 0.75 = $60. Increasing that price by 25% gives 60 × 1.25 = $75. (The two 25% changes do not cancel, because they are taken of different amounts.)",
+      "source": "GRE General Test — Quantitative Reasoning, Section 1",
+      "topic": "Problem Solving",
+      "topic_n": 2
+    },
+    {
+      "question": "If 3x + 2y = 18 and x − y = 1, what is the value of x + y?",
+      "choices": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "From the second equation, x = y + 1. Substituting into the first: 3(y + 1) + 2y = 18, so 5y + 3 = 18 and y = 3. Then x = 4, and x + y = 4 + 3 = 7.",
+      "source": "GRE General Test — Quantitative Reasoning, Section 1",
+      "topic": "Problem Solving",
+      "topic_n": 2
+    },
+    {
+      "question": "A triangle has vertices at (0, 0), (6, 0), and (3, 4). What is the area of the triangle?",
+      "choices": [
+        "10",
+        "12",
+        "15",
+        "18",
+        "24"
+      ],
+      "answer": 1,
+      "explanation": "The side from (0, 0) to (6, 0) lies on the x-axis and has length 6. The third vertex (3, 4) is 4 units above that side, so the height is 4. Area = (1/2)(6)(4) = 12.",
+      "source": "GRE General Test — Quantitative Reasoning, Section 1",
+      "topic": "Problem Solving",
+      "topic_n": 2
+    },
+    {
+      "question": "Which of the following must be true for every integer n?",
+      "choices": [
+        "n³ > n²",
+        "n² > n",
+        "|n| ≥ n",
+        "n² + n is odd",
+        "2n > n"
+      ],
+      "answer": 2,
+      "explanation": "Check each statement. n³ > n² fails at n = 0. n² > n fails at n = 0 and n = 1. n² + n = n(n + 1) is a product of consecutive integers, so it is always even, never odd. 2n > n fails for n ≤ 0. But |n| ≥ n holds for every integer: if n ≥ 0 then |n| = n, and if n < 0 then |n| = −n > n.",
+      "source": "GRE General Test — Quantitative Reasoning, Section 1",
+      "topic": "Problem Solving",
+      "topic_n": 2
+    },
+    {
+      "question": "Which of the following is equivalent to (x² − 9)/(x − 3) for all x ≠ 3?",
+      "choices": [
+        "x − 3",
+        "x² − 3",
+        "3",
+        "x + 3",
+        "x + 9"
+      ],
+      "answer": 3,
+      "explanation": "Factor the numerator as a difference of squares: x² − 9 = (x − 3)(x + 3). For x ≠ 3, the factor (x − 3) cancels, leaving x + 3.",
+      "source": "GRE General Test — Quantitative Reasoning, Section 1",
+      "topic": "Problem Solving",
+      "topic_n": 2
+    },
+    {
+      "question": "A circle has area 36π. What is the circumference of the circle?",
+      "choices": [
+        "9π",
+        "6π",
+        "12π",
+        "36π",
+        "18π"
+      ],
+      "answer": 2,
+      "explanation": "From πr² = 36π, r² = 36, so r = 6. The circumference is 2πr = 2π(6) = 12π.",
+      "source": "GRE General Test — Quantitative Reasoning, Section 1",
+      "topic": "Problem Solving",
+      "topic_n": 2
+    },
+    {
+      "question": "A fair coin is tossed 3 times. What is the probability that exactly 2 of the tosses result in heads?",
+      "choices": [
+        "3/8",
+        "1/4",
+        "1/2",
+        "5/8",
+        "3/4"
+      ],
+      "answer": 0,
+      "explanation": "There are 2³ = 8 equally likely outcomes. Exactly 3 of them have two heads: HHT, HTH, and THH. So the probability is 3/8.",
+      "source": "GRE General Test — Quantitative Reasoning, Section 1",
+      "topic": "Problem Solving",
+      "topic_n": 2
+    },
+    {
+      "question": "The sum of the first n positive integers is 55. What is the value of n?",
+      "choices": [
+        "9",
+        "11",
+        "10",
+        "12"
+      ],
+      "answer": 2,
+      "explanation": "The sum of the first n positive integers is n(n + 1)/2. Setting n(n + 1)/2 = 55 gives n(n + 1) = 110 = 10 × 11, so n = 10. Check: 1 + 2 + … + 10 = 55.",
+      "source": "GRE General Test — Quantitative Reasoning, Section 1",
+      "topic": "Numeric Entry",
+      "topic_n": 3
+    }
+  ]
+}
