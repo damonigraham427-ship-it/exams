@@ -16,8 +16,6 @@ function setView() {
   if (pdBox) pdBox.hidden = view !== 'categories';
   const ptBox = document.getElementById('portal-box');
   if (ptBox) ptBox.hidden = view !== 'categories';
-  const trBox = document.getElementById('tracker-box');
-  if (trBox) trBox.hidden = view !== 'categories';
   const invBox = document.getElementById('inventory-box');
   if (invBox) invBox.hidden = view !== 'categories';
   document.getElementById('level-categories').hidden = view !== 'categories';
