@@ -128,6 +128,25 @@ function renderCategories() {
       }));
       return;
     }
+    if (c === 'Rates') {
+      // Rates portal (Damoni, Dec 3, 2026): rate = count / time —
+      // words per minute/second, instance rates in video, the rate
+      // triangle, timed recall trials, applied rates. Its own site.
+      wrap.appendChild(navCard(c, 'its own site \u00B7 rates + timed trials', PALETTE[i % PALETTE.length], () => {
+        location.href = 'https://damonigraham427-ship-it.github.io/rates/';
+      }));
+      return;
+    }
+    if (c === 'Verbal Fluency') {
+      // Verbal Fluency portal (Damoni, Dec 3, 2026): timed word
+      // production trials (COWAT letter fluency + category fluency),
+      // recreated from the Wikipedia article. Its own site; the entry
+      // stays in this index so the portals keep counting it here.
+      wrap.appendChild(navCard(c, 'its own site \u00B7 timed trials', PALETTE[i % PALETTE.length], () => {
+        location.href = 'https://damonigraham427-ship-it.github.io/verbal-fluency/';
+      }));
+      return;
+    }
     if (c === 'Language Arts') {
       // Language Arts portal (Damoni, Nov 24, 2026 structure; built
       // Dec 1, 2026): the Vocabulary sets meshed with the GRE exams

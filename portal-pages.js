@@ -23,9 +23,15 @@
   function save(st) {
     try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) { /* storage unavailable */ }
   }
+  // New extra portals start on page 2 by code default (Damoni's
+  // layout rule, confirmed Dec 4, 2026: priority portals on page 1,
+  // extra portals on page 2). His saved arrangement always wins —
+  // the default applies only until he moves the door himself.
+  var DEFAULT_P2 = { 'Rates': true };
   function pageOf(st, id) {
     var r = st[id];
-    return (r && r.p === 2) ? 2 : 1;
+    if (r && (r.p === 2 || r.p === 1)) return r.p;
+    return DEFAULT_P2[id] ? 2 : 1;
   }
 
   var cur = 1; // which page is on screen — navigation only, never saved
