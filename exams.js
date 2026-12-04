@@ -97,7 +97,7 @@ function renderCategories() {
       // Signal spawned to its own site (Damoni's order, Nov 24, 2026),
       // same pattern as the 60 Minutes card: this card is the way into it.
       // One exam per Signal Networking Theory study tab lives there.
-      wrap.appendChild(navCard(c, 'its own site \u00B7 one exam per study tab', PALETTE[i % PALETTE.length], () => {
+      wrap.appendChild(navCard(c, 'its own site \u00B7 the document list \u00B7 16 documents', PALETTE[i % PALETTE.length], () => {
         location.href = 'https://damonigraham427-ship-it.github.io/signal/';
       }));
       return;

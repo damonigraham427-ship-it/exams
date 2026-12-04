@@ -4835,11 +4835,24 @@
    "chapter": "Sentence Construction"
   },
   {
+   "file": "verbal-fluency.json",
+   "title": "Verbal Fluency Test",
+   "note": "Timed word production · letter + category trials",
+   "category": "Verbal Fluency"
+  },
+  {
    "file": "rates.json",
    "title": "Rates",
    "note": "50 questions + 5 timed recall trials",
    "category": "Rates",
    "chapter": "Rates"
+  },
+  {
+   "category": "Signal",
+   "chapter": "Signal",
+   "file": "signal-docs.json",
+   "title": "Signal Networking Theory — document list",
+   "note": "16 documents"
   }
  ]
 }
