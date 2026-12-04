@@ -147,6 +147,56 @@ function renderCategories() {
       }));
       return;
     }
+    if (c === 'fire exam #2') {
+      // fire exam #2 portal (Damoni, Dec 4, 2026): separate from
+      // Firefighter and from the Pocket Prep "NREMT #2" portal.
+      // Empty scroll book — content comes later.
+      wrap.appendChild(navCard(c, 'its own site \u00B7 empty \u00B7 content coming', PALETTE[i % PALETTE.length], () => {
+        location.href = 'https://damonigraham427-ship-it.github.io/fire-exam-2/';
+      }));
+      return;
+    }
+    if (c === 'Soldier of the month board') {
+      // Soldier of the month board portal (Damoni, Dec 4, 2026):
+      // empty scroll book — content comes later.
+      wrap.appendChild(navCard(c, 'its own site \u00B7 empty \u00B7 content coming', PALETTE[i % PALETTE.length], () => {
+        location.href = 'https://damonigraham427-ship-it.github.io/soldier-of-the-month-board/';
+      }));
+      return;
+    }
+    if (c === 'Fire Department Regulation') {
+      // Fire Department Regulation portal (Damoni, Dec 4, 2026):
+      // empty scroll book — content comes later.
+      wrap.appendChild(navCard(c, 'its own site \u00B7 empty \u00B7 content coming', PALETTE[i % PALETTE.length], () => {
+        location.href = 'https://damonigraham427-ship-it.github.io/fire-department-regulation/';
+      }));
+      return;
+    }
+    if (c === 'Fire Department History') {
+      // Fire Department History portal (Damoni, Dec 4, 2026):
+      // empty scroll book — content comes later.
+      wrap.appendChild(navCard(c, 'its own site \u00B7 empty \u00B7 content coming', PALETTE[i % PALETTE.length], () => {
+        location.href = 'https://damonigraham427-ship-it.github.io/fire-department-history/';
+      }));
+      return;
+    }
+    if (c === 'NREMT #2') {
+      // NREMT #2 portal (Damoni, Dec 4, 2026): Pocket Prep bank in
+      // study-summary form; page 2 by default.
+      wrap.appendChild(navCard(c, 'Pocket Prep bank \u00B7 study summaries', PALETTE[i % PALETTE.length], () => {
+        location.href = 'https://damonigraham427-ship-it.github.io/nremt-2/';
+      }));
+      return;
+    }
+    if (c === 'Business of Beyonc\u00E9') {
+      // Business of Beyoncé portal (Damoni, Dec 4, 2026): USC
+      // Marshall's MBA course — research portal page, page 2 by
+      // default.
+      wrap.appendChild(navCard(c, 'USC Marshall MBA course \u00B7 research portal', PALETTE[i % PALETTE.length], () => {
+        location.href = 'https://damonigraham427-ship-it.github.io/business-of-beyonce/';
+      }));
+      return;
+    }
     if (c === 'Language Arts') {
       // Language Arts portal (Damoni, Nov 24, 2026 structure; built
       // Dec 1, 2026): the Vocabulary sets meshed with the GRE exams
