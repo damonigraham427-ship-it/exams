@@ -24,24 +24,36 @@
     var weeks = Math.floor(ms / 604800000);
     return days + ' days · ' + weeks + ' weeks · ' + mins.toLocaleString('en-US') + ' minutes';
   }
+  function fmtHMS(ms) {
+    if (ms <= 0) return '0 hours 0 minutes 0 seconds';
+    var totalSeconds = Math.floor(ms / 1000);
+    var hours = Math.floor(totalSeconds / 3600);
+    var minutes = Math.floor((totalSeconds % 3600) / 60);
+    var seconds = totalSeconds % 60;
+    return hours + ' hours ' + minutes + ' minutes ' + seconds + ' seconds';
+  }
   var t0 = new Date('2026-12-07T00:00:00-06:00').getTime();
   var t1 = new Date('2027-01-01T00:00:00-06:00').getTime();
   var t2 = new Date('2027-03-01T00:00:00-06:00').getTime();
   function tick() {
     var e0 = document.getElementById('cd0-nums');
-    if (e0) e0.textContent = fmt(t0 - Date.now());
+    if (e0) e0.textContent = fmtHMS(t0 - Date.now());
     var e1 = document.getElementById('cd1-nums');
     if (e1) e1.textContent = fmt(t1 - Date.now());
     var e2 = document.getElementById('cd-nums');
     if (e2) e2.textContent = fmt(t2 - Date.now());
   }
+  function tickMonday() {
+    var e0 = document.getElementById('cd0-nums');
+    if (e0) e0.textContent = fmtHMS(t0 - Date.now());
+  }
   tick();
   setInterval(tick, 20000);
+  setInterval(tickMonday, 1000);
 })();
 </script>
 
 <section id="portal-notepad-box" style="margin:6px 0 14px;"></section>
-
 <nav id="crumb-nav">
 <button id="back-btn" class="back-btn" hidden></button>
 <p id="crumb" class="crumb">Exams</p>
@@ -55,6 +67,7 @@
 <div id="exam-cards"></div>
 <p id="empty" hidden>No exams yet.</p>
 </section>
+
 <section id="checklist-box" hidden>
 <h2 class="cl-title">Checklist notepad</h2>
 <ul id="cl-list" class="cl-list"></ul>
