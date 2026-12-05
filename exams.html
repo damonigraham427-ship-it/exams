@@ -10,6 +10,8 @@
 <main>
 <p><a href="exams.html">&larr; Exams</a></p>
 <h1>Exams</h1>
+<p id="cd0-line" style="font-weight:700;font-size:17px;margin:2px 0 0;">Until Monday, December 7, 2026, 12:00 AM — <span id="cd0-nums">…</span></p>
+<p style="margin:0 0 2px;">&nbsp;</p>
 <p id="cd1-line" style="font-weight:700;font-size:17px;margin:2px 0 0;">Until January 1, 2027 — <span id="cd1-nums">…</span></p>
 <p style="margin:0 0 2px;">&nbsp;</p>
 <p id="cd-line" style="font-weight:700;font-size:17px;margin:2px 0 10px;">Until March 1, 2027 — <span id="cd-nums">…</span></p>
@@ -22,9 +24,12 @@
     var weeks = Math.floor(ms / 604800000);
     return days + ' days · ' + weeks + ' weeks · ' + mins.toLocaleString('en-US') + ' minutes';
   }
+  var t0 = new Date('2026-12-07T00:00:00-06:00').getTime();
   var t1 = new Date('2027-01-01T00:00:00-06:00').getTime();
   var t2 = new Date('2027-03-01T00:00:00-06:00').getTime();
   function tick() {
+    var e0 = document.getElementById('cd0-nums');
+    if (e0) e0.textContent = fmt(t0 - Date.now());
     var e1 = document.getElementById('cd1-nums');
     if (e1) e1.textContent = fmt(t1 - Date.now());
     var e2 = document.getElementById('cd-nums');
