@@ -12,7 +12,7 @@
     appId: "1:534075148283:web:8d7d1110bbd561dcc0ed5e"
   };
 
-  var EXACT_KEYS = ['examHistory', 'examProgress', 'notepadNotes', 'notepadCleared', 'qualityNotes', 'qualityCleared', 'researchNotes', 'backdoorLog', 'frontChecklist', 'pendingEdits', 'portalPages', 'workoutBook'];
+  var EXACT_KEYS = ['examHistory', 'examProgress', 'notepadNotes', 'notepadCleared', 'qualityNotes', 'qualityCleared', 'researchNotes', 'backdoorLog', 'frontChecklist', 'pendingEdits', 'portalPages', 'workoutBook', 'portalNotepad'];
   var PREFIXES = ['workoutNotes:', 'ladderDates:', 'ladderAdded:', 'ladderSets:', 'noteProgress:'];
   // Removed lists (Pump Circumference — Damoni, Nov 26, 2026): their stored
   // entries are purged on every device and deleted from the cloud copy.
@@ -196,6 +196,31 @@
     });
     return { pages: pages, cats: cats, removed: removed, removedCats: removedCats };
   }
+  function mergePortalNotepad(L, R) { // portalNotepad: entries union by id, newest ts wins; deletion tombstones win over older versions; local order first, remote-only appended
+    L = (L && typeof L === 'object') ? L : {};
+    R = (R && typeof R === 'object') ? R : {};
+    var removed = {};
+    [R.removed || {}, L.removed || {}].forEach(function (m) {
+      Object.keys(m || {}).forEach(function (id) {
+        if (typeof m[id] === 'number' && (typeof removed[id] !== 'number' || m[id] > removed[id])) removed[id] = m[id];
+      });
+    });
+    var byId = {};
+    [R.entries || [], L.entries || []].forEach(function (arr) {
+      (Array.isArray(arr) ? arr : []).forEach(function (e) {
+        if (e && e.id && (!byId[e.id] || (e.ts || 0) >= (byId[e.id].ts || 0))) byId[e.id] = e;
+      });
+    });
+    var entries = [];
+    var seen = {};
+    (Array.isArray(L.entries) ? L.entries : []).concat(Array.isArray(R.entries) ? R.entries : []).forEach(function (e) {
+      if (e && e.id && byId[e.id] && !seen[e.id]) {
+        var win = byId[e.id];
+        if (!(typeof removed[e.id] === 'number' && removed[e.id] >= (win.ts || 0))) { seen[e.id] = 1; entries.push(win); }
+      }
+    });
+    return { entries: entries, removed: removed };
+  }
   function mergePendingEdits(L, R) { // pendingEdits: removals + added + cleared union; renames local-first; bullets union by text; order local-first, remote-only ids appended
     L = L || {}; R = R || {};
     var out = { renames: {}, removed: {}, added: [], bullets: {}, cleared: {}, order: [] };
@@ -244,6 +269,7 @@
       else if (k === 'pendingEdits') out[k] = mergePendingEdits(L, R);
       else if (k === 'portalPages') out[k] = mergePortalPages(L, R);
       else if (k === 'workoutBook') out[k] = mergeWorkoutBook(L, R);
+      else if (k === 'portalNotepad') out[k] = mergePortalNotepad(L, R);
       else out[k] = mergeGeneric(L, R);
     });
     return out;
