@@ -190,6 +190,15 @@ function renderCategories() {
       }));
       return;
     }
+    if (c === 'paper sizes/ white board size') {
+      // paper sizes/ white board size portal (Dec 5, 2026): US + ISO
+      // paper sizes and common whiteboard sizes - reference portal
+      // page, page 2 by default.
+      wrap.appendChild(navCard(c, 'its own site - US + ISO paper sizes - whiteboard sizes', PALETTE[i % PALETTE.length], () => {
+        location.href = 'https://damonigraham427-ship-it.github.io/paper-sizes/';
+      }));
+      return;
+    }
     if (c === 'Language Arts') {
       // Language Arts portal (Damoni, Nov 24, 2026 structure; built
       // Dec 1, 2026): the Vocabulary sets meshed with the GRE exams
