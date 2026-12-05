@@ -206,7 +206,7 @@ function renderCategories() {
       }));
       return;
     }
-    if (c === 'NREMT #2 \u2014 Primary Assessment') {
+    if (c === 'NREMT #2') { wrap.appendChild(navCard(c, 'its own site \u00B7 six subject portals', PALETTE[i % PALETTE.length], () => { location.href = 'https://damonigraham427-ship-it.github.io/nremt2/'; })); return; } if (c === 'NREMT #2 \u2014 Primary Assessment') {
       wrap.appendChild(navCard(c, 'Pocket Prep bank \u00B7 489 entries', PALETTE[i % PALETTE.length], () => {
         location.href = 'https://damonigraham427-ship-it.github.io/nremt-2-primary-assessment/';
       }));
