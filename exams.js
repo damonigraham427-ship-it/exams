@@ -206,6 +206,12 @@ function renderCategories() {
       }));
       return;
     }
+    if (c === 'NREMT #2 \u2014 Primary Assessment') {
+      wrap.appendChild(navCard(c, 'Pocket Prep bank \u00B7 489 entries', PALETTE[i % PALETTE.length], () => {
+        location.href = 'https://damonigraham427-ship-it.github.io/nremt-2-primary-assessment/';
+      }));
+      return;
+    }
     if (c === 'Business of Beyonc\u00E9') {
       // Business of Beyoncé portal (Damoni, Dec 4, 2026): USC
       // Marshall's MBA course — research portal page, page 2 by
