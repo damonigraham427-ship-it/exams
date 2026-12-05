@@ -4890,11 +4890,18 @@
    "note": "USC Marshall course portal"
   },
   {
-   "category": "NREMT #2",
-   "chapter": "NREMT #2",
-   "file": "nremt-2.json",
-   "title": "NREMT #2",
-   "note": "Pocket Prep study summaries"
+   "category": "NREMT #2 — Scene Size-up and Safety",
+   "chapter": "NREMT #2 — Scene Size-up and Safety",
+   "file": "nremt-2-scene-size-up.json",
+   "title": "NREMT #2 — Scene Size-up and Safety",
+   "note": "Pocket Prep study summaries · 295 entries"
+  },
+  {
+   "category": "NREMT #2 — Airway, Respiration & Ventilation",
+   "chapter": "NREMT #2 — Airway, Respiration & Ventilation",
+   "file": "nremt-2-airway.json",
+   "title": "NREMT #2 — Airway, Respiration & Ventilation",
+   "note": "Pocket Prep study summaries · 139 entries"
   }
  ]
 }

@@ -10,6 +10,24 @@
 <main>
 <p><a href="exams.html">&larr; Exams</a></p>
 <h1>Exams</h1>
+<p id="cd-line" style="font-weight:700;font-size:17px;margin:2px 0 10px;">Until March 1, 2027 — <span id="cd-nums">…</span></p>
+<script>
+(function () {
+  var target = new Date('2027-03-01T00:00:00-06:00').getTime();
+  function tick() {
+    var el = document.getElementById('cd-nums');
+    if (!el) return;
+    var ms = target - Date.now();
+    if (ms <= 0) { el.textContent = '0 days · 0 weeks · 0 minutes'; return; }
+    var mins = Math.floor(ms / 60000);
+    var days = Math.floor(ms / 86400000);
+    var weeks = Math.floor(ms / 604800000);
+    el.textContent = days + ' days · ' + weeks + ' weeks · ' + mins.toLocaleString('en-US') + ' minutes';
+  }
+  tick();
+  setInterval(tick, 20000);
+})();
+</script>
 
 <nav id="crumb-nav">
 <button id="back-btn" class="back-btn" hidden></button>
@@ -38,8 +56,8 @@
 <p class="check-note"><a href="https://docs.google.com/document/d/1XK_-t745WdVbLiO-Yh92plbiyubyNZQkiHIB-svpjVI/edit" target="_blank" rel="noopener">Exams and Textbooks — Drive Inventory</a></p>
 </section>
 </main>
-<script src="exams.js?v=15"></script>
-<script src="portal-pages.js?v=7"></script>
+<script src="exams.js?v=16"></script>
+<script src="portal-pages.js?v=8"></script>
 <script src="portal.js?v=2"></script>
 <script src="pending.js?v=9"></script>
 <script src="workout-book.js?v=4"></script>

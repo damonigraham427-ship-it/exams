@@ -180,11 +180,17 @@ function renderCategories() {
       }));
       return;
     }
-    if (c === 'NREMT #2') {
-      // NREMT #2 portal (Damoni, Dec 4, 2026): Pocket Prep bank in
-      // study-summary form; page 2 by default.
-      wrap.appendChild(navCard(c, 'Pocket Prep bank \u00B7 study summaries', PALETTE[i % PALETTE.length], () => {
-        location.href = 'https://damonigraham427-ship-it.github.io/nremt-2/';
+    if (c === 'NREMT #2 \u2014 Scene Size-up and Safety') {
+      // NREMT #2 per-subject portals (Damoni, Dec 4, 2026): one
+      // portal per Pocket Prep subject; page 2 by default.
+      wrap.appendChild(navCard(c, 'Pocket Prep bank \u00B7 295 entries', PALETTE[i % PALETTE.length], () => {
+        location.href = 'https://damonigraham427-ship-it.github.io/nremt-2-scene-size-up/';
+      }));
+      return;
+    }
+    if (c === 'NREMT #2 \u2014 Airway, Respiration & Ventilation') {
+      wrap.appendChild(navCard(c, 'Pocket Prep bank \u00B7 139 entries', PALETTE[i % PALETTE.length], () => {
+        location.href = 'https://damonigraham427-ship-it.github.io/nremt-2-airway/';
       }));
       return;
     }
