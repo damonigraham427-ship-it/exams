@@ -27,7 +27,7 @@
   // layout rule, confirmed Dec 4, 2026: priority portals on page 1,
   // extra portals on page 2). His saved arrangement always wins —
   // the default applies only until he moves the door himself.
-  var DEFAULT_P2 = { 'Rates': true, 'Signal': true, 'Verbal Fluency': true, 'Business of Beyoncé': true, 'NREMT #2 — Scene Size-up and Safety': true, 'NREMT #2 — Airway, Respiration & Ventilation': true };
+  var DEFAULT_P2 = { 'Rates': true, 'Signal': true, 'Verbal Fluency': true, 'Business of Beyoncé': true, 'NREMT #2 — Scene Size-up and Safety': true, 'NREMT #2 — Airway, Respiration & Ventilation': true, 'NREMT #2 — Secondary Assessment': true };
   function pageOf(st, id) {
     var r = st[id];
     if (r && (r.p === 2 || r.p === 1)) return r.p;
