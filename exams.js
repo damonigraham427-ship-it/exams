@@ -1,4 +1,4 @@
-const PALETTE = ['#2563eb', '#b91c1c', '#047857', '#b45309', '#6d28d9', '#0e7490'];
+  const PALETTE = ['#2563eb', '#b91c1c', '#047857', '#b45309', '#6d28d9', '#0e7490'];
 let allExams = [];
 let cards = [];
 let view = 'categories';
@@ -180,38 +180,7 @@ function renderCategories() {
       }));
       return;
     }
-    if (c === 'NREMT #2 \u2014 Scene Size-up and Safety') {
-      // NREMT #2 per-subject portals (Damoni, Dec 4, 2026): one
-      // portal per Pocket Prep subject; page 2 by default.
-      wrap.appendChild(navCard(c, 'Pocket Prep bank \u00B7 295 entries', PALETTE[i % PALETTE.length], () => {
-        location.href = 'https://damonigraham427-ship-it.github.io/nremt-2-scene-size-up/';
-      }));
-      return;
-    }
-    if (c === 'NREMT #2 \u2014 Airway, Respiration & Ventilation') {
-      wrap.appendChild(navCard(c, 'Pocket Prep bank \u00B7 139 entries', PALETTE[i % PALETTE.length], () => {
-        location.href = 'https://damonigraham427-ship-it.github.io/nremt-2-airway/';
-      }));
-      return;
-    }
-    if (c === 'NREMT #2 \u2014 Secondary Assessment') {
-      wrap.appendChild(navCard(c, 'Pocket Prep bank \u00B7 420 entries', PALETTE[i % PALETTE.length], () => {
-        location.href = 'https://damonigraham427-ship-it.github.io/nremt-2-secondary-assessment/';
-      }));
-      return;
-    }
-    if (c === 'NREMT #2 \u2014 Cardiology & Resuscitation') {
-      wrap.appendChild(navCard(c, 'Pocket Prep bank \u00B7 153 entries', PALETTE[i % PALETTE.length], () => {
-        location.href = 'https://damonigraham427-ship-it.github.io/nremt-2-cardiology/';
-      }));
-      return;
-    }
-    if (c === 'NREMT #2') { wrap.appendChild(navCard(c, 'its own site \u00B7 six subject portals', PALETTE[i % PALETTE.length], () => { location.href = 'https://damonigraham427-ship-it.github.io/nremt2/'; })); return; } if (c === 'NREMT #2 \u2014 Primary Assessment') {
-      wrap.appendChild(navCard(c, 'Pocket Prep bank \u00B7 489 entries', PALETTE[i % PALETTE.length], () => {
-        location.href = 'https://damonigraham427-ship-it.github.io/nremt-2-primary-assessment/';
-      }));
-      return;
-    }
+    if (c === 'NREMT #2') { wrap.appendChild(navCard(c, 'its own site \u00B7 six subject portals', PALETTE[i % PALETTE.length], () => { location.href = 'https://damonigraham427-ship-it.github.io/nremt2/'; })); return; } 
     if (c === 'Business of Beyonc\u00E9') {
       // Business of Beyoncé portal (Damoni, Dec 4, 2026): USC
       // Marshall's MBA course — research portal page, page 2 by
@@ -587,7 +556,7 @@ if (e.draw) {
   });
 }
 
-fetch('index.json?v=2', { cache: 'no-store' })
+fetch('index.json?v=3', { cache: 'no-store' })
   .then(r => r.json())
   .then(data => {
     allExams = data.exams || [];
