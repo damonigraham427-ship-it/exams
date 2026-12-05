@@ -7,7 +7,7 @@
 // lives in localStorage 'portalPages' = {doorLabel: {p: 1|2, ts, o?}} and
 // syncs through the master sync.js EXACT_KEY of the same name, so it
 // persists and follows him across devices — rearranging never needs a
-// publish. Default for every door is page 1, except the five extra
+// publish. Default for every door is page 1, except the six extra
 // portals listed in DEFAULT_P2, which start on page 2 (Damoni's layout
 // rule, confirmed Dec 4, 2026: priority portals on page 1, extra
 // portals on page 2). A saved entry always wins over the defaults, so
@@ -47,7 +47,7 @@
   // layout rule, confirmed Dec 4, 2026: priority portals on page 1,
   // extra portals on page 2). His saved arrangement always wins —
   // the default applies only until he moves the door himself.
-  var DEFAULT_P2 = { 'Rates': true, 'Signal': true, 'Verbal Fluency': true, 'Business of Beyoncé': true, 'NREMT #2': true };
+  var DEFAULT_P2 = { 'Rates': true, 'Signal': true, 'Verbal Fluency': true, 'Business of Beyoncé': true, 'NREMT #2': true, 'paper sizes/ white board size': true };
   function pageOf(st, id) {
     var r = st[id];
     if (r && (r.p === 2 || r.p === 1)) return r.p;
