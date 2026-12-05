@@ -10,19 +10,25 @@
 <main>
 <p><a href="exams.html">&larr; Exams</a></p>
 <h1>Exams</h1>
+<p id="cd1-line" style="font-weight:700;font-size:17px;margin:2px 0 0;">Until January 1, 2027 — <span id="cd1-nums">…</span></p>
+<p style="margin:0 0 2px;">&nbsp;</p>
 <p id="cd-line" style="font-weight:700;font-size:17px;margin:2px 0 10px;">Until March 1, 2027 — <span id="cd-nums">…</span></p>
 <script>
 (function () {
-  var target = new Date('2027-03-01T00:00:00-06:00').getTime();
-  function tick() {
-    var el = document.getElementById('cd-nums');
-    if (!el) return;
-    var ms = target - Date.now();
-    if (ms <= 0) { el.textContent = '0 days · 0 weeks · 0 minutes'; return; }
+  function fmt(ms) {
+    if (ms <= 0) return '0 days · 0 weeks · 0 minutes';
     var mins = Math.floor(ms / 60000);
     var days = Math.floor(ms / 86400000);
     var weeks = Math.floor(ms / 604800000);
-    el.textContent = days + ' days · ' + weeks + ' weeks · ' + mins.toLocaleString('en-US') + ' minutes';
+    return days + ' days · ' + weeks + ' weeks · ' + mins.toLocaleString('en-US') + ' minutes';
+  }
+  var t1 = new Date('2027-01-01T00:00:00-06:00').getTime();
+  var t2 = new Date('2027-03-01T00:00:00-06:00').getTime();
+  function tick() {
+    var e1 = document.getElementById('cd1-nums');
+    if (e1) e1.textContent = fmt(t1 - Date.now());
+    var e2 = document.getElementById('cd-nums');
+    if (e2) e2.textContent = fmt(t2 - Date.now());
   }
   tick();
   setInterval(tick, 20000);
