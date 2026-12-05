@@ -4889,6 +4889,7 @@
    "title": "Business of Beyoncé",
    "note": "USC Marshall course portal"
   },
-  {"category": "NREMT #2", "chapter": "NREMT #2", "file": "nremt-2.json", "title": "NREMT #2", "note": "NREMT #2 hub portal"}
+  {"category": "NREMT #2", "chapter": "NREMT #2", "file": "nremt-2.json", "title": "NREMT #2", "note": "NREMT #2 hub portal"},
+  {"category": "paper sizes/ white board size", "chapter": "paper sizes/ white board size", "file": "paper-sizes.json", "title": "paper sizes/ white board size", "note": "US + ISO paper sizes - whiteboard sizes"}
  ]
 }
