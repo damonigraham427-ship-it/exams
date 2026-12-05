@@ -556,7 +556,7 @@ if (e.draw) {
   });
 }
 
-fetch('index.json?v=3', { cache: 'no-store' })
+fetch('index.json?v=4', { cache: 'no-store' })
   .then(r => r.json())
   .then(data => {
     allExams = data.exams || [];
