@@ -104,8 +104,8 @@ function renderCategories() {
     }
     if (c === 'Workout Elements') {
       // Workout portal DELETED (Damoni, Nov 30, 2026): no door here. Its
-      // entries stay in this index because the front page's Pending
-      // workouts section reads them (with the synced ladder/notes
+      // entries stay in this index because the front page's Workout Progress
+      // section reads them (with the synced ladder/notes
       // records) — the portal is gone, his workout data is not.
       return;
     }
