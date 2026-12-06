@@ -1,4 +1,4 @@
-// Pending workouts (Damoni, Nov 24, 2026): a section on the main portal
+// Workout Progress (Damoni, Nov 24, 2026): a section on the main portal
 // page listing the workout ladder steps not yet completed — for each
 // ladder group, its current next step (the first step with no date in
 // ladderDates:<file>, using ladder.js's exact merge: seeded steps then
@@ -799,7 +799,7 @@
     }
     var h = document.createElement('h2');
     h.className = 'check-cat';
-    h.textContent = 'Pending workouts';
+    h.textContent = 'Workout Progress';
     box.appendChild(h);
     var note = document.createElement('p');
     note.className = 'check-note';
