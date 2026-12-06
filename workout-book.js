@@ -1,6 +1,6 @@
 // Workout Log Book (Damoni, Nov 30, 2026): the new workout logging
-// format on the master front page, underneath Pending workouts
-// (which stays exactly as it is). A book-style slideshow: one page
+// format on the master front page, underneath Workout Progress
+// A book-style slideshow: one page
 // per entry, back/forward arrows like the supporting-info pamphlet
 // pager. Each page has three sections, all his to fill and edit in
 // place:
