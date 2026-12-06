@@ -180,7 +180,7 @@ function renderCategories() {
       }));
       return;
     }
-    if (c === 'NREMT #2') { wrap.appendChild(navCard(c, 'its own site \u00B7 six subject portals', PALETTE[i % PALETTE.length], () => { location.href = 'https://damonigraham427-ship-it.github.io/nremt2/'; })); return; } 
+    if (c === 'NREMT #2') { wrap.appendChild(navCard('Pocket Prep', 'its own site \u00B7 six subject portals', PALETTE[i % PALETTE.length], () => { location.href = 'https://damonigraham427-ship-it.github.io/nremt2/'; })); return; } 
     if (c === 'Business of Beyonc\u00E9') {
       // Business of Beyoncé portal (Damoni, Dec 4, 2026): USC
       // Marshall's MBA course — research portal page, page 2 by
