@@ -5,24 +5,130 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Exams</title>
 <link rel="stylesheet" href="style.css">
+<style>
+/* Pamphlet: three pages, one visible at a time. */
+.pamphlet-nav { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; align-items: center; margin: 0 0 1rem; }
+.pamphlet-tab { padding: 0.55rem 1.1rem; font-size: 1rem; font-weight: 700; background: #fff; border: 2px solid #1e3a8a; border-radius: 8px; color: #1e3a8a; cursor: pointer; }
+.pamphlet-tab[aria-current="page"] { background: #1e3a8a; color: #fff; }
+.pamphlet-prev, .pamphlet-next { padding: 0.55rem 0.9rem; font-size: 1rem; background: #fff; border: 2px solid #cbd5e1; border-radius: 8px; cursor: pointer; }
+.pamphlet-prev:disabled, .pamphlet-next:disabled { opacity: 0.45; cursor: default; }
+.pamphlet-page[hidden] { display: none; }
+.pamphlet-page > h2 { text-align: center; }
+/* EMT news feed: one expandable tab, with expandable steps. */
+.emt-tab { background: #fff; border-radius: 12px; box-shadow: 0 1px 4px rgba(15, 23, 42, .15); padding: 1rem 1.1rem; margin: 0.9rem 0; }
+.emt-tab > summary, .emt-step > summary { cursor: pointer; font-weight: 700; list-style: none; }
+.emt-tab > summary::-webkit-details-marker, .emt-step > summary::-webkit-details-marker { display: none; }
+.emt-step { margin: 0.75rem 0 0 0.5rem; }
+.emt-tab > summary .plus, .emt-step .plus { display: inline-block; width: 1.25rem; font-weight: 700; }
+.emt-step ul { margin: 0.5rem 0 0.25rem; }
+.emt-step li { margin: 0.25rem 0; }
+</style>
 </head>
 <body>
 <main>
 <p><a href="exams.html">&larr; Exams</a></p>
 <h1>Exams</h1>
-<p id="cd0-line" style="font-weight:700;font-size:17px;margin:2px 0 0;">Until Monday, December 7, 2026, 12:00 AM — <span id="cd0-nums">…</span></p>
+<nav class="pamphlet-nav" aria-label="Pamphlet pages">
+<button type="button" class="pamphlet-tab" data-pamphlet-page="1" aria-current="page">Page 1</button>
+<button type="button" class="pamphlet-tab" data-pamphlet-page="2">Page 2</button>
+<button type="button" class="pamphlet-tab" data-pamphlet-page="3">Page 3</button>
+<button type="button" class="pamphlet-prev" id="pamphlet-prev">&larr; Previous</button>
+<button type="button" class="pamphlet-next" id="pamphlet-next">Next &rarr;</button>
+</nav>
+<section class="pamphlet-page" id="pamphlet-page-1" data-pamphlet-page="1" aria-label="Page 1: News feed">
+<h2>News feed</h2>
+<details class="emt-tab" id="emt-tab">
+<summary><span class="plus">+</span> EMT &mdash; Remaining Steps</summary>
+<details class="emt-step">
+<summary><span class="plus">+</span> Step 1&ndash;2: Orientation Docs</summary>
+<ul>
+<li><strong>First Day Handout:</strong> done, 100, Pass</li>
+<li><strong>Rest:</strong> not verified yet</li>
+</ul>
+</details>
+<details class="emt-step">
+<summary><span class="plus">+</span> Step 3: Skills Days</summary>
+<ul>
+<li><strong>Virtual prep first:</strong> Medical Prep, Trauma Prep</li>
+<li><strong>Then in-person:</strong> Practice and Testing days</li>
+<li><strong>Registration:</strong> opens only after Chapter 24 is cleared</li>
+<li><strong>January dates:</strong> posted; nothing booked yet</li>
+</ul>
+</details>
+<details class="emt-step">
+<summary><span class="plus">+</span> Step 4: Coursework</summary>
+<ul>
+<li><strong>Chapter quizzes 1&ndash;41:</strong> 3 of 41 done (Ch 1: 95, Ch 2: 95, Ch 3: 100)</li>
+<li><strong>Terminology Homework:</strong> 100, Pass</li>
+<li><strong>Pharmacology quiz:</strong> needs 100% &mdash; it gives the Chapter 24 quiz password</li>
+<li><strong>Exams unlock in order:</strong> Medical (after Ch 4&ndash;24), Trauma (after Ch 25&ndash;32 + Medical), Special Pops &amp; Ops (after Ch 33&ndash;41)</li>
+</ul>
+</details>
+<details class="emt-step">
+<summary><span class="plus">+</span> Step 5: Medical File</summary>
+<ul>
+<li><strong>On record:</strong> MMR, varicella, Hep B, Tdap</li>
+<li><strong>Still needed:</strong> TB test (under 1 year old), current-season flu shot, yearly physical on the RC Health form, SALT</li>
+</ul>
+</details>
+<details class="emt-step">
+<summary><span class="plus">+</span> Step 6: Surveys and Payments</summary>
+<ul>
+<li>Not verified yet</li>
+</ul>
+</details>
+<details class="emt-step">
+<summary><span class="plus">+</span> Step 7: Final Exam</summary>
+<ul>
+<li><strong>When:</strong> after Steps 1&ndash;6</li>
+<li><strong>Pass mark:</strong> 70%</li>
+<li><strong>Where:</strong> taken online in Navigate</li>
+</ul>
+</details>
+<details class="emt-step">
+<summary><span class="plus">+</span> Step 8: Clinical Orientation</summary>
+<ul>
+<li><strong>Three exams, all require 100%:</strong> Clinical Guidelines (10 questions, passing gives the HIPAA password), HIPAA, Universal Precautions</li>
+<li><strong>Also:</strong> sign the Clinical Guidelines Acknowledgement and Confidentiality Agreement and turn it in through the portal Support section</li>
+</ul>
+</details>
+<details class="emt-step">
+<summary><span class="plus">+</span> Step 9: Oral Board</summary>
+<ul>
+<li><strong>Format:</strong> virtual</li>
+<li><strong>When:</strong> only after coursework, skills, final exam, and clinical orientation are done</li>
+<li><strong>Result:</strong> pass/fail; one remediation allowed</li>
+</ul>
+</details>
+<details class="emt-step">
+<summary><span class="plus">+</span> Step 10: Clinical Rotations</summary>
+<ul>
+<li><strong>Hours:</strong> 24 EMS hours (2 shifts)</li>
+<li><strong>PCRs:</strong> 4 PCRs, each locked within 48 hours</li>
+</ul>
+</details>
+</details>
+</section>
+<section class="pamphlet-page" id="pamphlet-page-2" data-pamphlet-page="2" aria-label="Page 2: Workout feed" hidden>
+<h2>Workout feed</h2>
+<section id="pending-box" hidden></section>
+<section id="workout-book-box" hidden></section>
+</section>
+<section class="pamphlet-page" id="pamphlet-page-3" data-pamphlet-page="3" aria-label="Page 3: Portal selection" hidden>
+<h2>Portal selection</h2>
+<p id="cd0-line" style="font-weight:700;font-size:17px;margin:2px 0 0;">Until Monday, December 7, 2026, 12:00 AM &mdash; <span id="cd0-nums">&hellip;</span></p>
 <p style="margin:0 0 2px;">&nbsp;</p>
-<p id="cd1-line" style="font-weight:700;font-size:17px;margin:2px 0 0;">Until January 1, 2027 — <span id="cd1-nums">…</span></p>
+<p id="cd1-line" style="font-weight:700;font-size:17px;margin:2px 0 0;">Until January 1, 2027 &mdash; <span id="cd1-nums">&hellip;</span></p>
 <p style="margin:0 0 2px;">&nbsp;</p>
-<p id="cd-line" style="font-weight:700;font-size:17px;margin:2px 0 10px;">Until March 1, 2027 — <span id="cd-nums">…</span></p>
+<p id="cd-line" style="font-weight:700;font-size:17px;margin:2px 0 10px;">Until March 1, 2027 &mdash; <span id="cd-nums">&hellip;</span></p>
 <script>
 (function () {
   function fmt(ms) {
-    if (ms <= 0) return '0 days · 0 weeks · 0 minutes';
+    if (ms <= 0) return '0 days &middot; 0 weeks &middot; 0 minutes';
     var mins = Math.floor(ms / 60000);
     var days = Math.floor(ms / 86400000);
     var weeks = Math.floor(ms / 604800000);
-    return days + ' days · ' + weeks + ' weeks · ' + mins.toLocaleString('en-US') + ' minutes';
+    return days + ' days &middot; ' + weeks + ' weeks &middot; ' + mins.toLocaleString('en-US') + ' minutes';
   }
   function fmtHMS(ms) {
     if (ms <= 0) return '0 hours 0 minutes 0 seconds';
@@ -52,16 +158,12 @@
   setInterval(tickMonday, 1000);
 })();
 </script>
-
 <section id="portal-notepad-box" style="margin:6px 0 14px;"></section>
-
 <nav id="crumb-nav">
 <button id="back-btn" class="back-btn" hidden></button>
 <p id="crumb" class="crumb">Exams</p>
 </nav>
-
 <p id="cat-links" hidden></p>
-
 <section id="level-categories"></section>
 <section id="level-chapters" hidden></section>
 <section id="level-exams" hidden>
@@ -69,17 +171,16 @@
 <p id="empty" hidden>No exams yet.</p>
 </section>
 <section id="checklist-box" hidden>
-<h2 class="cl-title">Checklist notepad</h2>
-<ul id="cl-list" class="cl-list"></ul>
-<p id="cl-empty" class="cl-empty">No notes yet.</p>
-<p class="cl-add"><input id="cl-input" type="text" placeholder="Write a note\u2026" size="32"><button id="cl-add-btn" type="button">Add</button></p>
+<h2>Checklist notepad</h2>
+<ul id="cl-list" style="text-align:left"></ul>
+<p id="cl-empty" hidden>Notepad is empty. Add a note below.</p>
+<p class="cl-add"><input id="cl-input" placeholder="Write a note&hellip;" maxlength="200"> <button id="cl-add-btn">Add</button></p>
 </section>
-<section id="pending-box" hidden></section>
-<section id="workout-book-box" hidden></section>
 <section id="portal-box" hidden></section>
 <section id="inventory-box" hidden>
-<h2 class="check-cat">Drive Inventory</h2>
-<p class="check-note"><a href="https://docs.google.com/document/d/1XK_-t745WdVbLiO-Yh92plbiyubyNZQkiHIB-svpjVI/edit" target="_blank" rel="noopener">Exams and Textbooks — Drive Inventory</a></p>
+<h2>Drive Inventory</h2>
+<p><a href="https://docs.google.com/spreadsheets/d/1Rr9L8V3Hk4Rq2aP9p9U0sO7LQy0u7KXgJ9WkQKZg0" target="_blank" rel="noopener">Open Drive Inventory</a></p>
+</section>
 </section>
 </main>
 <script src="exams.js?v=23"></script>
@@ -89,5 +190,6 @@
 <script src="workout-book.js?v=4"></script>
 <script src="portal-notepad.js?v=1"></script>
 <script src="sync.js?v=8"></script>
+<script src="pamphlet.js?v=1"></script>
 </body>
 </html>
