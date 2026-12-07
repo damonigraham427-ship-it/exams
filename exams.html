@@ -124,11 +124,11 @@
 <script>
 (function () {
   function fmt(ms) {
-    if (ms <= 0) return '0 days &middot; 0 weeks &middot; 0 minutes';
+    if (ms <= 0) return '0 days \u00b7 0 weeks \u00b7 0 minutes';
     var mins = Math.floor(ms / 60000);
     var days = Math.floor(ms / 86400000);
     var weeks = Math.floor(ms / 604800000);
-    return days + ' days &middot; ' + weeks + ' weeks &middot; ' + mins.toLocaleString('en-US') + ' minutes';
+    return days + ' days \u00b7 ' + weeks + ' weeks \u00b7 ' + mins.toLocaleString('en-US') + ' minutes';
   }
   function fmtHMS(ms) {
     if (ms <= 0) return '0 hours 0 minutes 0 seconds';
