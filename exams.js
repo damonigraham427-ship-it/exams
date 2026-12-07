@@ -109,15 +109,7 @@ function renderCategories() {
       // records) — the portal is gone, his workout data is not.
       return;
     }
-    if (c === 'NREMT') {
-      // NREMT spawned to its own site (Damoni, Nov 24, 2026); this card is
-      // the way into it. Its entries stay in this index so the portals
-      // keep counting them here.
-      wrap.appendChild(navCard(c, 'its own site \u00B7 4 chapters', PALETTE[i % PALETTE.length], () => {
-        location.href = 'https://damonigraham427-ship-it.github.io/nremt/';
-      }));
-      return;
-    }
+  if (c === 'NREMT') { return; } // NREMT portal merged into Pocket Prep Page 2 (Dec 7, 2026): no door here. if (c === '') { return; } //  portal
     if (c === 'Anatomy') {
       // Anatomy spawned to its own site (Damoni, Nov 30, 2026): topic
       // pies by body system plus a basics pie. Its entries stay in this
