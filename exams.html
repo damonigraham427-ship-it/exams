@@ -6,7 +6,7 @@
 <title>Exams</title>
 <link rel="stylesheet" href="style.css">
 <style>
-/* Pamphlet: three pages, one visible at a time. */
+/* Pamphlet: four pages, one visible at a time. */
 .pamphlet-nav { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; align-items: center; margin: 0 0 1rem; }
 .pamphlet-tab { padding: 0.55rem 1.1rem; font-size: 1rem; font-weight: 700; background: #fff; border: 2px solid #1e3a8a; border-radius: 8px; color: #1e3a8a; cursor: pointer; }
 .pamphlet-tab[aria-current="page"] { background: #1e3a8a; color: #fff; }
@@ -32,6 +32,7 @@
 <button type="button" class="pamphlet-tab" data-pamphlet-page="1" aria-current="page">Page 1</button>
 <button type="button" class="pamphlet-tab" data-pamphlet-page="2">Page 2</button>
 <button type="button" class="pamphlet-tab" data-pamphlet-page="3">Page 3</button>
+<button type="button" class="pamphlet-tab" data-pamphlet-page="4">Page 4</button>
 <button type="button" class="pamphlet-prev" id="pamphlet-prev">&larr; Previous</button>
 <button type="button" class="pamphlet-next" id="pamphlet-next">Next &rarr;</button>
 </nav>
@@ -327,12 +328,26 @@
   </details>
 </details>
 </section>
-<section class="pamphlet-page" id="pamphlet-page-2" data-pamphlet-page="2" aria-label="Page 2: Workout feed" hidden>
+<section class="pamphlet-page" id="pamphlet-page-2" data-pamphlet-page="2" aria-label="Page 2: Date-Specific Tasks" hidden>
+<h2>Date-Specific Tasks</h2>
+<details class="emt-step">
+  <summary><span class="plus">+</span> AHA BLS Certification</summary>
+  <ul>
+    <li><strong>Required:</strong> AHA BLS for Healthcare Provider card (Heartsaver does not count; online-only does not count)</li>
+    <li><strong>When:</strong> after the Chapter 24 quiz</li>
+    <li><strong>Through RC Health:</strong> $90 total (online course + skills testing + card)</li>
+    <li><strong>Online part:</strong> 3-4 hours at home</li>
+    <li><strong>In person:</strong> one visit, one day (skills test at a training center)</li>
+    <li>Card valid 2 years; needed before the Final Exam unlocks</li>
+  </ul>
+</details>
+</section>
+<section class="pamphlet-page" id="pamphlet-page-3" data-pamphlet-page="3" aria-label="Page 3: Workout feed" hidden>
 <h2>Workout feed</h2>
 <section id="pending-box" hidden></section>
 <section id="workout-book-box" hidden></section>
 </section>
-<section class="pamphlet-page" id="pamphlet-page-3" data-pamphlet-page="3" aria-label="Page 3: Portal selection" hidden>
+<section class="pamphlet-page" id="pamphlet-page-4" data-pamphlet-page="4" aria-label="Page 4: Portal selection" hidden>
 <h2>Portal selection</h2>
 <p id="cd0-line" style="font-weight:700;font-size:17px;margin:2px 0 0;">Until Monday, December 7, 2026, 12:00 AM &mdash; <span id="cd0-nums">&hellip;</span></p>
 <p style="margin:0 0 2px;">&nbsp;</p>
