@@ -1,11 +1,11 @@
-// Pamphlet for exams.html: three pages, one visible at a time.
-// Page 1: News feed (EMT - Remaining Steps). Page 2: Workout feed.
-// Page 3: Portal selection (counters, Notepad, portal doors and the
+// Pamphlet for exams.html: four pages, one visible at a time.
+// Page 1: News feed (EMT - Remaining Steps). Page 2: Date-Specific Tasks.
+// Page 3: Workout feed. Page 4: Portal selection (counters, Notepad, portal doors and the
 // rest of the portal home view). The existing sections were moved
 // into these pages in exams.html; their ids, links and storage keys
 // are unchanged, so the existing scripts keep working as before.
 (function () {
-  var pages = [1, 2, 3];
+  var pages = [1, 2, 3, 4];
   var current = 1;
 
   function pageEl(n) {
@@ -13,8 +13,8 @@
   }
 
   // Return the portal itself to its home (categories) view, so the
-  // workout sections on Page 2 are shown instead of a portal's
-  // chapter or exam list. Only used when leaving Page 3.
+  // workout sections on Page 3 are shown instead of a portal's
+  // chapter or exam list. Only used when leaving Page 4.
   function backToCategories() {
     var chapters = document.getElementById('level-chapters');
     var exams = document.getElementById('level-exams');
@@ -30,7 +30,7 @@
   function showPage(n) {
     n = Number(n);
     if (pages.indexOf(n) === -1) n = 1;
-    if (n !== 3) backToCategories();
+    if (n !== 4) backToCategories();
     current = n;
     pages.forEach(function (p) {
       var el = pageEl(p);
@@ -54,7 +54,7 @@
     var prev = document.getElementById('pamphlet-prev');
     var next = document.getElementById('pamphlet-next');
     if (prev) prev.disabled = (n === 1);
-    if (next) next.disabled = (n === 3);
+    if (next) next.disabled = (n === 4);
     window.scrollTo(0, 0);
   }
 
@@ -69,14 +69,14 @@
   });
   var nextBtn = document.getElementById('pamphlet-next');
   if (nextBtn) nextBtn.addEventListener('click', function () {
-    if (current < 3) showPage(current + 1);
+    if (current < 4) showPage(current + 1);
   });
 
   // Open on Page 1, except when the page was opened directly into a
-  // portal (?cat=...), where Page 3 holds that portal's content.
+  // portal (?cat=...), where Page 4 holds that portal's content.
   var params = new URLSearchParams(window.location.search || '');
   if (params.get('cat')) {
-    showPage(3);
+    showPage(4);
   } else {
     showPage(1);
   }
