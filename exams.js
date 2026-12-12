@@ -337,6 +337,12 @@ function renderCategories() {
   wrap.appendChild(navCard('OpenTubeX', 'its own site \u00B7 private YouTube client', '#dc2626', () => {
     location.href = 'https://damonigraham427-ship-it.github.io/opentubex/';
   }));
+  // Baseline portal door (Damoni, Dec 12, 2026): historical case-study
+  // baselines on its own site — appended beside OpenTubeX, not an exam
+  // category. Starts on page 2; he moves it himself.
+  wrap.appendChild(navCard('Baseline', 'its own site \u00B7 2008 Financial Crisis \u00B7 2 timelines \u00B7 55 entries', '#173a5e', () => {
+    location.href = 'https://damonigraham427-ship-it.github.io/baseline/';
+  }));
   // Two-page portal layout (Damoni, Nov 30, 2026): portal-pages.js sorts
   // the doors into page 1 / page 2 per his saved arrangement.
   if (window.portalPagesApply) window.portalPagesApply();
