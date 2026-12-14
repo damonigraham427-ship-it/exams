@@ -97,6 +97,13 @@
     card.append(summary,controls);list.append(card);
   }
   }
+  const patientGroup=document.getElementById('patient-assessment-exams');
+  if(patientGroup){
+    mount(patientGroup,['medical','trauma'].map(side=>{
+      const set=bank.find(item=>item.id===side);
+      return {...set,part:(side==='medical'?'Medical':'Trauma')+' Point System'};
+    }));
+  }
   const criticalGroup=document.getElementById('critical-fails-exams');
   if(criticalGroup){
     mount(criticalGroup,['medical','trauma'].map(side=>{
@@ -106,6 +113,6 @@
   }
   for(const side of ['medical','trauma']){
     const root=document.getElementById(side+'-assessment-exams');
-    if(root)mount(root,['-scene','-primary','-history','-secondary',...(side==='medical'?['-vitals']:[]),'-reassessment','',...(criticalGroup?[]:['-critical']),'-steps'].map(suffix=>bank.find(set=>set.id===side+suffix)).filter(Boolean));
+    if(root)mount(root,['-scene','-primary','-history','-secondary',...(side==='medical'?['-vitals']:[]),'-reassessment',...(patientGroup?[]:['']),...(criticalGroup?[]:['-critical']),'-steps'].map(suffix=>bank.find(set=>set.id===side+suffix)).filter(Boolean));
   }
 })();
