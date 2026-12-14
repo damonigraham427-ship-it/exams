@@ -97,8 +97,15 @@
     card.append(summary,controls);list.append(card);
   }
   }
+  const criticalGroup=document.getElementById('critical-fails-exams');
+  if(criticalGroup){
+    mount(criticalGroup,['medical','trauma'].map(side=>{
+      const set=bank.find(item=>item.id===side+'-critical');
+      return {...set,part:(side==='medical'?'Medical':'Trauma')+' Critical Fails'};
+    }));
+  }
   for(const side of ['medical','trauma']){
     const root=document.getElementById(side+'-assessment-exams');
-    if(root)mount(root,['-scene','-primary','-history','-secondary',...(side==='medical'?['-vitals']:[]),'-reassessment','','-critical','-steps'].map(suffix=>bank.find(set=>set.id===side+suffix)).filter(Boolean));
+    if(root)mount(root,['-scene','-primary','-history','-secondary',...(side==='medical'?['-vitals']:[]),'-reassessment','',...(criticalGroup?[]:['-critical']),'-steps'].map(suffix=>bank.find(set=>set.id===side+suffix)).filter(Boolean));
   }
 })();
