@@ -42,17 +42,17 @@
 #prefix-practice .prefix-status { font-weight:700; }
 #prefix-practice textarea { box-sizing:border-box; display:block; width:100%; min-height:5rem; font:inherit; }
 #prefix-practice [hidden] { display:none; }
-#assessment-point-exams .assessment-buttons { display:flex; flex-wrap:wrap; gap:.45rem; align-items:center; margin:.45rem 0; }
-#assessment-point-exams button { font:inherit; padding:.3rem .65rem; border:1px solid #cbd5e1; border-radius:.45rem; color:#172554; background:#f8fafc; cursor:pointer; }
-#assessment-point-exams button:focus-visible { outline:2px solid #1d4ed8; outline-offset:2px; }
-#assessment-point-exams .assessment-choice { display:block; width:100%; text-align:left; margin:.45rem 0; }
-#assessment-point-exams .assessment-choice:disabled { opacity:1; cursor:default; }
-#assessment-point-exams .assessment-right { background:#dcfce7; border-color:#15803d; }
-#assessment-point-exams .assessment-wrong { background:#fee2e2; border-color:#b91c1c; }
-#assessment-point-exams .assessment-review { border-top:1px solid #dbe3ed; padding:.5rem 0; }
-#assessment-point-exams .assessment-status { font-weight:700; }
-#assessment-point-exams textarea { box-sizing:border-box; display:block; width:100%; min-height:5rem; font:inherit; }
-#assessment-point-exams [hidden] { display:none; }
+.assessment-exams .assessment-buttons { display:flex; flex-wrap:wrap; gap:.45rem; align-items:center; margin:.45rem 0; }
+.assessment-exams button { font:inherit; padding:.3rem .65rem; border:1px solid #cbd5e1; border-radius:.45rem; color:#172554; background:#f8fafc; cursor:pointer; }
+.assessment-exams button:focus-visible { outline:2px solid #1d4ed8; outline-offset:2px; }
+.assessment-exams .assessment-choice { display:block; width:100%; text-align:left; margin:.45rem 0; }
+.assessment-exams .assessment-choice:disabled { opacity:1; cursor:default; }
+.assessment-exams .assessment-right { background:#dcfce7; border-color:#15803d; }
+.assessment-exams .assessment-wrong { background:#fee2e2; border-color:#b91c1c; }
+.assessment-exams .assessment-review { border-top:1px solid #dbe3ed; padding:.5rem 0; }
+.assessment-exams .assessment-status { font-weight:700; }
+.assessment-exams textarea { box-sizing:border-box; display:block; width:100%; min-height:5rem; font:inherit; }
+.assessment-exams [hidden] { display:none; }
 </style>
 </head>
 <body>
@@ -717,14 +717,21 @@
 <section class="pamphlet-page" id="pamphlet-page-8" data-pamphlet-page="8" aria-label="Page 8" hidden>
 <h2>Page 8</h2>
 <a class="nav-card pocket-prep-door" style="border-top-color:#2563eb" href="https://drive.google.com/drive/folders/1Y2mDTrXhZmwrENjVCHZq-pO7BUblU3rR?usp=drive_link" target="_blank" rel="noopener noreferrer">Skills Sequence<small>Google Drive</small></a>
-<details class="emt-tab" id="assessment-point-exams">
-<summary><span class="plus" aria-hidden="true">+</span> Patient Assessment Point-System Exams</summary>
-<p>Two 25-question practice exams on the Medical and Trauma Patient Assessment sections only. Each tests point values, partial-credit totals, time limits, or critical failures. Your quiz score is out of 25; it is not the 42-point skills-station grade.</p>
-<div id="assessment-set-list"></div>
-<div id="assessment-quiz-panel" hidden></div>
-<p><small>Study references: <a href="https://drive.google.com/file/d/1zuMBP5SPUz5Ies3sMYyWCfYVVgDM1zhu/view" target="_blank" rel="noopener noreferrer">Medical v2</a> · <a href="https://drive.google.com/file/d/1pC55WoVUElAkFXs_ErXfzgKIzKSbZaGl/view" target="_blank" rel="noopener noreferrer">Trauma v2</a>. These exams use the supplied 2024 packet rubrics. Use the current instructor sheet for grading.</small></p>
+<details class="emt-tab assessment-exams" id="medical-assessment-exams">
+<summary><span class="plus" aria-hidden="true">+</span> Medical Exams</summary>
+<p>Patient Assessment only: practice the point breakdowns or drill which mistakes are critical failures. Your practice scores are separate from the 42-point skills-station rubric.</p>
+<div class="assessment-set-list"></div>
+<div class="assessment-quiz-panel" hidden></div>
+<p><small>Study reference: <a href="https://drive.google.com/file/d/1zuMBP5SPUz5Ies3sMYyWCfYVVgDM1zhu/view" target="_blank" rel="noopener noreferrer">Medical v2 Patient Assessment</a>. Use your instructor’s current sheet for official grading.</small></p>
 </details>
-<script defer src="assessment-points.js?v=1"></script>
+<details class="emt-tab assessment-exams" id="trauma-assessment-exams">
+<summary><span class="plus" aria-hidden="true">+</span> Trauma Exams</summary>
+<p>Patient Assessment only: practice the point breakdowns or drill which mistakes are critical failures. Your practice scores are separate from the 42-point skills-station rubric.</p>
+<div class="assessment-set-list"></div>
+<div class="assessment-quiz-panel" hidden></div>
+<p><small>Study reference: <a href="https://drive.google.com/file/d/1pC55WoVUElAkFXs_ErXfzgKIzKSbZaGl/view" target="_blank" rel="noopener noreferrer">Trauma v2 Patient Assessment</a>. Use your instructor’s current sheet for official grading.</small></p>
+</details>
+<script defer src="assessment-points.js?v=2"></script>
 </section>
 </main>
 <script src="exams.js?v=24"></script>
