@@ -89,15 +89,25 @@
       r.notes=field.value;feedback.textContent=save()?'Notes saved in this browser.':'Notes are available only until the page closes.';
     }),feedback);
   }
+  let patientCategory;
   for(const set of sets){
-    const card=el('details',undefined,'emt-step'),summary=el('summary'),plus=el('span','+','plus');plus.setAttribute('aria-hidden','true');
-    const patientCategory=set.id==='medical'||set.id==='trauma';
-    summary.append(plus,document.createTextNode(patientCategory?'Patient Assessment':set.part+' · '+set.questions.length+' questions'));
+    const patientTest=/^(medical|trauma)(-steps)?$/.test(set.id);
+    if(patientTest&&!patientCategory){
+      patientCategory=el('details',undefined,'emt-step');
+      const label=el('summary'),marker=el('span','+','plus');
+      marker.setAttribute('aria-hidden','true');
+      label.append(marker,document.createTextNode('Patient Assessment'));
+      patientCategory.append(label);
+      list.append(patientCategory);
+    }
+    const card=el('details',undefined,'emt-step'),summary=el('summary'),plus=el('span','+','plus');
+    plus.setAttribute('aria-hidden','true');
+    const part=patientTest?set.part.replace(/^Patient Assessment /,''):set.part;
+    summary.append(plus,document.createTextNode(part+' · '+set.questions.length+' questions'));
     const controls=el('div',undefined,'assessment-buttons');
     controls.append(button('Start quiz',()=>start(set)),button('Incorrect',()=>review(set,false)),button('Correct',()=>review(set,true)),button('Tier 1',()=>notes(set)));
-    card.append(summary);
-    if(patientCategory)card.append(el('p','Point System · '+set.questions.length+' questions'));
-    card.append(controls);list.append(card);
+    card.append(summary,controls);
+    (patientTest?patientCategory:list).append(card);
   }
   }
   const criticalGroup=document.getElementById('critical-fails-exams');
