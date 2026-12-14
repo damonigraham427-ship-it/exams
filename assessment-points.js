@@ -89,25 +89,31 @@
       r.notes=field.value;feedback.textContent=save()?'Notes saved in this browser.':'Notes are available only until the page closes.';
     }),feedback);
   }
+  const isCriticalGroup=root.id==='critical-fails-exams';
+  function category(name){
+    const details=el('details',undefined,'emt-step');
+    const summary=el('summary'),plus=el('span','+','plus');
+    plus.setAttribute('aria-hidden','true');
+    summary.append(plus,document.createTextNode(name));
+    details.append(summary);
+    list.append(details);
+    return details;
+  }
   let patientCategory;
   for(const set of sets){
     const patientTest=/^(medical|trauma)(-steps)?$/.test(set.id);
-    if(patientTest&&!patientCategory){
-      patientCategory=el('details',undefined,'emt-step');
-      const label=el('summary'),marker=el('span','+','plus');
-      marker.setAttribute('aria-hidden','true');
-      label.append(marker,document.createTextNode('Patient Assessment'));
-      patientCategory.append(label);
-      list.append(patientCategory);
-    }
-    const card=el('details',undefined,'emt-step'),summary=el('summary'),plus=el('span','+','plus');
-    plus.setAttribute('aria-hidden','true');
-    const part=patientTest?set.part.replace(/^Patient Assessment /,''):set.part;
-    summary.append(plus,document.createTextNode(part+' · '+set.questions.length+' questions'));
+    if(patientTest&&!patientCategory)patientCategory=category('Patient Assessment');
+    const parent=isCriticalGroup?list:patientTest?patientCategory:category(set.part);
+    const row=el('div',undefined,'assessment-quiz-entry');
+    const name=patientTest?set.part.replace(/^Patient Assessment /,''):isCriticalGroup?set.part:'Practice quiz';
+    const heading=el('p',name+' · '+set.questions.length+' questions');
+    heading.className='assessment-quiz-name';
     const controls=el('div',undefined,'assessment-buttons');
-    controls.append(button('Start quiz',()=>start(set)),button('Incorrect',()=>review(set,false)),button('Correct',()=>review(set,true)),button('Tier 1',()=>notes(set)));
-    card.append(summary,controls);
-    (patientTest?patientCategory:list).append(card);
+    const startButton=button('Start quiz',()=>start(set));
+    startButton.setAttribute('aria-label','Start quiz: '+(name==='Practice quiz'?set.part:name));
+    controls.append(startButton,button('Incorrect',()=>review(set,false)),button('Correct',()=>review(set,true)),button('Tier 1',()=>notes(set)));
+    row.append(heading,controls);
+    parent.append(row);
   }
   }
   const criticalGroup=document.getElementById('critical-fails-exams');
