@@ -102,7 +102,7 @@
   let patientCategory;
   for(const set of sets){
     const patientTest=/^(medical|trauma)(-steps)?$/.test(set.id);
-    if(patientTest&&!patientCategory)patientCategory=category('Patient Assessment');
+    if(patientTest&&!patientCategory)patientCategory=category('Patient Assessment Overview');
     const parent=isCriticalGroup?list:patientTest?patientCategory:category(set.part);
     const row=el('div',undefined,'assessment-quiz-entry');
     const name=patientTest?set.part.replace(/^Patient Assessment /,''):isCriticalGroup?set.part:'Practice quiz';
