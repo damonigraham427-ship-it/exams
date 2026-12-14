@@ -30,6 +30,18 @@
 .baseline-table tbody th { width:32%; }
 .baseline-group[hidden], .baseline-table tr[hidden] { display:none; }
 @media(max-width:500px) { .baseline-table { font-size:.9rem; } .baseline-table th,.baseline-table td { padding:.45rem .25rem; } }
+
+#prefix-practice .prefix-buttons { display:flex; flex-wrap:wrap; gap:.45rem; align-items:center; margin:.45rem 0; }
+#prefix-practice button { font:inherit; padding:.3rem .65rem; border:1px solid #cbd5e1; border-radius:.45rem; color:#172554; background:#f8fafc; cursor:pointer; }
+#prefix-practice button:focus-visible { outline:2px solid #1d4ed8; outline-offset:2px; }
+#prefix-practice .prefix-choice { display:block; width:100%; text-align:left; margin:.45rem 0; }
+#prefix-practice .prefix-choice:disabled { opacity:1; cursor:default; }
+#prefix-practice .prefix-right { background:#dcfce7; border-color:#15803d; }
+#prefix-practice .prefix-wrong { background:#fee2e2; border-color:#b91c1c; }
+#prefix-practice .prefix-review { border-top:1px solid #dbe3ed; padding:.5rem 0; }
+#prefix-practice .prefix-status { font-weight:700; }
+#prefix-practice textarea { box-sizing:border-box; display:block; width:100%; min-height:5rem; font:inherit; }
+#prefix-practice [hidden] { display:none; }
 </style>
 </head>
 <body>
@@ -681,6 +693,14 @@
   });
 })();
 </script>
+<details class="emt-tab" id="prefix-practice">
+<summary><span class="plus" aria-hidden="true">+</span> Prefixes and combining forms</summary>
+<p>30 quizzes in worksheet order. Each uses three different terms built from the selected word part. Choose an answer for immediate feedback.</p>
+<div id="prefix-set-list"></div>
+<div id="prefix-quiz-panel" hidden></div>
+<p><small>Word-part reference: <a href="https://medlineplus.gov/appendixa.html">MedlinePlus medical word parts</a>. These are vocabulary practice questions, not treatment protocols.</small></p>
+</details>
+<script defer src="prefix-practice.js?v=1"></script>
 </section>
 </main>
 <script src="exams.js?v=24"></script>
