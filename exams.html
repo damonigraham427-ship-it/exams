@@ -50,7 +50,13 @@
 .assessment-exams .assessment-right { background:#dcfce7; border-color:#15803d; }
 .assessment-exams .assessment-wrong { background:#fee2e2; border-color:#b91c1c; }
 .assessment-exams .assessment-review { border-top:1px solid #dbe3ed; padding:.5rem 0; }
-.assessment-exams .assessment-status { font-weight:700; }
+.assessment-exams .assessment-status { font-weight:700; margin:.35rem 0; }
+.assessment-exams .assessment-status:empty { margin:0; }
+.assessment-exams .assessment-quiz-panel h3 { margin:.45rem 0; }
+.assessment-exams .assessment-quiz-panel h4 { margin:.45rem 0; }
+.assessment-exams .assessment-progress { margin:0; font-size:.92em; }
+.assessment-exams .assessment-review p { margin:.3rem 0; }
+.assessment-exams .assessment-review details > summary { cursor:pointer; }
 .assessment-exams textarea { box-sizing:border-box; display:block; width:100%; min-height:5rem; font:inherit; }
 .assessment-exams [hidden] { display:none; }
 </style>
@@ -719,19 +725,20 @@
 <a class="nav-card pocket-prep-door" style="border-top-color:#2563eb" href="https://drive.google.com/drive/folders/1Y2mDTrXhZmwrENjVCHZq-pO7BUblU3rR?usp=drive_link" target="_blank" rel="noopener noreferrer">Skills Sequence<small>Google Drive</small></a>
 <details class="emt-tab assessment-exams" id="medical-assessment-exams">
 <summary><span class="plus" aria-hidden="true">+</span> Medical Exams</summary>
-<p>Patient Assessment only: practice checklist step counts, point breakdowns, or critical fails. Your practice scores are separate from the 42-point skills-station rubric.</p>
 <div class="assessment-set-list"></div>
 <div class="assessment-quiz-panel" hidden></div>
-<p><small>Study reference: <a href="https://drive.google.com/file/d/1zuMBP5SPUz5Ies3sMYyWCfYVVgDM1zhu/view" target="_blank" rel="noopener noreferrer">Medical v2 Patient Assessment</a>. Use your instructor’s current sheet for official grading.</small></p>
 </details>
 <details class="emt-tab assessment-exams" id="trauma-assessment-exams">
 <summary><span class="plus" aria-hidden="true">+</span> Trauma Exams</summary>
-<p>Patient Assessment only: practice checklist step counts, point breakdowns, or critical fails. Your practice scores are separate from the 42-point skills-station rubric.</p>
 <div class="assessment-set-list"></div>
 <div class="assessment-quiz-panel" hidden></div>
-<p><small>Study reference: <a href="https://drive.google.com/file/d/1pC55WoVUElAkFXs_ErXfzgKIzKSbZaGl/view" target="_blank" rel="noopener noreferrer">Trauma v2 Patient Assessment</a>. Use your instructor’s current sheet for official grading.</small></p>
 </details>
-<script defer src="assessment-points.js?v=3"></script>
+<details class="emt-tab" id="assessment-study-references">
+<summary><span class="plus" aria-hidden="true">+</span> Patient Assessment study references</summary>
+<ul><li><a href="https://drive.google.com/file/d/1zuMBP5SPUz5Ies3sMYyWCfYVVgDM1zhu/view" target="_blank" rel="noopener noreferrer">Medical v2 Patient Assessment</a></li><li><a href="https://drive.google.com/file/d/1pC55WoVUElAkFXs_ErXfzgKIzKSbZaGl/view" target="_blank" rel="noopener noreferrer">Trauma v2 Patient Assessment</a></li></ul>
+<p><small>Use your instructor’s current sheet for official grading.</small></p>
+</details>
+<script defer src="assessment-points.js?v=4"></script>
 </section>
 </main>
 <script src="exams.js?v=24"></script>

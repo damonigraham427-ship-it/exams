@@ -32,8 +32,14 @@
   }
   function start(set){attempt={set,at:0,answers:{}};question();}
   function question(){
-    const run=attempt,{set,at}=run;frame(set,'Multiple-choice quiz');
-    const q=set.questions[at],progress=el('p','Question '+(at+1)+' of '+set.questions.length+' · '+q.label),prompt=el('h4',q.stem);
+    const run=attempt,{set,at}=run;
+    list.hidden=true;panel.hidden=false;
+    const q=set.questions[at],prompt=el('h3',q.stem);
+    prompt.tabIndex=-1;
+    const progress=el('span',(at+1)+' / '+set.questions.length,'assessment-progress');
+    progress.setAttribute('aria-label','Question '+(at+1)+' of '+set.questions.length);
+    const top=el('div',undefined,'assessment-buttons');
+    top.append(button('← All exams',back),progress);
     let answered=false;
     const feedback=el('p',undefined,'assessment-status');feedback.setAttribute('role','status');feedback.setAttribute('aria-live','polite');
     const step=button(at+1===set.questions.length?'Finish quiz':'Next question',()=>{
@@ -43,10 +49,11 @@
     const choices=q.choices.map((choice,i)=>button(choice,()=>{
       if(answered||attempt!==run)return;answered=true;run.answers[q.id]=i;
       choices.forEach((b,j)=>{b.disabled=true;if(j===q.answer)b.classList.add('assessment-right');else if(j===i)b.classList.add('assessment-wrong');});
-      feedback.textContent=(i===q.answer?'Correct. ':'Incorrect. Correct answer: '+q.choices[q.answer]+'. ')+q.explanation;
+      feedback.textContent=i===q.answer?'Correct.':'Incorrect. Correct choice highlighted.';
       step.disabled=false;step.focus();
     },'assessment-choice'));
-    panel.append(progress,prompt,...choices,feedback,step);
+    panel.replaceChildren(top,prompt,...choices,feedback,step);
+    prompt.focus({preventScroll:true});
   }
   function finish(run){
     const {set,answers}=run;record(set).answers={...answers};const durable=save();
@@ -61,8 +68,14 @@
     if(!rows.length)panel.append(el('p',Object.keys(r.answers).length?'No '+(match?'correct':'incorrect')+' answers in the last completed quiz.':'Complete this quiz to see your answers here.'));
     for(const q of rows){
       const section=el('article',undefined,'assessment-review');
-      section.append(el('h4',q.stem),el('p','Your answer: '+q.choices[r.answers[q.id]]),el('p','Correct answer: '+q.choices[q.answer]));
-      if(q.label!=='Clinical application')section.append(el('p',q.explanation));
+      section.append(el('h4',q.stem));
+      if(!match)section.append(el('p','Your answer: '+q.choices[r.answers[q.id]]));
+      section.append(el('p','Correct answer: '+q.choices[q.answer]));
+      if(q.explanation){
+        const explanation=el('details');
+        explanation.append(el('summary','Explanation'),el('p',q.explanation));
+        section.append(explanation);
+      }
       panel.append(section);
     }
     panel.append(button('Start quiz',()=>start(set)));
