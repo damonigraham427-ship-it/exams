@@ -40,6 +40,8 @@
 #prefix-practice .prefix-wrong { background:#fee2e2; border-color:#b91c1c; }
 #prefix-practice .prefix-review { border-top:1px solid #dbe3ed; padding:.5rem 0; }
 #prefix-practice .prefix-status { font-weight:700; }
+#prefix-practice .prefix-row { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0 .75rem; padding:.25rem 0; border-bottom:1px solid #dbe3ed; }
+#prefix-practice .prefix-row h4 { margin:.25rem 0; }
 #prefix-practice textarea { box-sizing:border-box; display:block; width:100%; min-height:5rem; font:inherit; }
 #prefix-practice [hidden] { display:none; }
 .assessment-exams .assessment-buttons { display:flex; flex-wrap:wrap; gap:.45rem; align-items:center; margin:.45rem 0; }
@@ -716,12 +718,20 @@
 </script>
 <details class="emt-tab" id="prefix-practice">
 <summary><span class="plus" aria-hidden="true">+</span> Prefixes and combining forms</summary>
-<p>30 quizzes in worksheet order. Each uses three different terms built from the selected word part. Choose an answer for immediate feedback.</p>
+<div id="prefix-menu">
+<details class="emt-step" id="prefix-topics">
+<summary><span class="plus" aria-hidden="true">+</span> By Topic · 30 quizzes</summary>
 <div id="prefix-set-list"></div>
+</details>
+<details class="emt-step" id="prefix-mixed">
+<summary><span class="plus" aria-hidden="true">+</span> Mixed Exams · 6 exams</summary>
+<div id="prefix-mixed-list"></div>
+</details>
+</div>
 <div id="prefix-quiz-panel" hidden></div>
 <p><small>Word-part reference: <a href="https://medlineplus.gov/appendixa.html">MedlinePlus medical word parts</a>. These are vocabulary practice questions, not treatment protocols.</small></p>
 </details>
-<script defer src="prefix-practice.js?v=1"></script>
+<script defer src="prefix-practice.js?v=3"></script>
 </section>
 <section class="pamphlet-page" id="pamphlet-page-8" data-pamphlet-page="8" aria-label="Page 8" hidden>
 <h2>Page 8</h2>
