@@ -1,11 +1,11 @@
-// Pamphlet for exams.html: four pages, one visible at a time.
+// Pamphlet for exams.html: five pages, one visible at a time.
 // Page 1: News feed (EMT - Remaining Steps). Page 2: Date-Specific Tasks.
 // Page 3: Workout feed. Page 4: Portal selection (counters, Notepad, portal doors and the
-// rest of the portal home view). The existing sections were moved
+// rest of the portal home view). Page 5: Pocket Prep page portals. The existing sections were moved
 // into these pages in exams.html; their ids, links and storage keys
 // are unchanged, so the existing scripts keep working as before.
 (function () {
-  var pages = [1, 2, 3, 4];
+  var pages = [1, 2, 3, 4, 5];
   var current = 1;
 
   function pageEl(n) {
@@ -54,7 +54,7 @@
     var prev = document.getElementById('pamphlet-prev');
     var next = document.getElementById('pamphlet-next');
     if (prev) prev.disabled = (n === 1);
-    if (next) next.disabled = (n === 4);
+    if (next) next.disabled = (n === 5);
     window.scrollTo(0, 0);
   }
 
@@ -69,7 +69,7 @@
   });
   var nextBtn = document.getElementById('pamphlet-next');
   if (nextBtn) nextBtn.addEventListener('click', function () {
-    if (current < 4) showPage(current + 1);
+    if (current < 5) showPage(current + 1);
   });
 
   // Open on Page 1, except when the page was opened directly into a
