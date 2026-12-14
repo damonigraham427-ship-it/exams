@@ -91,18 +91,14 @@
   }
   for(const set of sets){
     const card=el('details',undefined,'emt-step'),summary=el('summary'),plus=el('span','+','plus');plus.setAttribute('aria-hidden','true');
-    summary.append(plus,document.createTextNode(set.part+' · '+set.questions.length+' questions'));
+    const patientCategory=set.id==='medical'||set.id==='trauma';
+    summary.append(plus,document.createTextNode(patientCategory?'Patient Assessment':set.part+' · '+set.questions.length+' questions'));
     const controls=el('div',undefined,'assessment-buttons');
     controls.append(button('Start quiz',()=>start(set)),button('Incorrect',()=>review(set,false)),button('Correct',()=>review(set,true)),button('Tier 1',()=>notes(set)));
-    card.append(summary,controls);list.append(card);
+    card.append(summary);
+    if(patientCategory)card.append(el('p','Point System · '+set.questions.length+' questions'));
+    card.append(controls);list.append(card);
   }
-  }
-  const patientGroup=document.getElementById('patient-assessment-exams');
-  if(patientGroup){
-    mount(patientGroup,['medical','trauma'].map(side=>{
-      const set=bank.find(item=>item.id===side);
-      return {...set,part:(side==='medical'?'Medical':'Trauma')+' Point System'};
-    }));
   }
   const criticalGroup=document.getElementById('critical-fails-exams');
   if(criticalGroup){
@@ -113,6 +109,6 @@
   }
   for(const side of ['medical','trauma']){
     const root=document.getElementById(side+'-assessment-exams');
-    if(root)mount(root,['-scene','-primary','-history','-secondary',...(side==='medical'?['-vitals']:[]),'-reassessment',...(patientGroup?[]:['']),...(criticalGroup?[]:['-critical']),'-steps'].map(suffix=>bank.find(set=>set.id===side+suffix)).filter(Boolean));
+    if(root)mount(root,['-scene','-primary','-history','-secondary',...(side==='medical'?['-vitals']:[]),'-reassessment','',...(criticalGroup?[]:['-critical']),'-steps'].map(suffix=>bank.find(set=>set.id===side+suffix)).filter(Boolean));
   }
 })();
