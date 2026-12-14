@@ -89,7 +89,6 @@
       r.notes=field.value;feedback.textContent=save()?'Notes saved in this browser.':'Notes are available only until the page closes.';
     }),feedback);
   }
-  const isCriticalGroup=root.id==='critical-fails-exams';
   function category(name){
     const details=el('details',undefined,'emt-step');
     const summary=el('summary'),plus=el('span','+','plus');
@@ -102,10 +101,11 @@
   let patientCategory;
   for(const set of sets){
     const patientTest=/^(medical|trauma)(-steps)?$/.test(set.id);
+    const criticalTest=set.id.endsWith('-critical');
     if(patientTest&&!patientCategory)patientCategory=category('Patient Assessment Overview');
-    const parent=isCriticalGroup?list:patientTest?patientCategory:category(set.part);
+    const parent=criticalTest?list:patientTest?patientCategory:category(set.part);
     const row=el('div',undefined,'assessment-quiz-entry');
-    const name=patientTest?set.part.replace(/^Patient Assessment /,''):isCriticalGroup?set.part:'Practice quiz';
+    const name=patientTest?set.part.replace(/^Patient Assessment /,''):criticalTest?set.part:'Practice quiz';
     const heading=el('p',name+' · '+set.questions.length+' questions');
     heading.className='assessment-quiz-name';
     const controls=el('div',undefined,'assessment-buttons');
@@ -116,15 +116,8 @@
     parent.append(row);
   }
   }
-  const criticalGroup=document.getElementById('critical-fails-exams');
-  if(criticalGroup){
-    mount(criticalGroup,['medical','trauma'].map(side=>{
-      const set=bank.find(item=>item.id===side+'-critical');
-      return {...set,part:(side==='medical'?'Medical':'Trauma')+' Critical Fails'};
-    }));
-  }
   for(const side of ['medical','trauma']){
     const root=document.getElementById(side+'-assessment-exams');
-    if(root)mount(root,['-scene','-primary','-history','-secondary',...(side==='medical'?['-vitals']:[]),'-reassessment','',...(criticalGroup?[]:['-critical']),'-steps'].map(suffix=>bank.find(set=>set.id===side+suffix)).filter(Boolean));
+    if(root)mount(root,['-scene','-primary','-history','-secondary',...(side==='medical'?['-vitals']:[]),'-reassessment','','-steps','-critical'].map(suffix=>bank.find(set=>set.id===side+suffix)).filter(Boolean).map(set=>set.id.endsWith('-critical')?{...set,part:'Critical Fail- PA'}:set));
   }
 })();
