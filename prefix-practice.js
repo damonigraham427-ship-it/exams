@@ -20,10 +20,28 @@
   const mixed = Array.from({length:6}, (_, i) => ({
     id: 'mixed-prefix-' + (i + 1), part: 'Mixed Exam ' + (i + 1), questions: []
   }));
-  for (const set of bank) {
-    shuffle(set.questions).forEach((q, i) => {
-      mixed[Math.floor(i / 2)].questions.push({...q, id: set.id + ':' + q.id});
-    });
+  const mixedQuestionIndex = new Map();
+  const topicOrder = shuffle(bank);
+  const countPatterns = [
+    [0, 1, 1, 2, 3, 5], [0, 0, 1, 2, 4, 5], [0, 0, 2, 2, 3, 5],
+    [0, 1, 1, 1, 4, 5], [0, 0, 1, 3, 3, 5]
+  ];
+  // Rotate a different quota pattern in each block of six topics.
+  // Every topic contributes 12, and every exam gets 12 per block.
+  for (let block = 0; block < countPatterns.length; block++) {
+    const counts = shuffle(countPatterns[block]);
+    const examOrder = shuffle([0, 1, 2, 3, 4, 5]);
+    for (let slot = 0; slot < 6; slot++) {
+      const set = topicOrder[6 * block + slot];
+      const items = shuffle(set.questions).map(q => ({...q, id: set.id + ':' + q.id}));
+      for (const q of items) mixedQuestionIndex.set(q.id, q);
+      let offset = 0;
+      for (let exam = 0; exam < 6; exam++) {
+        const count = counts[(exam + slot) % 6];
+        mixed[examOrder[exam]].questions.push(...items.slice(offset, offset + count));
+        offset += count;
+      }
+    }
   }
   for (const set of mixed) set.questions = shuffle(set.questions);
   const key = 'exams.page7.prefix-practice.v1';
@@ -79,7 +97,10 @@
   }
   function review(set,match){
     attempt=null;frame(set,match?'Correct answers':'Incorrect answers');
-    const r=record(set),rows=set.questions.filter(q=>Object.hasOwn(r.answers,q.id)&&((r.answers[q.id]===q.answer)===match));
+    const r=record(set);
+    // Resolve saved mixed answers by question identity, even if the question moved exams.
+    const source=set.id.startsWith('mixed-prefix-') ? Object.keys(r.answers).map(id=>mixedQuestionIndex.get(id)).filter(Boolean) : set.questions;
+    const rows=source.filter(q=>Object.hasOwn(r.answers,q.id)&&((r.answers[q.id]===q.answer)===match));
     if(!rows.length)panel.append(el('p',Object.keys(r.answers).length?'No '+(match?'correct':'incorrect')+' answers in the last completed quiz.':'Complete this quiz to see your answers here.'));
     for(const q of rows){
       const section=el('article',undefined,'prefix-review');
