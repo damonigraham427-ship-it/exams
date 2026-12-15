@@ -343,6 +343,12 @@ function renderCategories() {
   wrap.appendChild(navCard('Baseline', 'its own site \u00B7 2008 Financial Crisis \u00B7 2 timelines \u00B7 55 entries', '#173a5e', () => {
     location.href = 'https://damonigraham427-ship-it.github.io/baseline/';
   }));
+  wrap.appendChild(navCard('Animal Anatomy', 'its own site \u00B7 empty \u00B7 ready for content', '#386641', () => {
+    location.href = 'https://damonigraham427-ship-it.github.io/animal-anatomy/';
+  }));
+  wrap.appendChild(navCard('FISDAP Workout', 'its own site \u00B7 workout shifts + exercises', '#174a6b', () => {
+    location.href = 'https://damonigraham427-ship-it.github.io/fisdap-workout/';
+  }));
   // Two-page portal layout (Damoni, Nov 30, 2026): portal-pages.js sorts
   // the doors into page 1 / page 2 per his saved arrangement.
   if (window.portalPagesApply) window.portalPagesApply();
