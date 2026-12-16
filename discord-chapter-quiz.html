@@ -130,11 +130,11 @@ function showReview(view){
   const qs=bank[chapter].questions;
   if(view==="tier1"){
     const total=Object.values(s.notes).flatMap(g=>Object.values(g)).reduce((n,a)=>n+a.length,0);
-    app.append(el("p",total?total+" "+(total===1?"bullet":"bullets"):"No bullets yet. Add bullets in Incorrect or Correct."));
-    for(const group of ["incorrect","correct"]){
+    app.append(el("p",total?total+" "+(total===1?"bullet":"bullets"):"No bullets yet. Add notes during the quiz and submit it."));
+    for(const group of ["quiz","incorrect","correct"]){
       const ol=el("ol");
-      for(const q of qs)for(const note of s.notes[group][q.n]||[])ol.append(el("li",note+" - Q"+q.n));
-      if(ol.children.length)app.append(el("h3",labels[group]),ol);
+      for(const q of qs)for(const note of s.notes[group]?.[q.n]||[])ol.append(el("li",note+" - Q"+q.n));
+      if(ol.children.length)app.append(el("h3",group==="quiz"?"Quiz notes":labels[group]),ol);
     }
     return;
   }
@@ -159,8 +159,33 @@ function home() {
   app.append(label,sel,actions);
 }
 let checkedAnswers=new Set();
+let draftBullets={}, draftText={};
+function questionBullets(q){
+  const box=el("div",null,{class:"notes-box"});
+  const items=el("ul");
+  const row=el("div",null,{class:"actions"});
+  const input=el("input",null,{id:"tier1-bullet-"+q.n,type:"text",placeholder:"Add a bullet for Tier 1",maxlength:500});
+  input.value=draftText[q.n]||"";
+  input.addEventListener("input",()=>{draftText[q.n]=input.value;});
+  function renderItems(){
+    items.replaceChildren();
+    (draftBullets[q.n]||[]).forEach((word,i)=>{
+      const li=el("li",word+" ");
+      const remove=control("×",()=>{draftBullets[q.n].splice(i,1);renderItems();input.focus();},"secondary");
+      remove.setAttribute("aria-label","Remove "+word);li.append(remove);items.append(li);
+    });
+  }
+  function add(){
+    const word=input.value.trim();if(!word)return;
+    (draftBullets[q.n]??=[]).push(word);input.value="";draftText[q.n]="";renderItems();input.focus();
+  }
+  input.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();add();}});
+  row.append(input,control("Add bullet",add,"secondary"));
+  box.append(el("label","Tier 1 notes",{for:input.id}),items,row);renderItems();return box;
+}
 function start(questions) {
   checkedAnswers=new Set();
+  draftBullets={};draftText={};
   list=questions; pos=0; chosen={}; attempt=true; render();
 }
 function answered(q) {
@@ -228,6 +253,7 @@ function render() {
   jump.value=String(pos);jump.addEventListener("change",()=>{pos=Number(jump.value);render();});
   const jumpRow=el("div",null,{class:"jump-row"});jumpRow.append(el("label","Go to question",{for:"jump"}),jump);
   app.append(row,jumpRow);
+  if(enabled)app.append(questionBullets(q));
 }
 function finish() {
   const pending=list.filter(q=>q.score&&!answered(q)).length;
@@ -241,7 +267,15 @@ function finish() {
 function results() {
   app.replaceChildren();
   const graded=list.filter(q=>q.score), passed=graded.filter(correct), missed=graded.filter(q=>!correct(q));
-  const saved=!enabled||writeReview(s=>{for(const q of graded){if(answered(q))s.answers[q.n]={correct:correct(q),picked:chosen[q.n]};}});
+  const saved=!enabled||writeReview(s=>{
+    for(const q of graded){if(answered(q))s.answers[q.n]={correct:correct(q),picked:chosen[q.n]};}
+    s.notes.quiz??={};
+    for(const n of new Set([...Object.keys(draftBullets),...Object.keys(draftText)])){
+      const notes=[...(draftBullets[n]||[]),(draftText[n]||"").trim()].filter(Boolean);
+      if(notes.length)s.notes.quiz[n]=[...(s.notes.quiz[n]||[]),...notes];
+    }
+  });
+  if(saved){draftBullets={};draftText={};}
   heading("Score: "+passed.length+" / "+graded.length+" ("+Math.round(passed.length/graded.length*100)+"%)");
   if(enabled){reviewNav();if(!saved)app.append(el("p","Review progress couldn’t be saved in this browser.",{role:"status"}));}
   const unscored=list.length-graded.length;
