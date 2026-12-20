@@ -282,7 +282,7 @@ function results() {
   if(unscored)app.append(el("p",unscored+" "+(unscored===1?"question was":"questions were")+" not scored.",{class:"muted"}));
   const row=el("div",null,{class:"actions"});
   if(missed.length)row.append(control("Retry missed questions",()=>start(missed)));
-  row.append(control("Restart chapter",()=>start(bank[chapter].questions),"secondary"),enabled?control("Back to Page 9",()=>{location.href="exams.html?page=9";},"secondary"):control("Choose another chapter",home,"secondary"));app.append(row);
+  row.append(control("Restart chapter",()=>start(bank[chapter].questions),"secondary"),enabled?control("Back to Page "+backPage,()=>{location.href="exams.html?page="+backPage;},"secondary"):control("Choose another chapter",home,"secondary"));app.append(row);
   const h=el("h3","Review answers");h.style.marginTop="1.3rem";app.append(h);
   for(const q of list) {
     const d=el("details",null,{class:"review"}); const status=!q.score?"Ungraded":correct(q)?"Correct":answered(q)?"Incorrect":"Unanswered";
