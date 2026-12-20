@@ -1,11 +1,11 @@
-// Pamphlet for exams.html: nine pages, one visible at a time.
+// Pamphlet for exams.html: ten pages, one visible at a time.
 // Page 1: News feed (EMT - Remaining Steps). Page 2: Date-Specific Tasks.
 // Page 3: Workout feed. Page 4: Portal selection (counters, Notepad, portal doors and the
-// rest of the portal home view). Pages 5-6: Pocket Prep page portals. Page 7: Vocabulary. Page 8: Skills. Page 9: Discord chapter quizzes. The existing sections were moved
+// rest of the portal home view). Pages 5-6: Pocket Prep page portals. Page 7: Vocabulary. Page 8: Skills. Page 9: Discord chapter quizzes. Page 10: empty. The existing sections were moved
 // into these pages in exams.html; their ids, links and storage keys
 // are unchanged, so the existing scripts keep working as before.
 (function () {
-  var pages = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+  var pages = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
   var lastPage = pages[pages.length - 1];
   var current = 1;
 
