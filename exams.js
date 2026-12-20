@@ -343,6 +343,12 @@ function renderCategories() {
   wrap.appendChild(navCard('Baseline', 'its own site \u00B7 2008 Financial Crisis \u00B7 2 timelines \u00B7 55 entries', '#173a5e', () => {
     location.href = 'https://damonigraham427-ship-it.github.io/baseline/';
   }));
+  wrap.appendChild(navCard('Nicotine', 'its own site \u00B7 8 units \u00B7 nicotine science & quitting', '#047857', () => {
+    location.href = 'https://damonigraham427-ship-it.github.io/nicotine/';
+  }));
+  wrap.appendChild(navCard('Programming / CS', 'its own site \u00B7 9 units \u00B7 programming & computer science', '#6d28d9', () => {
+    location.href = 'https://damonigraham427-ship-it.github.io/programming-cs/';
+  }));
   wrap.appendChild(navCard('Animal Anatomy', 'its own site \u00B7 empty \u00B7 ready for content', '#386641', () => {
     location.href = 'https://damonigraham427-ship-it.github.io/animal-anatomy/';
   }));
