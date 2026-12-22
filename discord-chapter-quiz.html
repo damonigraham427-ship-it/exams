@@ -47,7 +47,7 @@ footer{font-size:.89rem;margin-top:1.2rem}
 <script>
 "use strict";
 const bank = JSON.parse(document.getElementById("question-bank").textContent);
-const app = document.getElementById("app");const backPage = new URLSearchParams(location.search).get("back") || "9";const backLink = document.querySelector("header a");if (backLink) {backLink.textContent = "Back to Page " + backPage;backLink.href = "exams.html?page=" + backPage;}
+const app = document.getElementById("app");const backPage = new URLSearchParams(location.search).get("back") || "9";const backHost = new URLSearchParams(location.search).get("host");const backBase = backHost === "in-person" ? "https://damonigraham427-ship-it.github.io/in-person-skills-environment/?page=" : "exams.html?page=";const backLink = document.querySelector("header a");if (backLink) {backLink.textContent = "Back to Page " + backPage;backLink.href = backBase + backPage;}
 let chapter = 0, list = [], pos = 0, chosen = {}, attempt = false;
 function el(tag, value, attrs={}) {
   const node = document.createElement(tag);
@@ -282,7 +282,7 @@ function results() {
   if(unscored)app.append(el("p",unscored+" "+(unscored===1?"question was":"questions were")+" not scored.",{class:"muted"}));
   const row=el("div",null,{class:"actions"});
   if(missed.length)row.append(control("Retry missed questions",()=>start(missed)));
-  row.append(control("Restart chapter",()=>start(bank[chapter].questions),"secondary"),enabled?control("Back to Page "+backPage,()=>{location.href="exams.html?page="+backPage;},"secondary"):control("Choose another chapter",home,"secondary"));app.append(row);
+  row.append(control("Restart chapter",()=>start(bank[chapter].questions),"secondary"),enabled?control("Back to Page "+backPage,()=>{location.href=backBase+backPage;},"secondary"):control("Choose another chapter",home,"secondary"));app.append(row);
   const h=el("h3","Review answers");h.style.marginTop="1.3rem";app.append(h);
   for(const q of list) {
     const d=el("details",null,{class:"review"}); const status=!q.score?"Ungraded":correct(q)?"Correct":answered(q)?"Incorrect":"Unanswered";
@@ -295,7 +295,7 @@ if(enabled){
   const requestedView=params.get("view");
   if(["incorrect","correct","tier1"].includes(requestedView))showReview(requestedView);
   else start(bank[chapter].questions);
-}else location.replace("exams.html?page=9");
+}else location.replace(backBase+backPage);
 </script>
 <script src="exam-takes.js?v=2"></script>
 </body>
