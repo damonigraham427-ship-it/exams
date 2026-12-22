@@ -13,7 +13,7 @@
 .pamphlet-prev, .pamphlet-next { padding: 0.55rem 0.9rem; font-size: 1rem; background: #fff; border: 2px solid #cbd5e1; border-radius: 8px; cursor: pointer; }
 .pamphlet-prev:disabled, .pamphlet-next:disabled { opacity: 0.45; cursor: default; }
 .pamphlet-page[hidden] { display: none; }
-.pamphlet-page > h2 { text-align: center; }
+.pamphlet-page > h2 { text-align: center; } /* Page 4 countdowns: centered above the page-selection bar; shown only while Page 4 is current. */ #page4-counters { display: none; text-align: center; margin: 0.25rem 0 0.75rem; } main:has(.pamphlet-tab[data-pamphlet-page="4"][aria-current="page"]) #page4-counters { display: block; }
 .pocket-prep-door { text-decoration: none; box-sizing: border-box; }
 /* EMT news feed: one expandable tab, with expandable steps. */
 .emt-tab { background: #fff; border-radius: 12px; box-shadow: 0 1px 4px rgba(15, 23, 42, .15); padding: 1rem 1.1rem; margin: 0.9rem 0; }
@@ -70,7 +70,7 @@
 <main>
 <p><a href="exams.html">&larr; Exams</a></p>
 <h1>Exams</h1>
-<nav class="pamphlet-nav" aria-label="Pamphlet pages">
+<div id="page4-counters"><p id="cd0-line" style="font-weight:700;font-size:17px;margin:2px 0 0;">Until Monday, December 7, 2026, 12:00 AM &mdash; <span id="cd0-nums">&hellip;</span></p><p style="margin:0 0 2px;">&nbsp;</p><p id="cd1-line" style="font-weight:700;font-size:17px;margin:2px 0 0;">Until January 1, 2027 &mdash; <span id="cd1-nums">&hellip;</span></p><p style="margin:0 0 2px;">&nbsp;</p><p id="cd-line" style="font-weight:700;font-size:17px;margin:2px 0 10px;">Until March 1, 2027 &mdash; <span id="cd-nums">&hellip;</span></p></div><nav class="pamphlet-nav" aria-label="Pamphlet pages">
 <button type="button" class="pamphlet-tab" data-pamphlet-page="1" aria-current="page">Page 1</button>
 <button type="button" class="pamphlet-tab" data-pamphlet-page="2">Page 2</button>
 <button type="button" class="pamphlet-tab" data-pamphlet-page="3">Page 3</button>
@@ -442,13 +442,7 @@
 <section id="workout-book-box" hidden></section>
 </section>
 <section class="pamphlet-page" id="pamphlet-page-4" data-pamphlet-page="4" aria-label="Page 4: Portal selection" hidden>
-<h2>Portal selection</h2>
-<p id="cd0-line" style="font-weight:700;font-size:17px;margin:2px 0 0;">Until Monday, December 7, 2026, 12:00 AM &mdash; <span id="cd0-nums">&hellip;</span></p>
-<p style="margin:0 0 2px;">&nbsp;</p>
-<p id="cd1-line" style="font-weight:700;font-size:17px;margin:2px 0 0;">Until January 1, 2027 &mdash; <span id="cd1-nums">&hellip;</span></p>
-<p style="margin:0 0 2px;">&nbsp;</p>
-<p id="cd-line" style="font-weight:700;font-size:17px;margin:2px 0 10px;">Until March 1, 2027 &mdash; <span id="cd-nums">&hellip;</span></p>
-<script>
+<h2>Portal selection</h2><script>
 (function () {
   function fmt(ms) {
     if (ms <= 0) return '0 days \u00b7 0 weeks \u00b7 0 minutes';
