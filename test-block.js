@@ -105,7 +105,7 @@
       var list = Array.isArray(parsed) ? parsed : parsed.moved;
       if (!Array.isArray(list)) return;
       list.forEach(function (e) {
-        if (e && typeof e.id === 'string') { moved.push(e); movedIds.add(e.id); seq = Math.max(seq, e.at || 0); }
+        if (e && typeof e.id === 'string') { /* Dec 22, 2026: Exams portal subtitle changed 7 to 9 grading exams (Exam 3 split into 3 parts); tab ids include the portal summary text, so rewrite saved ids to the new subtitle or tabs already on a Test Block would lose their place. */ if (e.id.indexOf('exams-1-5-7-grading-exams') !== -1) { e.id = e.id.replace('exams-1-5-7-grading-exams', 'exams-1-5-9-grading-exams'); } if (e.id.indexOf('exams-1-3-5-grading-exams') !== -1) { e.id = e.id.replace('exams-1-3-5-grading-exams', 'exams-1-5-9-grading-exams'); } moved.push(e); movedIds.add(e.id); seq = Math.max(seq, e.at || 0); }
       });
     } catch (e) { moved = []; movedIds = new Set(); }
   }
