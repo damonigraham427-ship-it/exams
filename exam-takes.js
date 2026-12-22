@@ -1,10 +1,10 @@
 // exam-takes.js
-// "Taken: N" counter for exams.html Pages 8 and 10.
+// "Taken: N" counter for exams.html Pages 8, 10 and 12 (Test Block).
 // Storage: localStorage key "exam-takes": an object mapping chapter index -> count.
 // Counting: discord-chapter-quiz.html increments the count once per quiz-view
 // load (view=quiz only). Review views (Incorrect / Correct / Tier 1) do not count.
 // Display: exams.html inserts "Taken: N" after each Start-quiz link on
-// Pages 8 and 10, using that link's own chapter index. 0 when never taken.
+// Pages 8, 10 and 12 (Test Block), using that link's own chapter index. 0 when never taken.
 (function () {
   var KEY = "exam-takes";
   function readTakes() {
@@ -32,7 +32,7 @@
   // --- Show the counters (exams index only) ---
   function renderTaken() {
     var pages = [];
-    ["pamphlet-page-8", "pamphlet-page-10"].forEach(function (id) {
+    ["pamphlet-page-8", "pamphlet-page-10", "pamphlet-page-12"].forEach(function (id) {
       var page = document.getElementById(id);
       if (page) pages.push(page);
     });
@@ -77,7 +77,7 @@
   window.addEventListener("pageshow", renderTaken);
   window.addEventListener("focus", renderTaken);
   if (window.MutationObserver) {
-    ["pamphlet-page-8", "pamphlet-page-10"].forEach(function (id) {
+    ["pamphlet-page-8", "pamphlet-page-10", "pamphlet-page-12"].forEach(function (id) {
       var page = document.getElementById(id);
       if (page) new MutationObserver(scheduleRender).observe(page, { childList: true, subtree: true });
     });
