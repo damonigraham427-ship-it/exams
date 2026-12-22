@@ -349,6 +349,9 @@ function renderCategories() {
   wrap.appendChild(navCard('Programming / CS', 'its own site \u00B7 9 units \u00B7 programming & computer science', '#6d28d9', () => {
     location.href = 'https://damonigraham427-ship-it.github.io/programming-cs/';
   }));
+  wrap.appendChild(navCard('In Person Skills Environment', 'its own site \u00B7 Pages 7-9 \u00B7 Test Blocks & Leaderboard', '#1d4ed8', () => {
+    location.href = 'https://damonigraham427-ship-it.github.io/in-person-skills-environment/';
+  }));
   wrap.appendChild(navCard('Animal Anatomy', 'its own site \u00B7 empty \u00B7 ready for content', '#386641', () => {
     location.href = 'https://damonigraham427-ship-it.github.io/animal-anatomy/';
   }));
