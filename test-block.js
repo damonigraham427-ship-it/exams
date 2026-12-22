@@ -40,7 +40,7 @@
   var origById = new Map(); // id -> {id, page, parentId, parentNode, nextNode, siblingIndex, title}
   var moved = []; // ordered [{id, page, parentId, index, title, at}]
   var movedIds = new Set();
-  var seq = 0;
+  var seq = 0; var settled = false;
 
   function $(s, r) { return (r || document).querySelector(s); }
   function pageOf(el) {
@@ -88,10 +88,10 @@
       origById.set(id, {
         id: id, page: page, parentId: parent ? parent.getAttribute('data-test-block-id') : null,
         parentNode: d.parentNode, nextNode: d.nextElementSibling,
-        siblingIndex: siblings.indexOf(d), title: summaryText(d)
+        siblingIndex: siblings.indexOf(d), siblingIds: siblings.map(function (x) { return computeId(x); }), title: summaryText(d)
       });
-    } else if (currentIsOriginal) {
-      // Re-scan after other scripts settled: keep the first (original) record.
+    } else {
+      var o = origById.get(id); if (o && !movedIds.has(id) && pageOf(d) !== TEST_PAGE) { var pp = parentDetails(d); var ss = detailsInPage(pageOf(d)).filter(function (x) { return parentDetails(x) === pp; }); o.parentNode = d.parentNode; o.nextNode = d.nextElementSibling; o.siblingIndex = ss.indexOf(d); o.siblingIds = ss.map(function (x) { return computeId(x); }); o.parentId = pp ? pp.getAttribute('data-test-block-id') : null; }
     }
     ensureButton(d);
     return id;
@@ -187,7 +187,7 @@
     movedIds.delete(id);
     saveState();
     var orig = origById.get(id);
-    var placed = false;
+    if (orig && orig.siblingIds) { for (var k = (orig.siblingIndex || 0) + 1; k < orig.siblingIds.length; k++) { var cand = document.querySelector('[data-test-block-id="' + orig.siblingIds[k] + '"]'); if (cand && orig.parentNode && orig.parentNode.contains(cand) && cand.parentNode === orig.parentNode) { orig.nextNode = cand; break; } } } var placed = false;
     if (orig && orig.parentNode && document.contains(orig.parentNode)) {
       if (orig.nextNode && orig.nextNode.parentNode === orig.parentNode) orig.parentNode.insertBefore(d, orig.nextNode);
       else orig.parentNode.appendChild(d);
@@ -200,7 +200,7 @@
     }
     refreshAllButtons();
   }
-  function applySavedMoves() {
+  function applySavedMoves() { if (!settled) return;
     var list = testBlockList();
     if (!list) return;
     moved.slice().forEach(function (entry) {
@@ -229,9 +229,9 @@
     scanOriginals();
     applySavedMoves();
     if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', function () { scanOriginals(); applySavedMoves(); });
+      document.addEventListener('DOMContentLoaded', function () { settled = true; scanOriginals(); applySavedMoves(); });
     } else {
-      setTimeout(function () { scanOriginals(); applySavedMoves(); }, 0);
+      setTimeout(function () { settled = true; scanOriginals(); applySavedMoves(); }, 0);
     }
     if (document.body && window.MutationObserver) {
       new MutationObserver(function (mutations) {
