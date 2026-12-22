@@ -47,7 +47,7 @@ footer{font-size:.89rem;margin-top:1.2rem}
 <script>
 "use strict";
 const bank = JSON.parse(document.getElementById("question-bank").textContent);
-const app = document.getElementById("app");const backPage = new URLSearchParams(location.search).get("back") || "9";const backHost = new URLSearchParams(location.search).get("host");const backBase = backHost === "in-person" ? "https://damonigraham427-ship-it.github.io/in-person-skills-environment/?page=" : "exams.html?page=";const backLink = document.querySelector("header a");if (backLink) {backLink.textContent = "Back to Page " + backPage;backLink.href = backBase + backPage;}
+const app = document.getElementById("app");const backPage = new URLSearchParams(location.search).get("back") || "9";const backHost = new URLSearchParams(location.search).get("host");const backBase = backHost === "in-person" ? "https://damonigraham427-ship-it.github.io/in-person-skills-environment/?page=" : backHost === "practice" ? "https://damonigraham427-ship-it.github.io/practice-exams-environment/?page=" : "exams.html?page=";const backLink = document.querySelector("header a");if (backLink) {backLink.textContent = "Back to Page " + backPage;backLink.href = backBase + backPage;}
 let chapter = 0, list = [], pos = 0, chosen = {}, attempt = false;
 function el(tag, value, attrs={}) {
   const node = document.createElement(tag);
