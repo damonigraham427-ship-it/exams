@@ -1,4 +1,4 @@
-// Pamphlet for exams.html: eleven pages, one visible at a time.
+// Pamphlet for exams.html: twelve pages, one visible at a time.
 // Page 1: News feed (EMT - Remaining Steps). Page 2: Date-Specific Tasks.
 // Page 3: Workout feed. Page 4: Portal selection (counters, Notepad, portal doors and the
 // rest of the portal home view). Pages 5-6: Pocket Prep page portals. Page 7: Vocabulary. Page 8: Skills. Page 9: Discord chapter quizzes. Page 10: empty. Page 11: empty. The existing sections were moved
@@ -6,11 +6,11 @@
 // are unchanged, so the existing scripts keep working as before.
 // Page order can be changed with the ◀ ▶ controls on each page tab
 // in the navigation bar. The order is saved in localStorage
-// (key: pamphlet-page-order) and "Reset order" restores 1-11.
+// (key: pamphlet-page-order) and "Reset order" restores 1-12.
 // Reordering only changes the display/flipping order; no page's
 // content, title or number is changed.
 (function () {
-  var pages = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11];
+  var pages = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
   var lastPage = pages[pages.length - 1];
   var current = 1;
   var ORDER_KEY = 'pamphlet-page-order';
@@ -20,6 +20,7 @@
   function loadOrder() {
     try {
       var saved = JSON.parse(localStorage.getItem(ORDER_KEY) || 'null');
+            if (Array.isArray(saved) && saved.length === 11 && saved.indexOf(12) === -1) { return saved.map(function (p) { return Number(p); }).concat([12]); }
       if (Array.isArray(saved) && saved.length === pages.length &&
           pages.every(function (p) { return saved.indexOf(p) !== -1; })) {
         return saved.map(function (p) { return Number(p); });
