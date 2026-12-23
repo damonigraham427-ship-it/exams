@@ -149,9 +149,9 @@
     if (!btn) return;
     var id = d.getAttribute('data-test-block-id');
     var isMoved = id && movedIds.has(id);
-    btn.textContent = isMoved ? 'Send back' : 'Send to Test Block';
+    btn.textContent = isMoved ? 'Send back' : 'TB';
     btn.setAttribute('data-action', isMoved ? 'return' : 'send');
-    btn.setAttribute('aria-label', (isMoved ? 'Send back: ' : 'Send to Test Block: ') + summaryText(d));
+    btn.setAttribute('aria-label', (isMoved ? 'Send back: ' : 'Send to TB: ') + summaryText(d));
   }
   function refreshAllButtons() {
     document.querySelectorAll('.pamphlet-page details').forEach(function (d) {
