@@ -47,7 +47,7 @@ footer{font-size:.89rem;margin-top:1.2rem}
 <script>
 "use strict";
 const bank = JSON.parse(document.getElementById("question-bank").textContent);
-const app = document.getElementById("app");const backPage = new URLSearchParams(location.search).get("back") || "9";const backHost = new URLSearchParams(location.search).get("host");const backBase = backHost === "in-person" ? "https://damonigraham427-ship-it.github.io/in-person-skills-environment/?page=" : backHost === "practice" ? "https://damonigraham427-ship-it.github.io/practice-exams-environment/?page=" : backHost === "vocabulary" ? "https://damonigraham427-ship-it.github.io/vocabulary-environment/?page=" : "exams.html?page=";const backLink = document.querySelector("header a");if (backLink) {backLink.textContent = "Back to Page " + backPage;backLink.href = backBase + backPage;}
+const app = document.getElementById("app");const backPage = new URLSearchParams(location.search).get("back") || "9";const backHost = new URLSearchParams(location.search).get("host");const backFrom = new URLSearchParams(location.search).get("from");const backFromName = new URLSearchParams(location.search).get("fromname");const backBase = backFrom && backFrom.indexOf("https://damonigraham427-ship-it.github.io/") === 0 ? backFrom + "?page=" : backHost === "in-person" ? "https://damonigraham427-ship-it.github.io/in-person-skills-environment/?page=" : backHost === "practice" ? "https://damonigraham427-ship-it.github.io/practice-exams-environment/?page=" : backHost === "vocabulary" ? "https://damonigraham427-ship-it.github.io/vocabulary-environment/?page=" : "exams.html?page=";const backLabel = backFrom ? "Back to " + (backFromName || "previous page") : "Back to Page " + backPage;const backLink = document.querySelector("header a");if (backLink) {backLink.textContent = backLabel;backLink.href = backBase + backPage;}
 let chapter = 0, list = [], pos = 0, chosen = {}, attempt = false;
 function el(tag, value, attrs={}) {
   const node = document.createElement(tag);
@@ -282,7 +282,7 @@ function results() {
   if(unscored)app.append(el("p",unscored+" "+(unscored===1?"question was":"questions were")+" not scored.",{class:"muted"}));
   const row=el("div",null,{class:"actions"});
   if(missed.length)row.append(control("Retry missed questions",()=>start(missed)));
-  row.append(control("Restart chapter",()=>start(bank[chapter].questions),"secondary"),enabled?control("Back to Page "+backPage,()=>{location.href=backBase+backPage;},"secondary"):control("Choose another chapter",home,"secondary"));app.append(row);
+  row.append(control("Restart chapter",()=>start(bank[chapter].questions),"secondary"),enabled?control(backLabel,()=>{location.href=backBase+backPage;},"secondary"):control("Choose another chapter",home,"secondary"));app.append(row);
   const h=el("h3","Review answers");h.style.marginTop="1.3rem";app.append(h);
   for(const q of list) {
     const d=el("details",null,{class:"review"}); const status=!q.score?"Ungraded":correct(q)?"Correct":answered(q)?"Incorrect":"Unanswered";
