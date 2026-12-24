@@ -181,7 +181,7 @@ function questionBullets(q){
   row.append(input,control("Add bullet",add,"secondary"));
   box.append(el("label","Tier 1 notes",{for:input.id}),items,row);renderItems();return box;
 }
-/* Pages 8 and 10 only: the "Shuffle questions" button restarts the attempt with a shuffled question order; attempts otherwise start in original order; Page 9 chapters keep their fixed order. State is keyed by question number (q.n), so shuffling a copy of the list cannot detach answers, feedback, Tier 1 bullets or review views from their question. */ const SHUFFLE_CHAPTERS=new Set([7,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116]); function shuffledQuestions(questions){if(!SHUFFLE_CHAPTERS.has(chapter))return questions;const out=questions.slice();for(let i=out.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));const t=out[i];out[i]=out[j];out[j]=t;}return out;} function start(questions) {
+/* Every exam: the "Shuffle questions" button restarts the attempt with a shuffled question order; attempts otherwise start in original order. State is keyed by question number (q.n), so shuffling a copy of the list cannot detach answers, feedback, Tier 1 bullets or review views from their question. */ const SHUFFLE_CHAPTERS=new Set([7,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116]); function shuffledQuestions(questions){const out=questions.slice();for(let i=out.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));const t=out[i];out[i]=out[j];out[j]=t;}return out;} function start(questions) {
   checkedAnswers=new Set();
   draftBullets={};draftText={};
   list=questions.slice(); pos=0; chosen={}; attempt=true; render();
@@ -198,7 +198,7 @@ function render() {
   const q=list[pos], counter=el("p",null,{class:"tag","aria-live":"polite"});
   const prog=el("progress",null,{max:list.length,"aria-label":"Questions answered"});
   const update=()=>{const n=list.filter(answered).length;counter.textContent="Question "+(pos+1)+" of "+list.length+" · "+n+" answered";prog.value=n;};
-  update(); app.append(counter,prog); if (SHUFFLE_CHAPTERS.has(chapter)) app.append(control("Shuffle questions", () => start(shuffledQuestions(list)), "secondary"));
+  update(); app.append(counter,prog); app.append(control("Shuffle questions", () => start(shuffledQuestions(list)), "secondary"));
   const field=el("fieldset");field.append(el("legend",q.n+". "+q.prompt));
   const instant=enabled&&q.score;
   const feedback=el("p",null,{role:"status","aria-live":"polite"});
