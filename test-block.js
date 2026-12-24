@@ -10,6 +10,7 @@
   'use strict';
   var STORAGE_KEY = 'exams-test-block-v1';
   var NW_KEY = 'exams-needs-work-v1';
+  var NW_OFF = !!document.querySelector('meta[name="needs-work-off"]');
 
   function loadState() {
     try {
@@ -197,7 +198,7 @@
         tab.remove();
       } else {
         ensureButton(tab);
-        ensureNWButton(tab);
+        if (!NW_OFF) ensureNWButton(tab);
       }
     });
     if (dirty) saveState(state);
