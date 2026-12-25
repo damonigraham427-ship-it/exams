@@ -194,7 +194,7 @@ function correct(q) {
   const a=chosen[q.n]||[]; return a.length===q.keys.length && q.keys.every(k=>a.includes(k));
 }
 function render() {
-  app.replaceChildren(); heading(bank[chapter].title); if(enabled)reviewNav();
+  app.replaceChildren(); heading(bank[chapter].title);
   const q=list[pos], counter=el("p",null,{class:"tag","aria-live":"polite"});
   const prog=el("progress",null,{max:list.length,"aria-label":"Questions answered"});
   const update=()=>{const n=list.filter(answered).length;counter.textContent="Question "+(pos+1)+" of "+list.length+" · "+n+" answered";prog.value=n;};
@@ -251,7 +251,6 @@ function render() {
   jump.value=String(pos);jump.addEventListener("change",()=>{pos=Number(jump.value);render();});
   const jumpRow=el("div",null,{class:"jump-row"});jumpRow.append(el("label","Go to question",{for:"jump"}),jump);
   app.append(row,jumpRow);
-  if(enabled)app.append(questionBullets(q));
 }
 function finish() {
   const pending=list.filter(q=>q.score&&!answered(q)).length;
@@ -275,7 +274,7 @@ function results() {
   });
   if(saved){draftBullets={};draftText={};}
   heading("Score: "+passed.length+" / "+graded.length+" ("+Math.round(passed.length/graded.length*100)+"%)");
-  if(enabled){reviewNav();if(!saved)app.append(el("p","Review progress couldn’t be saved in this browser.",{role:"status"}));}
+  if(enabled){if(!saved)app.append(el("p","Review progress couldn’t be saved in this browser.",{role:"status"}));}
   const unscored=list.length-graded.length;
   if(unscored)app.append(el("p",unscored+" "+(unscored===1?"question was":"questions were")+" not scored.",{class:"muted"}));
   const row=el("div",null,{class:"actions"});
@@ -291,8 +290,7 @@ function results() {
 if(enabled){
   chapter=Number(requested);
   const requestedView=params.get("view");
-  if(["incorrect","correct","tier1"].includes(requestedView))showReview(requestedView);
-  else start(bank[chapter].questions);
+  start(bank[chapter].questions);
 }else location.replace(backBase+backPage);
 </script>
 <script src="exam-takes.js?v=2"></script>
