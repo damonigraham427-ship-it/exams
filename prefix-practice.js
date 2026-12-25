@@ -63,6 +63,17 @@
  function needsSets() {
    const items = needsIds().map(id => mixedQuestionIndex.get(id)).filter(Boolean);
    if (!items.length) return [];
+   // Reshuffle the remaining questions whenever the pool changes (a check, an uncheck, or a depopulate), then re-segment into sets of 8. The shuffle is seeded from the pool itself, so an unchanged pool keeps the same sets.
+   let nseed = 2166136261;
+   const keyStr = items.map(q => q.id).join('|');
+   for (let i = 0; i < keyStr.length; i++) { nseed ^= keyStr.charCodeAt(i); nseed = Math.imul(nseed, 16777619) >>> 0; }
+   const shuffled = items.slice();
+   for (let i = shuffled.length - 1; i > 0; i--) {
+     nseed = (Math.imul(nseed, 1664525) + 1013904223) >>> 0;
+     const j = Math.floor(nseed / 4294967296 * (i + 1));
+     [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+   }
+   items.splice(0, items.length, ...shuffled);
    const count = Math.max(1, Math.ceil(items.length / 8));
    const base = Math.floor(items.length / count);
    const larger = items.length - base * count;
