@@ -17,33 +17,31 @@
     }
     return result;
   }
-  const mixed = Array.from({length:6}, (_, i) => ({
-    id: 'mixed-prefix-' + (i + 1), part: 'Mixed Exam ' + (i + 1), questions: []
-  }));
   const mixedQuestionIndex = new Map();
-  const topicOrder = shuffle(bank);
-  const countPatterns = [
-    [0, 1, 1, 2, 3, 5], [0, 0, 1, 2, 4, 5], [0, 0, 2, 2, 3, 5],
-    [0, 1, 1, 1, 4, 5], [0, 0, 1, 3, 3, 5]
-  ];
-  // Rotate a different quota pattern in each block of six topics.
-  // Every topic contributes 12, and every exam gets 12 per block.
-  for (let block = 0; block < countPatterns.length; block++) {
-    const counts = shuffle(countPatterns[block]);
-    const examOrder = shuffle([0, 1, 2, 3, 4, 5]);
-    for (let slot = 0; slot < 6; slot++) {
-      const set = topicOrder[6 * block + slot];
-      const items = shuffle(set.questions).map(q => ({...q, id: set.id + ':' + q.id}));
-      for (const q of items) mixedQuestionIndex.set(q.id, q);
-      let offset = 0;
-      for (let exam = 0; exam < 6; exam++) {
-        const count = counts[(exam + slot) % 6];
-        mixed[examOrder[exam]].questions.push(...items.slice(offset, offset + count));
-        offset += count;
-      }
-    }
-  }
-  for (const set of mixed) set.questions = shuffle(set.questions);
+
+ // Pool every topic question, mix them together, then segment into sets of 6-8 questions.
+ const pool = [];
+ for (const topicSet of bank) {
+   for (const q of topicSet.questions) {
+     const item = {...q, id: topicSet.id + ':' + q.id};
+     mixedQuestionIndex.set(item.id, item);
+     pool.push(item);
+   }
+ }
+ const mixedPool = shuffle(pool);
+ const setCount = Math.max(1, Math.ceil(mixedPool.length / 8));
+ const baseSize = Math.floor(mixedPool.length / setCount);
+ const largerSets = mixedPool.length - baseSize * setCount;
+ const mixed = [];
+ let poolOffset = 0;
+ for (let i = 0; i < setCount; i++) {
+   const size = baseSize + (i < largerSets ? 1 : 0);
+   mixed.push({
+     id: 'mixed-prefix-' + (i + 1), part: 'Mixed Set ' + (i + 1),
+     questions: mixedPool.slice(poolOffset, poolOffset + size)
+   });
+   poolOffset += size;
+ }
   const key = 'exams.page7.prefix-practice.v1';
   let data = {};
   let attempt = null;
@@ -131,5 +129,5 @@
     card.append(heading,controls);target.append(card);
   }
   for(const set of bank) renderCard(set,list,'Start quiz');
-  for(const set of mixed) renderCard(set,mixedList,'Start exam');
+  for(const set of mixed) renderCard(set,mixedList,'Start quiz');
 })();
