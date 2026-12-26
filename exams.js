@@ -281,6 +281,9 @@ function renderCategories() {
   wrap.appendChild(navCard('Computer Science', 'its own site \u00B7 sub-portals \u00B7 CCNA Routing and Switching', '#2563eb', () => {
     location.href = 'https://damonigraham427-ship-it.github.io/computer-science/';
   }));
+  wrap.appendChild(navCard('Physics', '', '#0f766e', () => {
+    location.href = 'physics.html';
+  }));
   // PhD portal door (Damoni, Nov 24, 2026): the BBA to TSU PhD pathway
   // brief on its own site — appended beside Computer Science, not an
   // exam category.
