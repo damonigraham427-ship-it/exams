@@ -1,12 +1,115 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Physics</title>
-  <style>body { font-family: system-ui, sans-serif; color: #0f172a; text-align: center; }</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Physics | Exams</title>
+<style>
+:root{color-scheme:light;--ink:#172033;--muted:#526174;--line:#d8e0e9;--bg:#f3f6fa;--blue:#1e3a8a;--accent:#0f766e;--green:#166534;--red:#991b1b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:var(--blue)}
+button{font:inherit;cursor:pointer;color:var(--blue);background:white;border:1px solid #aebed3;border-radius:8px;padding:.55rem .85rem;min-height:42px}
+button:hover{border-color:var(--blue);background:#eff6ff}
+button.primary{background:var(--accent);color:white;border-color:var(--accent)}
+button:disabled{opacity:.45;cursor:default}
+header{background:white;border-bottom:1px solid var(--line)}
+.head{max-width:900px;margin:auto;padding:22px clamp(15px,4vw,40px) 20px}
+.back{display:inline-block;font-size:.9rem;font-weight:650;text-decoration:none;margin-bottom:8px}
+h1{font-size:clamp(1.85rem,4vw,2.65rem);letter-spacing:-.035em;line-height:1.15;margin:.25rem 0}
+.muted{color:var(--muted);font-size:.93rem}
+.shell{max-width:900px;margin:auto;padding:20px clamp(15px,4vw,40px) 40px}
+.panel{background:white;border:1px solid var(--line);border-radius:13px;padding:clamp(14px,3vw,25px);margin-bottom:16px}
+.exam-btn{display:block;width:100%;text-align:left;font-weight:650;margin-bottom:10px}
+.qnum{font-weight:700;color:var(--accent)}
+.opt{display:block;width:100%;text-align:left;margin:.4rem 0}
+.opt[aria-pressed="true"]{background:#eff6ff;border-color:var(--blue)}
+.opt.correct{background:#dcfce7;border-color:var(--green);color:var(--green)}
+.opt.wrong{background:#fee2e2;border-color:var(--red);color:var(--red)}
+.feedback{margin-top:12px;padding:10px 12px;border-radius:8px;background:#f8fafc;border:1px solid var(--line)}
+.nav{display:flex;gap:8px;justify-content:space-between;margin-top:16px}
+.score{font-size:1.3rem;font-weight:700}
+[hidden]{display:none!important}
+</style>
 </head>
 <body>
-  <h1>Physics</h1>
+<header><div class="head">
+<a class="back" href="exams.html#page4">← Page 4 · Exams</a>
+<h1>Physics</h1>
+<p class="muted">Practice exams</p>
+</div></header>
+<main class="shell">
+<div id="home">
+  <div class="panel">
+    <button class="exam-btn" id="start1">Exam 1 — 20 questions</button>
+    <p class="muted">Chapter 1: masses, distances, and orders of magnitude. Values from OpenStax University Physics (CC BY 4.0).</p>
+  </div>
+</div>
+<div id="runner" hidden>
+  <div class="panel">
+    <p class="muted" id="progress"></p>
+    <p><span class="qnum" id="qlabel"></span></p>
+    <p id="qtext"></p>
+    <div id="opts"></div>
+    <div id="feedback" class="feedback" hidden></div>
+    <div class="nav">
+      <button id="prev">← Previous</button>
+      <button id="next" class="primary">Next →</button>
+    </div>
+  </div>
+</div>
+<div id="done" hidden>
+  <div class="panel">
+    <p class="score" id="scoreline"></p>
+    <button id="again" class="primary">Take again</button>
+    <button id="homebtn">Back to Physics</button>
+  </div>
+</div>
+</main>
+<script>
+var QUESTIONS = [{"n": "14(a)", "q": "What is the mass of Earth’s atmosphere?", "o": ["5.1 × 10<sup>19</sup> kg", "1.5 × 10<sup>18</sup> kg", "5.1 × 10<sup>18</sup> kg", "5.97 × 10<sup>18</sup> kg"], "a": 2, "e": "The mass given in problem 14: 5.1 × 10¹⁸ kg."}, {"n": "14(b)", "q": "What is the mass of the Moon’s atmosphere?", "o": ["2,500 kg", "25,000 kg", "250,000 kg", "52,000 kg"], "a": 1, "e": "The mass given in problem 14: 25,000 kg, equal to 2.5 × 10⁴ kg."}, {"n": "14(c)", "q": "What is the mass of Earth’s hydrosphere?", "o": ["1.4 × 10<sup>22</sup> kg", "4.1 × 10<sup>21</sup> kg", "1.4 × 10<sup>20</sup> kg", "1.4 × 10<sup>21</sup> kg"], "a": 3, "e": "The mass given in problem 14: 1.4 × 10²¹ kg."}, {"n": "14(d)", "q": "What is the mass of Earth?", "o": ["5.97 × 10<sup>24</sup> kg", "7.34 × 10<sup>24</sup> kg", "5.79 × 10<sup>24</sup> kg", "5.97 × 10<sup>23</sup> kg"], "a": 0, "e": "The mass given in problem 14: 5.97 × 10²⁴ kg."}, {"n": "14(e)", "q": "What is the mass of the Moon?", "o": ["7.34 × 10<sup>21</sup> kg", "3.74 × 10<sup>22</sup> kg", "7.34 × 10<sup>23</sup> kg", "7.34 × 10<sup>22</sup> kg"], "a": 3, "e": "The mass given in problem 14: 7.34 × 10²² kg."}, {"n": "14(f)", "q": "What is the Earth–Moon distance (semimajor axis)?", "o": ["3.84 × 10<sup>8</sup> m", "3.48 × 10<sup>8</sup> m", "3.84 × 10<sup>9</sup> m", "6.38 × 10<sup>8</sup> m"], "a": 0, "e": "The Earth–Moon distance given in problem 14: 3.84 × 10⁸ m."}, {"n": "14(g)", "q": "What is the mean Earth–Sun distance?", "o": ["1.5 × 10<sup>10</sup> m", "5.1 × 10<sup>11</sup> m", "1.5 × 10<sup>11</sup> m", "1.5 × 10<sup>12</sup> m"], "a": 2, "e": "The mean Earth–Sun distance given in problem 14: 1.5 × 10¹¹ m."}, {"n": "14(h)", "q": "What is the equatorial radius of Earth?", "o": ["6.38 × 10<sup>5</sup> m", "6.38 × 10<sup>6</sup> m", "3.68 × 10<sup>6</sup> m", "6.83 × 10<sup>7</sup> m"], "a": 1, "e": "The equatorial radius given in problem 14: 6.38 × 10⁶ m."}, {"n": "14(i)", "q": "What is the mass of an electron?", "o": ["9.11 × 10<sup>−30</sup> kg", "1.67 × 10<sup>−31</sup> kg", "9.11 × 10<sup>−32</sup> kg", "9.11 × 10<sup>−31</sup> kg"], "a": 3, "e": "The electron mass given in problem 14: 9.11 × 10⁻³¹ kg."}, {"n": "14(j)", "q": "What is the mass of a proton?", "o": ["1.67 × 10<sup>−27</sup> kg", "1.76 × 10<sup>−27</sup> kg", "9.11 × 10<sup>−27</sup> kg", "1.67 × 10<sup>−26</sup> kg"], "a": 0, "e": "The proton mass given in problem 14: 1.67 × 10⁻²⁷ kg."}, {"n": "14(k)", "q": "What is the mass of the Sun?", "o": ["1.99 × 10<sup>29</sup> kg", "9.19 × 10<sup>30</sup> kg", "1.99 × 10<sup>30</sup> kg", "1.99 × 10<sup>31</sup> kg"], "a": 2, "e": "The Sun’s mass given in problem 14: 1.99 × 10³⁰ kg."}, {"n": "15(a)", "q": "Using the actual masses, how many electrons would it take to equal the mass of a proton?", "o": ["1.83 × 10<sup>3</sup>", "1.83 × 10<sup>4</sup>", "5.46 × 10<sup>2</sup>", "1.67 × 10<sup>3</sup>"], "a": 0, "e": "(1.67 × 10⁻²⁷ kg) / (9.11 × 10⁻³¹ kg) ≈ 1,833."}, {"n": "15(b)", "q": "Using the actual masses, how many Earths would it take to equal the mass of the Sun?", "o": ["3.33 × 10<sup>4</sup>", "3.33 × 10<sup>6</sup>", "3.33 × 10<sup>5</sup>", "5.97 × 10<sup>5</sup>"], "a": 2, "e": "(1.99 × 10³⁰ kg) / (5.97 × 10²⁴ kg) ≈ 3.33 × 10⁵."}, {"n": "15(c)", "q": "Using the actual distances, how many Earth–Moon distances would it take to cover the distance from Earth to the Sun?", "o": ["3.91 × 10<sup>3</sup>", "3.91 × 10<sup>2</sup>", "2.56 × 10<sup>2</sup>", "3.84 × 10<sup>2</sup>"], "a": 1, "e": "(1.5 × 10¹¹ m) / (3.84 × 10⁸ m) ≈ 391."}, {"n": "15(d)", "q": "Using the actual masses, how many Moon atmospheres would it take to equal the mass of Earth’s atmosphere?", "o": ["2.04 × 10<sup>15</sup>", "2.04 × 10<sup>13</sup>", "5.10 × 10<sup>14</sup>", "2.04 × 10<sup>14</sup>"], "a": 3, "e": "(5.1 × 10¹⁸ kg) / (25,000 kg) = 2.04 × 10¹⁴."}, {"n": "15(e)", "q": "Using the actual masses, how many moons would it take to equal the mass of Earth?", "o": ["81.3", "8.13", "813", "123"], "a": 0, "e": "(5.97 × 10²⁴ kg) / (7.34 × 10²² kg) ≈ 81.3."}, {"n": "15(f)", "q": "Using the actual masses, how many protons would it take to equal the mass of the Sun?", "o": ["1.19 × 10<sup>56</sup>", "1.19 × 10<sup>57</sup>", "1.67 × 10<sup>57</sup>", "1.19 × 10<sup>58</sup>"], "a": 1, "e": "(1.99 × 10³⁰ kg) / (1.67 × 10⁻²⁷ kg) ≈ 1.19 × 10⁵⁷."}, {"n": "16", "q": "Roughly how many heartbeats are there in a lifetime? Use about 70 beats per minute and a lifetime of about 75 years.", "o": ["3 × 10<sup>7</sup>", "3 × 10<sup>8</sup>", "3 × 10<sup>9</sup>", "7 × 10<sup>9</sup>"], "a": 2, "e": "70 beats/min × 5.3 × 10⁵ min/yr × 75 yr ≈ 3 × 10⁹."}, {"n": "17", "q": "A generation is about one-third of a lifetime, about 25 years. Approximately how many generations have passed since the year 0?", "o": ["8 to 10", "80 to 100", "200 to 250", "800 to 1,000"], "a": 1, "e": "About 2,000 yr / 25 yr ≈ 80 to 100."}, {"n": "18", "q": "Figure 1.4 lists a human lifetime as 10<sup>9</sup> s and the mean lifetime of a very unstable nucleus as 10<sup>−22</sup> s. How many times longer than that nuclear lifetime is a human lifetime?", "o": ["10<sup>13</sup>", "10<sup>22</sup>", "10<sup>33</sup>", "10<sup>31</sup>"], "a": 3, "e": "(10⁹ s) / (10⁻²² s) = 10³¹."}];
+var idx = 0, answers = {};
+function el(id){return document.getElementById(id);}
+function show(view){
+  ['home','runner','done'].forEach(function(v){ el(v).hidden = (v!==view); });
+}
+function render(){
+  var q = QUESTIONS[idx];
+  el('progress').textContent = 'Question ' + (idx+1) + ' of ' + QUESTIONS.length;
+  el('qlabel').textContent = q.n + '.';
+  el('qtext').innerHTML = q.q;
+  var box = el('opts'); box.innerHTML = '';
+  q.o.forEach(function(opt, i){
+    var b = document.createElement('button');
+    b.className = 'opt'; b.innerHTML = 'ABCD'[i] + ') ' + opt;
+    if (answers[idx] === i) b.setAttribute('aria-pressed','true');
+    if (answers[idx] !== undefined){
+      if (i === q.a) b.classList.add('correct');
+      else if (answers[idx] === i) b.classList.add('wrong');
+    }
+    b.onclick = function(){ if (answers[idx] === undefined){ answers[idx] = i; render(); } };
+    box.appendChild(b);
+  });
+  var fb = el('feedback');
+  if (answers[idx] !== undefined){
+    fb.hidden = false;
+    fb.innerHTML = (answers[idx] === q.a ? '<strong>Correct.</strong> ' : '<strong>Incorrect.</strong> ') + q.e;
+  } else fb.hidden = true;
+  el('prev').disabled = idx === 0;
+  el('next').textContent = idx === QUESTIONS.length - 1 ? 'See score' : 'Next →';
+}
+el('start1').onclick = function(){ idx = 0; answers = {}; show('runner'); render(); };
+el('prev').onclick = function(){ if (idx > 0){ idx--; render(); } };
+el('next').onclick = function(){
+  if (idx < QUESTIONS.length - 1){ idx++; render(); }
+  else {
+    var right = QUESTIONS.filter(function(q, i){ return answers[i] === q.a; }).length;
+    el('scoreline').textContent = 'Score: ' + right + ' of ' + QUESTIONS.length;
+    show('done');
+  }
+};
+el('again').onclick = function(){ idx = 0; answers = {}; show('runner'); render(); };
+el('homebtn').onclick = function(){ show('home'); };
+</script>
 </body>
 </html>
