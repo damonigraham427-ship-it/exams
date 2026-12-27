@@ -21,6 +21,13 @@ h1{font-size:clamp(1.85rem,4vw,2.65rem);letter-spacing:-.035em;line-height:1.15;
 .shell{max-width:900px;margin:auto;padding:20px clamp(15px,4vw,40px) 40px}
 .panel{background:white;border:1px solid var(--line);border-radius:13px;padding:clamp(14px,3vw,25px);margin-bottom:16px}
 .exam-btn{display:block;width:100%;text-align:left;font-weight:650;margin-bottom:10px}
+.exam-row{display:flex;gap:8px;align-items:stretch;margin-bottom:10px}
+.exam-row .exam-btn{margin-bottom:0;flex:1}
+.mark{font-weight:800;min-width:48px}
+.mark.yes{background:#dcfce7;border-color:var(--green);color:var(--green)}
+.mark.no{background:#fee2e2;border-color:var(--red);color:var(--red)}
+.mark[aria-pressed="true"].yes{background:var(--green);color:#fff}
+.mark[aria-pressed="true"].no{background:var(--red);color:#fff}
 .qnum{font-weight:700;color:var(--accent)}
 .opt{display:block;width:100%;text-align:left;margin:.4rem 0}
 .opt[aria-pressed="true"]{background:#eff6ff;border-color:var(--blue)}
@@ -41,7 +48,11 @@ h1{font-size:clamp(1.85rem,4vw,2.65rem);letter-spacing:-.035em;line-height:1.15;
 <main class="shell">
 <div id="home">
   <div class="panel">
-    <button class="exam-btn" id="start1">Exam 1 — 20 questions</button>
+    <div class="exam-row">
+      <button class="exam-btn" id="start1">Exam 1 — 20 questions</button>
+      <button class="mark yes" id="markYes" aria-pressed="false" title="Mark done">✓</button>
+      <button class="mark no" id="markNo" aria-pressed="false" title="Mark needs work">✗</button>
+    </div>
     <p class="muted">Chapter 1: masses, distances, and orders of magnitude. Values from OpenStax University Physics (CC BY 4.0).</p>
   </div>
 </div>
@@ -108,6 +119,22 @@ el('next').onclick = function(){
     show('done');
   }
 };
+var MARKS_KEY = 'physics-test-marks';
+function loadMarks(){ try { return JSON.parse(localStorage.getItem(MARKS_KEY) || '{}'); } catch(e){ return {}; } }
+function paintMarks(){
+  var m = loadMarks()['exam1'];
+  el('markYes').setAttribute('aria-pressed', m === 'yes' ? 'true' : 'false');
+  el('markNo').setAttribute('aria-pressed', m === 'no' ? 'true' : 'false');
+}
+function setMark(v){
+  var m = loadMarks();
+  if (m['exam1'] === v) delete m['exam1']; else m['exam1'] = v;
+  try { localStorage.setItem(MARKS_KEY, JSON.stringify(m)); } catch(e){}
+  paintMarks();
+}
+el('markYes').onclick = function(){ setMark('yes'); };
+el('markNo').onclick = function(){ setMark('no'); };
+paintMarks();
 el('again').onclick = function(){ idx = 0; answers = {}; show('runner'); render(); };
 el('homebtn').onclick = function(){ show('home'); };
 </script>
