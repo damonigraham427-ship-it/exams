@@ -284,6 +284,9 @@ function renderCategories() {
   wrap.appendChild(navCard('Physics', '', '#0f766e', () => {
     location.href = 'physics.html';
   }));
+  wrap.appendChild(navCard('English Literature', '2 practice tests · strategy drills · essay chapters', '#6d28d9', () => {
+    location.href = 'english-literature.html';
+  }));
   // PhD portal door (Damoni, Nov 24, 2026): the BBA to TSU PhD pathway
   // brief on its own site — appended beside Computer Science, not an
   // exam category.
