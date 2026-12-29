@@ -1,18 +1,18 @@
-// Pamphlet for exams.html: twelve pages, one visible at a time.
-// Page 1: News feed (EMT - Remaining Steps). Page 2: Date-Specific Tasks.
-// Page 3: Workout feed. Page 4: Portal selection (counters, Notepad, portal doors and the
+// Pamphlet for exams.html: one page visible at a time.
+// Pages 1-3 (News feed, Date-Specific Tasks, Workout feed) moved to the
+// exams-2 site. Page 4: Portal selection (counters, Notepad, portal doors and the
 // rest of the portal home view). Pages 5-6: Pocket Prep page portals. Page 7: Vocabulary. Page 8: Skills. Page 9: Discord chapter quizzes. Page 10: empty. Page 11: empty. The existing sections were moved
 // into these pages in exams.html; their ids, links and storage keys
 // are unchanged, so the existing scripts keep working as before.
 // Page order can be changed with the ◀ ▶ controls on each page tab
 // in the navigation bar. The order is saved in localStorage
-// (key: pamphlet-page-order) and "Reset order" restores 1-12.
+// (key: pamphlet-page-order) and "Reset order" restores 4-12.
 // Reordering only changes the display/flipping order; no page's
 // content, title or number is changed.
 (function () {
-  var pages = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
+  var pages = [4, 5, 6, 7, 8, 9, 10, 11, 12];
   var lastPage = pages[pages.length - 1];
-  var current = 1;
+  var current = 4;
   var ORDER_KEY = 'pamphlet-page-order';
 
   function defaultOrder() { return pages.slice(); }
@@ -64,7 +64,7 @@
 
   function showPage(n) {
     n = Number(n);
-    if (pages.indexOf(n) === -1) n = 1;
+    if (pages.indexOf(n) === -1) n = 4;
     if (n !== 4) backToCategories();
     current = n;
     pages.forEach(function (p) {
@@ -202,12 +202,12 @@
     if (p !== null) showPage(p);
   });
 
-  // Open on Page 1 by default. If a ?cat= param is passed, jump to
+  // Open on Page 4 by default. If a ?cat= param is passed, jump to
   // Page 4 (portal selection), which renders the chosen category.
   var params = new URLSearchParams(location.search);
   if (params.get('cat')) {
     showPage(4);
   } else {
-    showPage(params.get('page') || 1);
+    showPage(params.get('page') || 4);
   }
 })();
