@@ -11,6 +11,9 @@
 .pamphlet-nav { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; align-items: center; margin: 0 0 1rem; }
 .pamphlet-tab { padding: 0.55rem 1.1rem; font-size: 1rem; font-weight: 700; background: #fff; border: 2px solid #1e3a8a; border-radius: 8px; color: #1e3a8a; cursor: pointer; }
 .pamphlet-tab[aria-current="page"] { background: #1e3a8a; color: #fff; }
+.site-choice { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; margin: 0 0 1rem; }
+.site-choice a { padding: 0.55rem 1.1rem; font-size: 1rem; font-weight: 700; background: #fff; border: 2px solid #1e3a8a; border-radius: 8px; color: #1e3a8a; text-decoration: none; cursor: pointer; }
+.site-choice a[aria-current="page"] { background: #1e3a8a; color: #fff; }
 .pamphlet-prev, .pamphlet-next { padding: 0.55rem 0.9rem; font-size: 1rem; background: #fff; border: 2px solid #cbd5e1; border-radius: 8px; cursor: pointer; }
 .pamphlet-prev:disabled, .pamphlet-next:disabled { opacity: 0.45; cursor: default; }
 .pamphlet-page[hidden] { display: none; }
@@ -71,6 +74,10 @@
 <main>
 <p><a href="exams.html">&larr; Exams</a></p>
 <h1>Exams</h1>
+<nav class="site-choice" aria-label="Choose a site">
+<a href="https://damonigraham427-ship-it.github.io/exams-2/exams.html">Site 1 &mdash; Pages 1, 2, 3</a>
+<a href="exams.html" aria-current="page">Site 2 &mdash; Pages 4 and on</a>
+</nav>
 <div id="page4-counters"><p id="cd0-line" style="font-weight:700;font-size:17px;margin:2px 0 0;">Until Monday, December 7, 2026, 12:00 AM &mdash; <span id="cd0-nums">&hellip;</span></p><p style="margin:0 0 2px;">&nbsp;</p><p id="cd1-line" style="font-weight:700;font-size:17px;margin:2px 0 0;">Until January 1, 2027 &mdash; <span id="cd1-nums">&hellip;</span></p><p style="margin:0 0 2px;">&nbsp;</p><p id="cd-line" style="font-weight:700;font-size:17px;margin:2px 0 10px;">Until March 1, 2027 &mdash; <span id="cd-nums">&hellip;</span></p></div><nav class="pamphlet-nav" aria-label="Pamphlet pages">
 <button type="button" class="pamphlet-tab" data-pamphlet-page="4" aria-current="page">Page 4</button>
 <button type="button" class="pamphlet-tab" data-pamphlet-page="5">Page 5</button>
