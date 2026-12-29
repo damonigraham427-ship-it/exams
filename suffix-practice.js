@@ -38,6 +38,10 @@
     if (stored && typeof stored === 'object' && !Array.isArray(stored)) data = stored;
   } catch {}
   function save() { try { localStorage.setItem(key, JSON.stringify(data)); return true; } catch { return false; } }
+  const marksKey = 'exams.page7.suffix-practice.marks.v1';
+  let marks = {};
+  try { const storedMarks = JSON.parse(localStorage.getItem(marksKey)); if (storedMarks && typeof storedMarks === 'object' && !Array.isArray(storedMarks)) marks = storedMarks; } catch {}
+  function saveMarks() { try { localStorage.setItem(marksKey, JSON.stringify(marks)); return true; } catch { return false; } }
 
  function needsIds() { if (!Array.isArray(data['__needsReview'])) data['__needsReview'] = []; return data['__needsReview']; }
 
@@ -189,6 +193,17 @@
       return control;
     }
     controls.append(fromMenu(startLabel,()=>start(set)),fromMenu('Needs Review',()=>showNeeds()));
+    const markG = button('✓', () => setMark('g'), 'markbtn g' + (marks[set.id] === 'g' ? ' on' : ''));
+    const markR = button('✗', () => setMark('r'), 'markbtn r' + (marks[set.id] === 'r' ? ' on' : ''));
+    function setMark(c) {
+      if (marks[set.id] === c) delete marks[set.id]; else marks[set.id] = c;
+      saveMarks();
+      markG.className = 'markbtn g' + (marks[set.id] === 'g' ? ' on' : '');
+      markR.className = 'markbtn r' + (marks[set.id] === 'r' ? ' on' : '');
+    }
+    markG.setAttribute('aria-label', 'Mark done — ' + set.part);
+    markR.setAttribute('aria-label', 'Mark missed — ' + set.part);
+    controls.append(markG, markR);
     card.append(heading,controls);target.append(card);
   }
   
