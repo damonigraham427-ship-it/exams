@@ -18,7 +18,7 @@
 #site-gate[hidden], #site-content[hidden] { display: none; }
 #site-gate { margin: 0 0 1rem; }
 .site-gate-btn { font-family: inherit; text-align: center; font-size: 1.3rem; text-decoration: none; }
-.pamphlet-page > h2 { text-align: center; } /* Page 4 countdowns: centered above the page-selection bar; shown only while Page 4 is current. */ #page4-counters { display: none; text-align: center; margin: 0.25rem 0 0.75rem; } main:has(.pamphlet-tab[data-pamphlet-page="4"][aria-current="page"]) #page4-counters { display: block; }
+.pamphlet-page > h2 { text-align: center; } 
 .pocket-prep-door { text-decoration: none; box-sizing: border-box; }
 /* EMT news feed: one expandable tab, with expandable steps. */
 .emt-tab { background: #fff; border-radius: 12px; box-shadow: 0 1px 4px rgba(15, 23, 42, .15); padding: 1rem 1.1rem; margin: 0.9rem 0; }
@@ -81,14 +81,11 @@
 <a class="nav-card site-gate-btn" href="https://damonigraham427-ship-it.github.io/holding-site/exams.html">Holding Site</a>
 </div>
 <div id="site-content" hidden>
-<div id="page4-counters"><p id="cd0-line" style="font-weight:700;font-size:17px;margin:2px 0 0;">Until Monday, December 7, 2026, 12:00 AM &mdash; <span id="cd0-nums">&hellip;</span></p><p style="margin:0 0 2px;">&nbsp;</p><p id="cd1-line" style="font-weight:700;font-size:17px;margin:2px 0 0;">Until January 1, 2027 &mdash; <span id="cd1-nums">&hellip;</span></p><p style="margin:0 0 2px;">&nbsp;</p><p id="cd-line" style="font-weight:700;font-size:17px;margin:2px 0 10px;">Until March 1, 2027 &mdash; <span id="cd-nums">&hellip;</span></p></div><nav class="pamphlet-nav" aria-label="Pamphlet pages">
-<button type="button" class="pamphlet-tab" data-pamphlet-page="4" aria-current="page">Page 4</button>
-<button type="button" class="pamphlet-tab" data-pamphlet-page="5">Page 5</button>
-<button type="button" class="pamphlet-tab" data-pamphlet-page="6">Page 6</button>
+<nav class="pamphlet-nav" aria-label="Pamphlet pages">
 
 
 
-  <button type="button" class="pamphlet-tab" data-pamphlet-page="10">Vocabulary</button>
+  <button type="button" class="pamphlet-tab" data-pamphlet-page="10" aria-current="page">Vocabulary</button>
 <button type="button" class="pamphlet-tab" data-pamphlet-page="11">In Person Skills</button>
 <button type="button" class="pamphlet-tab" data-pamphlet-page="12">Drag and Drop</button>
 <button type="button" class="pamphlet-tab" data-pamphlet-page="13">Practice Exams</button>
@@ -98,93 +95,7 @@
 <button type="button" class="pamphlet-prev" id="pamphlet-prev">&larr; Previous</button>
 <button type="button" class="pamphlet-next" id="pamphlet-next">Next &rarr;</button>
 </nav>
-<section class="pamphlet-page" id="pamphlet-page-4" data-pamphlet-page="4" aria-label="Page 4: Portal selection">
-<h2>Portal selection</h2><script>
-(function () {
-  function fmt(ms) {
-    if (ms <= 0) return '0 days \u00b7 0 weeks \u00b7 0 minutes';
-    var mins = Math.floor(ms / 60000);
-    var days = Math.floor(ms / 86400000);
-    var weeks = Math.floor(ms / 604800000);
-    return days + ' days \u00b7 ' + weeks + ' weeks \u00b7 ' + mins.toLocaleString('en-US') + ' minutes';
-  }
-  function fmtHMS(ms) {
-    if (ms <= 0) return '0 hours 0 minutes 0 seconds';
-    var totalSeconds = Math.floor(ms / 1000);
-    var hours = Math.floor(totalSeconds / 3600);
-    var minutes = Math.floor((totalSeconds % 3600) / 60);
-    var seconds = totalSeconds % 60;
-    return hours + ' hours ' + minutes + ' minutes ' + seconds + ' seconds';
-  }
-  var t0 = new Date('2026-12-07T00:00:00-06:00').getTime();
-  var t1 = new Date('2027-01-01T00:00:00-06:00').getTime();
-  var t2 = new Date('2027-03-01T00:00:00-06:00').getTime();
-  function tick() {
-    var e0 = document.getElementById('cd0-nums');
-    if (e0) e0.textContent = fmtHMS(t0 - Date.now());
-    var e1 = document.getElementById('cd1-nums');
-    if (e1) e1.textContent = fmt(t1 - Date.now());
-    var e2 = document.getElementById('cd-nums');
-    if (e2) e2.textContent = fmt(t2 - Date.now());
-  }
-  function tickMonday() {
-    var e0 = document.getElementById('cd0-nums');
-    if (e0) e0.textContent = fmtHMS(t0 - Date.now());
-  }
-  tick();
-  setInterval(tick, 20000);
-  setInterval(tickMonday, 1000);
-})();
-</script>
-<section id="portal-notepad-box" style="margin:6px 0 14px;"></section>
-<nav id="crumb-nav">
-<button id="back-btn" class="back-btn" hidden></button>
-<p id="crumb" class="crumb">Exams</p>
-</nav>
-<p id="cat-links" hidden></p>
-<section id="level-categories"></section>
-<section id="level-chapters" hidden></section>
-<section id="level-exams" hidden>
-<div id="exam-cards"></div>
-<p id="empty" hidden>No exams yet.</p>
-</section>
-<section id="checklist-box" hidden>
-<h2>Checklist notepad</h2>
-<ul id="cl-list" style="text-align:left"></ul>
-<p id="cl-empty" hidden>Notepad is empty. Add a note below.</p>
-<p class="cl-add"><input id="cl-input" placeholder="Write a note&hellip;" maxlength="200"> <button id="cl-add-btn">Add</button></p>
-</section>
-<section id="portal-box" hidden></section>
-<section id="inventory-box" hidden>
-<h2>Drive Inventory</h2>
-<p><a href="https://docs.google.com/spreadsheets/d/1Rr9L8V3Hk4Rq2aP9p9U0sO7LQy0u7KXgJ9WkQKZg0" target="_blank" rel="noopener">Open Drive Inventory</a></p>
-</section>
-</section>
-<section class="pamphlet-page" id="pamphlet-page-5" data-pamphlet-page="5" aria-label="Page 5: Pocket Prep" hidden>
-<h2>Pocket Prep</h2>
-<a class="nav-card pocket-prep-door" style="border-top-color:#2563eb" href="https://damonigraham427-ship-it.github.io/nremt2/index.html">NREMT 1<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#b91c1c" href="https://damonigraham427-ship-it.github.io/nremt2/nremt-2.html">NREMT 2<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#047857" href="https://damonigraham427-ship-it.github.io/nremt2/nremt-3.html">NREMT 3<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#b45309" href="https://damonigraham427-ship-it.github.io/nremt2/skill-drills.html">Skill Drills<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#6d28d9" href="https://damonigraham427-ship-it.github.io/nremt2/skill-evaluation-sheets.html">Skill Evaluation Sheets<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#0e7490" href="https://damonigraham427-ship-it.github.io/nremt2/skills-mcq.html">Skills MCQ<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#2563eb" href="https://damonigraham427-ship-it.github.io/nremt2/my-mcq.html">My MCQ<small>Pocket Prep</small></a>
-</section>
-<section class="pamphlet-page" id="pamphlet-page-6" data-pamphlet-page="6" aria-label="Page 6: Pocket Prep" hidden>
-<h2>Pocket Prep</h2>
-<a class="nav-card pocket-prep-door" style="border-top-color:#b91c1c" href="https://damonigraham427-ship-it.github.io/nremt2/scene-size-up.html">1 Scene<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#047857" href="https://damonigraham427-ship-it.github.io/nremt2/primary-assessment.html">2 Primary<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#b45309" href="https://damonigraham427-ship-it.github.io/nremt2/secondary-assessment.html">3 Secondary<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#6d28d9" href="https://damonigraham427-ship-it.github.io/nremt2/airway.html">4 Airway<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#0e7490" href="https://damonigraham427-ship-it.github.io/nremt2/cardiology.html">5 Cardiology<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#2563eb" href="https://damonigraham427-ship-it.github.io/nremt2/medical-emergencies.html">6 Medical<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#b91c1c" href="https://damonigraham427-ship-it.github.io/nremt2/trauma.html">7 Trauma<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#047857" href="https://damonigraham427-ship-it.github.io/nremt2/obgyn-peds.html">8 OB/Peds<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#b45309" href="https://damonigraham427-ship-it.github.io/nremt2/operations.html">9 Operations<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#6d28d9" href="https://damonigraham427-ship-it.github.io/nremt2/tier1.html">Tier 1<small>Pocket Prep</small></a>
-</section>
-
-  <section class="pamphlet-page" id="pamphlet-page-10" data-pamphlet-page="10" aria-label="Vocabulary" hidden><h2>Vocabulary</h2><p><a href="https://damonigraham427-ship-it.github.io/vocabulary-environment/" style="display:inline-block;padding:.7rem 1.2rem;border:2px solid #111827;border-radius:8px;background:#fff;color:#0f172a;font-weight:700;text-decoration:none">Vocabulary</a></p></section>
+<section class="pamphlet-page" id="pamphlet-page-10" data-pamphlet-page="10" aria-label="Vocabulary" hidden><h2>Vocabulary</h2><p><a href="https://damonigraham427-ship-it.github.io/vocabulary-environment/" style="display:inline-block;padding:.7rem 1.2rem;border:2px solid #111827;border-radius:8px;background:#fff;color:#0f172a;font-weight:700;text-decoration:none">Vocabulary</a></p></section>
 <section class="pamphlet-page" id="pamphlet-page-11" data-pamphlet-page="11" aria-label="In Person Skills" hidden><h2>In Person Skills</h2><p><a href="https://damonigraham427-ship-it.github.io/in-person-skills-environment/" style="display:inline-block;padding:.7rem 1.2rem;border:2px solid #111827;border-radius:8px;background:#fff;color:#0f172a;font-weight:700;text-decoration:none">In Person Skills</a></p></section>
 <section class="pamphlet-page" id="pamphlet-page-12" data-pamphlet-page="12" aria-label="Drag and Drop" hidden><h2>Drag and Drop</h2><p><a href="https://damonigraham427-ship-it.github.io/page-11-environment/" style="display:inline-block;padding:.7rem 1.2rem;border:2px solid #111827;border-radius:8px;background:#fff;color:#0f172a;font-weight:700;text-decoration:none">Drag and Drop</a></p></section>
 <section class="pamphlet-page" id="pamphlet-page-13" data-pamphlet-page="13" aria-label="Practice Exams" hidden><h2>Practice Exams</h2><p><a href="https://damonigraham427-ship-it.github.io/practice-exams-environment/" style="display:inline-block;padding:.7rem 1.2rem;border:2px solid #111827;border-radius:8px;background:#fff;color:#0f172a;font-weight:700;text-decoration:none">Practice Exams</a></p></section>
@@ -198,7 +109,7 @@
 <script src="workout-book.js?v=4"></script>
 <script src="portal-notepad.js?v=1"></script>
 <script src="sync.js?v=9"></script>
-<script src="pamphlet.js?v=12"></script>
+<script src="pamphlet.js?v=13"></script>
 <script src="tab-installments.js?v=1"></script>
 <script src="site-gate.js?v=4" data-self="exam"></script>
 <script src="exam-takes.js?v=2"></script>

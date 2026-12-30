@@ -1,8 +1,8 @@
 // Pamphlet for exams.html: one page visible at a time.
 // Pages 1-3 (News feed, Date-Specific Tasks, Workout feed) moved to the
 // exams-2 site. Page 4: Portal selection (counters, Notepad, portal doors and the
-// rest of the portal home view). Pages 5-6: Pocket Prep page portals.
-// Pages 10-15: one page per RC Health environment (Vocabulary,
+// rest of the portal home view). Pages 4-6 moved to the Holding
+// Site. Pages 10-15: one page per RC Health environment (Vocabulary,
 // In Person Skills, Drag and Drop, Practice Exams,
 // Patient Assessment – Medical Environment,
 // Match the Number Environment). The existing sections were moved
@@ -14,9 +14,9 @@
 // Reordering only changes the display/flipping order; no page's
 // content, title or number is changed.
 (function () {
-  var pages = [4, 5, 6, 10, 11, 12, 13, 14, 15];
+  var pages = [10, 11, 12, 13, 14, 15];
   var lastPage = pages[pages.length - 1];
-  var current = 4;
+  var current = 10;
   var ORDER_KEY = 'pamphlet-page-order';
 
   function defaultOrder() { return pages.slice(); }
@@ -24,7 +24,6 @@
   function loadOrder() {
     try {
       var saved = JSON.parse(localStorage.getItem(ORDER_KEY) || 'null');
-            if (Array.isArray(saved) && saved.length === 11 && saved.indexOf(12) === -1) { return saved.map(function (p) { return Number(p); }).concat([12]); }
       if (Array.isArray(saved) && saved.length === pages.length &&
           pages.every(function (p) { return saved.indexOf(p) !== -1; })) {
         return saved.map(function (p) { return Number(p); });
@@ -68,8 +67,8 @@
 
   function showPage(n) {
     n = Number(n);
-    if (pages.indexOf(n) === -1) n = 4;
-    if (n !== 4) backToCategories();
+    if (pages.indexOf(n) === -1) n = 10;
+    if (n !== 10) backToCategories();
     current = n;
     pages.forEach(function (p) {
       var el = pageEl(p);
@@ -178,8 +177,8 @@
   // Page 4 (portal selection), which renders the chosen category.
   var params = new URLSearchParams(location.search);
   if (params.get('cat')) {
-    showPage(4);
+    showPage(10);
   } else {
-    showPage(params.get('page') || 4);
+    showPage(params.get('page') || 10);
   }
 })();
