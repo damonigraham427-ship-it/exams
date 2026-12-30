@@ -34,13 +34,25 @@
   if (choose) {
     try { sessionStorage.removeItem(KEY); } catch (e) {}
   }
+  // Arriving with ?enter=1 (a gate button on another site's choice
+  // screen) means the choice was already made there: reveal this
+  // site's content at once and remember the entry for the session,
+  // exactly as if this site's own gate button had been clicked.
+  // ?choose=1 still wins and shows the gate.
+  var enter = false;
+  try {
+    enter = new URLSearchParams(location.search).get('enter') === '1';
+  } catch (e) {}
   var remembered = false;
   if (!choose) {
     try {
       remembered = sessionStorage.getItem(KEY) === self;
     } catch (e) {}
   }
-  if (remembered) {
+  if (!choose && enter) {
+    open();
+    try { sessionStorage.setItem(KEY, self || ''); } catch (e) {}
+  } else if (remembered) {
     open();
   } else {
     gate.hidden = false;
