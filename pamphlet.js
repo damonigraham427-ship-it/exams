@@ -2,7 +2,8 @@
 // Pages 1-3 (News feed, Date-Specific Tasks, Workout feed) moved to the
 // exams-2 site. Page 4: Portal selection (counters, Notepad, portal doors and the
 // rest of the portal home view). Pages 4-6 moved to the Holding
-// Site. Pages 10-15: one page per RC Health environment (Vocabulary,
+// Site. Page 9: RC Health Environment (the hub page linking to all
+// six environments). Pages 10-15: one page per RC Health environment (Vocabulary,
 // In Person Skills, Drag and Drop, Practice Exams,
 // Patient Assessment – Medical Environment,
 // Match the Number Environment). The existing sections were moved
@@ -14,7 +15,7 @@
 // Reordering only changes the display/flipping order; no page's
 // content, title or number is changed.
 (function () {
-  var pages = [10, 11, 12, 13, 14, 15];
+  var pages = [9, 10, 11, 12, 13, 14, 15];
   var lastPage = pages[pages.length - 1];
   var current = 10;
   var ORDER_KEY = 'pamphlet-page-order';
