@@ -4,9 +4,9 @@
 // rest of the portal home view). Pages 5-6: Pocket Prep page portals. Page 7: Vocabulary. Page 8: Skills. Page 9: Discord chapter quizzes. Page 10: empty. Page 11: empty. The existing sections were moved
 // into these pages in exams.html; their ids, links and storage keys
 // are unchanged, so the existing scripts keep working as before.
-// Page order can be changed with the ◀ ▶ controls on each page tab
-// in the navigation bar. The order is saved in localStorage
-// (key: pamphlet-page-order) and "Reset order" restores 4-12.
+// Page tabs sit in a fixed order; there are no reorder controls.
+// An order saved earlier in localStorage (key: pamphlet-page-order)
+// is still honored for display and for Previous/Next flipping.
 // Reordering only changes the display/flipping order; no page's
 // content, title or number is changed.
 (function () {
@@ -106,7 +106,7 @@
   }
 
   // Put the navigation tabs in the saved order and update which
-  // move buttons and prev/next buttons are disabled.
+  // prev/next buttons are disabled.
   function applyOrder() {
     var nav = document.querySelector('.pamphlet-nav');
     var nextBtn = document.getElementById('pamphlet-next');
@@ -130,19 +130,15 @@
     if (next) next.disabled = (order.indexOf(current) === order.length - 1);
   }
 
-  // Wrap each page tab with ◀ ▶ move controls and add a
-  // "Reset order" button to the navigation bar.
+  // Wrap each page tab in a .pamphlet-tab-group span (the tab
+  // grouping in tab-installments.js works on these groups). There
+  // are no reorder controls and no "Reset order" button: tab order
+  // can no longer be changed.
   function buildOrderControls() {
     var nav = document.querySelector('.pamphlet-nav');
     if (!nav) return;
     var style = document.createElement('style');
-    style.textContent = '.pamphlet-tab-group{display:inline-flex;align-items:center;gap:.25rem}' +
-      '.pamphlet-move{padding:.35rem .45rem;font-size:.85rem;line-height:1;background:#fff;border:2px solid #cbd5e1;border-radius:8px;color:#1e3a8a;cursor:pointer}' +
-      '.pamphlet-move:hover:not(:disabled){border-color:#1e3a8a}' +
-      '.pamphlet-move:disabled{opacity:.35;cursor:default}' +
-      '.pamphlet-reset{padding:.55rem .9rem;font-size:1rem;background:#fff;border:2px solid #cbd5e1;border-radius:8px;color:#1e3a8a;cursor:pointer}' +
-      '.pamphlet-reset:hover:not(:disabled){border-color:#1e3a8a}' +
-      '.pamphlet-reset:disabled{opacity:.45;cursor:default}';
+    style.textContent = '.pamphlet-tab-group{display:inline-flex;align-items:center;gap:.25rem}';
     document.head.appendChild(style);
     document.querySelectorAll('.pamphlet-tab').forEach(function (tab) {
       if (tab.parentNode && tab.parentNode.classList.contains('pamphlet-tab-group')) return;
@@ -152,35 +148,7 @@
       group.setAttribute('data-pamphlet-page', String(n));
       nav.insertBefore(group, tab);
       group.appendChild(tab);
-      [-1, 1].forEach(function (dir) {
-        var btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'pamphlet-move';
-        btn.textContent = dir < 0 ? '◀' : '▶';
-        btn.setAttribute('data-pamphlet-page', String(n));
-        btn.setAttribute('data-move', String(dir));
-        btn.setAttribute('aria-label', 'Move Page ' + n + (dir < 0 ? ' earlier' : ' later'));
-        btn.title = 'Move Page ' + n + (dir < 0 ? ' earlier' : ' later');
-        btn.addEventListener('click', function (e) {
-          e.stopPropagation();
-          movePage(n, dir);
-        });
-        group.appendChild(btn);
-      });
     });
-    if (!document.getElementById('pamphlet-reset-order')) {
-      var reset = document.createElement('button');
-      reset.type = 'button';
-      reset.id = 'pamphlet-reset-order';
-      reset.className = 'pamphlet-reset';
-      reset.textContent = 'Reset order';
-      reset.addEventListener('click', function () {
-        order = defaultOrder();
-        saveOrder();
-        applyOrder();
-      });
-      nav.appendChild(reset);
-    }
   }
 
   buildOrderControls();
