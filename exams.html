@@ -8,8 +8,10 @@
 <link rel="stylesheet" href="style.css">
 <style>
 /* Pamphlet: five pages, one visible at a time. */
-.pamphlet-nav { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; align-items: center; margin: 0 0 1rem; }
-.pamphlet-tab { padding: 0.55rem 1.1rem; font-size: 1rem; font-weight: 700; background: #fff; border: 2px solid #1e3a8a; border-radius: 8px; color: #1e3a8a; cursor: pointer; }
+.pamphlet-nav { display: flex; flex-wrap: wrap; gap: 0.35rem; justify-content: center; align-items: stretch; margin: 0 0 1rem; }
+.pamphlet-tab-group { flex: 1 1 30%; max-width: 32%; display: flex; }
+.pamphlet-prev, .pamphlet-next { flex: 0 0 auto; }
+.pamphlet-tab { padding: 0.3rem 0.45rem; font-size: 0.72rem; line-height: 1.2; font-weight: 700; background: #fff; border: 2px solid #1e3a8a; border-radius: 8px; color: #1e3a8a; cursor: pointer; width: 100%; text-align: center; }
 .pamphlet-tab[aria-current="page"] { background: #1e3a8a; color: #fff; }
 .pamphlet-prev, .pamphlet-next { padding: 0.55rem 0.9rem; font-size: 1rem; background: #fff; border: 2px solid #cbd5e1; border-radius: 8px; cursor: pointer; }
 .pamphlet-prev:disabled, .pamphlet-next:disabled { opacity: 0.45; cursor: default; }
