@@ -1,7 +1,8 @@
-// Site gate for exams.html: the page opens showing only the two
-// site portal buttons — "Portfolio Site — Pages 1, 2, 3" (the
-// exams-2 site) and "Exam Site — Pages 4 and on" (the exams site).
-// The other site's button is a link to that site; this site's own
+// Site gate for exams.html: the page opens showing only the three
+// site portal buttons — "Portfolio Site" (the exams-2 site),
+// "Exam Site" (the exams site) and "Holding Site" (the holding-site
+// site). The other sites' buttons are links to those sites; this
+// site's own
 // button (marked with id "site-gate-self") reveals this site's
 // content in place, and the gate then hides completely — the two
 // buttons do not stay at the top of the page. The reveal is
