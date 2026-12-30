@@ -15,7 +15,7 @@
 // Reordering only changes the display/flipping order; no page's
 // content, title or number is changed.
 (function () {
-  var pages = [9, 10, 11, 12, 13, 14, 15];
+  var pages = [10, 11, 12, 13, 14, 15];
   var lastPage = pages[pages.length - 1];
   var current = 10;
   var ORDER_KEY = 'pamphlet-page-order';
