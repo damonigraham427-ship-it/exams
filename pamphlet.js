@@ -1,7 +1,11 @@
 // Pamphlet for exams.html: one page visible at a time.
 // Pages 1-3 (News feed, Date-Specific Tasks, Workout feed) moved to the
 // exams-2 site. Page 4: Portal selection (counters, Notepad, portal doors and the
-// rest of the portal home view). Pages 5-6: Pocket Prep page portals. Page 7: Vocabulary. Page 8: Skills. Page 9: Discord chapter quizzes. Page 10: empty. Page 11: empty. The existing sections were moved
+// rest of the portal home view). Pages 5-6: Pocket Prep page portals.
+// Pages 10-15: one page per RC Health environment (Vocabulary,
+// In Person Skills, Drag and Drop, Practice Exams,
+// Patient Assessment – Medical Environment,
+// Match the Number Environment). The existing sections were moved
 // into these pages in exams.html; their ids, links and storage keys
 // are unchanged, so the existing scripts keep working as before.
 // Page tabs sit in a fixed order; there are no reorder controls.
@@ -10,7 +14,7 @@
 // Reordering only changes the display/flipping order; no page's
 // content, title or number is changed.
 (function () {
-  var pages = [4, 5, 6, 7, 8, 9, 10, 11, 12];
+  var pages = [4, 5, 6, 10, 11, 12, 13, 14, 15];
   var lastPage = pages[pages.length - 1];
   var current = 4;
   var ORDER_KEY = 'pamphlet-page-order';
