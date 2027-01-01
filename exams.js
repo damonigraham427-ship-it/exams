@@ -279,7 +279,7 @@ function renderCategories() {
   // CCNA Routing and Switching nests under it, so there is no flat CCNA
   // door here; the CCNA exams live on the CCNA sub-portal's own site.
   wrap.appendChild(navCard('Computer Science', 'its own site \u00B7 sub-portals \u00B7 CCNA Routing and Switching', '#2563eb', () => {
-    location.href = 'https://damonigraham427-ship-it.github.io/computer-science/';
+    location.href = 'https://damonigraham427-ship-it.github.io/computer-science-environment/';
   }));
   wrap.appendChild(navCard('Physics', '', '#0f766e', () => {
     location.href = 'physics.html';
